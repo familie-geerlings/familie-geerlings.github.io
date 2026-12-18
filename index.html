@@ -190,6 +190,7 @@ dialog::backdrop{background:#000c}
 .lb .box{position:absolute;border:3px solid #f2c14e;background:rgba(242,193,78,.16);box-shadow:0 0 0 9999px rgba(0,0,0,.35);pointer-events:none;border-radius:3px}
 .tr{overflow:auto;background:#211a14;padding:12px 14px;font-size:15px;line-height:1.5;border-left:1px solid #3a2e23}
 .tr h3{font-size:20px;margin:0 0 4px}.tr p.hint{margin:0 0 10px;color:#b9a68c;font-size:14px}
+.tr .vt{display:block;margin-top:5px;font-style:italic;color:#704214}
 .tr ol{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .tr li button{all:unset;display:block;cursor:pointer;padding:8px 10px;border:1px solid #3a2e23;border-radius:4px;width:100%;box-sizing:border-box;font-size:15px;color:#efe4cf;background:none;min-height:0}
 .tr li button:hover,.tr li button:focus-visible{border-color:#f2c14e}
@@ -543,12 +544,12 @@ const lbPg=document.getElementById('lbPg'),lbBox=document.getElementById('lbBox'
 function fit(){lbPg.style.width=(lbV.clientWidth*zf)+'px';placeBox(false)}
 function placeBox(scroll){
  if(!curT||curPart<0){lbBox.hidden=true;return}
- const [lab,txt,y0,y1]=curT.parts[curPart],x0=curT.x[0],x1=curT.x[1];
+ const [lab,txt,y0,y1,vt,xx]=curT.parts[curPart],x0=(xx||curT.x)[0],x1=(xx||curT.x)[1];
  Object.assign(lbBox.style,{left:x0*100+'%',top:y0*100+'%',width:(x1-x0)*100+'%',height:(y1-y0)*100+'%'});lbBox.hidden=false;
  if(scroll){const h=lbPg.offsetHeight;lbV.scrollTo({top:Math.max(0,y0*h-40),left:Math.max(0,x0*lbPg.offsetWidth-20),behavior:'smooth'})}}
 function openLb(src,cap,link){lbI.src=src;lbI.alt=cap;document.getElementById('lbT').textContent=cap;zf=1;curT=TRANS[src]||null;curPart=-1;
  document.getElementById('lbF').innerHTML=link?`<a href="${esc(link)}" target="_blank" rel="noopener">Bekijk bij het archief</a>`:'<span>Kopie uit het eigen onderzoeksarchief</span>';
- if(curT){lbTr.innerHTML=`<h3>Lees de akte</h3><p class="hint">Klik op een deel: het wordt aangewezen op de scan. De spelling is die van de akte. Een (?) betekent: lastig te lezen.</p><ol>${curT.parts.map((p,i)=>`<li><button data-part="${i}" aria-pressed="false"><b>${esc(p[0])}</b>${esc(p[1])}</button></li>`).join('')}</ol>`}
+ if(curT){lbTr.innerHTML=`<h3>Lees de akte</h3><p class="hint">Klik op een deel: het wordt aangewezen op de scan. De spelling is die van de akte. Een (?) betekent: lastig te lezen.</p><ol>${curT.parts.map((p,i)=>`<li><button data-part="${i}" aria-pressed="false"><b>${esc(p[0])}</b>${esc(p[1])}${p[4]?`<i class="vt">Vertaling: ${esc(p[4])}</i>`:''}</button></li>`).join('')}</ol>`}
  lbTr.hidden=!curT;lbTx.hidden=!curT;lbTx.setAttribute('aria-pressed','true');lbW.classList.toggle('has',!!curT);lbBox.hidden=true;
  lb.showModal();lbV.scrollTo(0,0);requestAnimationFrame(fit)}
 lbTr.addEventListener('click',e=>{const b=e.target.closest('[data-part]');if(!b)return;curPart=+b.dataset.part;
