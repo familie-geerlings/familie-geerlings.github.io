@@ -43,6 +43,13 @@ header.top nav a{text-decoration:none;opacity:.85}header.top nav a:hover,header.
 .facts b{display:block;font:700 34px/1 "EB Garamond",Georgia,serif}
 .facts span{font-size:14px;opacity:.85}
 @media(max-width:760px){.hero{grid-template-columns:1fr}}
+.home{text-decoration:none}.home:hover{text-decoration:underline;text-decoration-thickness:2px}
+.back{margin-left:8px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--side);padding:6px 12px;cursor:pointer;color:var(--ink);border-radius:2px;min-height:40px}
+.back:hover{border-color:var(--sepia)}
+.intro{max-width:760px;font-size:19px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px;margin:22px 0}
+.tile{display:block;text-align:left;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--side);padding:16px 18px;cursor:pointer;color:var(--ink);border-radius:2px}
+.tile:hover{border-color:var(--sepia)}.tile b{font-family:"EB Garamond",Georgia,serif;font-size:23px;display:block;margin-bottom:4px}.tile span{font-size:15px;color:var(--mute)}
 .tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 .tabs .wrap{display:flex;gap:4px;overflow-x:auto}
 .tabs button{flex:none;background:none;border:0;border-bottom:3px solid transparent;padding:14px 14px 11px;color:var(--ink);cursor:pointer;min-height:44px;white-space:nowrap}
@@ -212,9 +219,9 @@ const kids={};PERSONS.forEach(p=>[p.f,p.m].forEach(x=>{if(x)(kids[x]=kids[x]||[]
 const ARCH={MAT:"Matricula, Bistum Münster (licentie CC BY-NC-ND 2.0)",ELO:"Erfgoed Leiden en Omstreken",NHA:"Noord-Hollands Archief",WFA:"Westfries Archief",WBA:"West-Brabants Archief",NLE:"Nieuw Land Erfgoedcentrum",FAM:"Familiearchief",NA:"Nationaal Archief",FS:"FamilySearch",NOV:"NoVaTo",LIT:"Uitgave",'':"Krant"};
 const LBL={z:["zeker","Gelezen in de akte of het kerkboek zelf."],w:["waarschijnlijk","Uit een index, of goed onderbouwd maar niet direct bewezen."],o:["onzeker","Alleen uit een online stamboom of een onzekere lezing. Nog controleren."]};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const TABS=["stamboom","verhalen","kaart","tijdlijn","beroepen","vragen","feiten","bronnen","zoeken"];
+const TABS=["start","stamboom","verhalen","kaart","tijdlijn","beroepen","vragen","feiten","bronnen","zoeken"];
 const app=document.getElementById('app');
-let side=SITE,tab='stamboom',focus=null,q='',bq='';
+let side=SITE,tab='start',focus=null,q='',bq='';
 
 // generaties per kant
 const GEN={};
@@ -243,17 +250,35 @@ function shell(inner){
  const scans=new Set(srcsOf(side).filter(x=>x.s[2]).map(x=>x.s[2])).size;
  return `<header class="top" style="--side:${s.color}"><div class="wrap">
   <nav aria-label="Pagina"><span>Stamboom</span></nav>
-  <div class="hero"><div><h1>Familie ${esc(s.name)}</h1><p style="font-size:20px;margin:0">${esc(s.sub)}</p>
+  <div class="hero"><div><h1><a href="./" data-tab="start" class="home" title="Naar de startpagina">Familie ${esc(s.name)}</a></h1><p style="font-size:20px;margin:0">${esc(s.sub)}</p>
    <div class="facts"><div><b>${ppl.length}</b><span>voorouders</span></div><div><b>${GEN[side].length}</b><span>generaties</span></div><div><b>${Math.min(...ys)}</b><span>oudste jaartal</span></div><div><b>${scans}</b><span>scans</span></div></div></div>
    <figure style="margin:0"><img src="${hero.img}" alt="${esc(hero.cap)}" data-zoom="${hero.src}" data-cap="${esc(hero.cap)}"><small>${esc(hero.cap)}</small></figure></div>
  </div></header>
  <div class="tabs" style="--side:${s.color}"><div class="wrap" role="tablist">
-  ${[["stamboom","Stamboom"],["verhalen","Verhalen"],["kaart","Kaart"],["tijdlijn","Tijdlijn"],["beroepen","Beroepen"],["vragen","Open vragen"],["feiten","Feiten en cijfers"],["bronnen","Bronnen"],["zoeken","Zoeken"]].map(([k,t])=>`<button role="tab" data-tab="${k}" aria-selected="${tab===k}">${t}</button>`).join('')}
+  ${[["start","Start"],["stamboom","Stamboom"],["verhalen","Verhalen"],["kaart","Kaart"],["tijdlijn","Tijdlijn"],["beroepen","Beroepen"],["vragen","Open vragen"],["feiten","Feiten en cijfers"],["bronnen","Bronnen"],["zoeken","Zoeken"]].map(([k,t])=>`<button role="tab" data-tab="${k}" aria-selected="${tab===k}">${t}</button>`).join('')}
  </div></div>
  <div style="--side:${s.color}">${inner}</div>
  <footer><div class="wrap">Levende personen staan er als "Levend", zonder naam of gegevens. Labels: ${lbl('z')} ${esc(LBL.z[1])} ${lbl('w')} ${esc(LBL.w[1])} ${lbl('o')} ${esc(LBL.o[1])}<br>
  ${side==='G'?'Kerkboekscans uit Diestedde en Sünninghausen: Matricula, Bistum Münster, licentie CC BY-NC-ND 2.0, niet-commercieel. ':''}Akten uit Nederlandse archieven met bronvermelding en link naar het archief.
  Ziet u een fout of heeft u een aanvulling? Mail de samensteller: <a href="mailto:stamboomonderzoeken@icloud.com">stamboomonderzoeken@icloud.com</a>.</div></footer>`}
+
+function startPane(){
+ const s=SIDES[side],st=P[s.start],ss=STORIES[side]||[];
+ const T=[["stamboom","Stamboom",`Begin bij ${st.n} en klik zo generatie na generatie terug in de tijd.`,s.start],
+  ["verhalen","Verhalen",`${ss.length} verhalen, van ${ss.length?esc(ss[0].era):''} tot ${ss.length?esc(ss[ss.length-1].era):''}, over de levens achter de namen.`],
+  ["kaart","Kaart","Waar de voorouders geboren werden, trouwden en stierven."],
+  ["tijdlijn","Tijdlijn","De familie naast de grote gebeurtenissen van hun tijd."],
+  ["beroepen","Beroepen","Wat ze deden voor de kost, met uitleg bij vergeten beroepen."],
+  ["vragen","Open vragen","Wat we nog niet weten. Misschien weet u het?"],
+  ["feiten","Feiten en cijfers","Hoe oud ze werden en welke voornamen steeds terugkomen."],
+  ["bronnen","Bronnen","Alle akten en kerkboekscans, met inzoomen."],
+  ["zoeken","Zoeken","Zoek op naam of plaats."]];
+ return `<section class="pane"><div class="wrap">
+ <h2>Welkom</h2>
+ <p class="intro">Dit is de stamboom van de familie ${esc(s.name)}: ${esc(s.sub.charAt(0).toLowerCase()+s.sub.slice(1))}. Alles is uitgezocht in akten, kerkboeken en kranten, en bij elke voorouder staat waar het vandaan komt. Waar wil je beginnen?</p>
+ <div class="tiles">${T.map(([k,t,d,f])=>`<button class="tile" data-tab="${k}"${f?` data-focus="${esc(f)}"`:''}><b>${t}</b><span>${d}</span></button>`).join('')}</div>
+ <p class="legend">Via de tab Start bovenaan, of door op de familienaam te klikken, kom je altijd weer hier terug.</p>
+ </div></section>`}
 
 function treePane(){
  const p=P[focus],f=p.f,m=p.m;
@@ -277,7 +302,8 @@ function treePane(){
  rows.push(det);
  if(ch.length)rows.push(`<div class="conn"></div><div class="row">${ch.map(c=>card(c)).join('')}</div>`);
  const gens=GEN[side].map((l,i)=>`<div class="gen"><h3>Generatie ${i+1}<small>${genName(i+1)}</small></h3><div class="chips">${l.map(id=>`<button class="chip ${id===focus?'on':''}" data-p="${esc(id)}"><i style="background:var(--${P[id].c||'w'})"></i>${esc(P[id].n)}</button>`).join('')}</div></div>`).join('');
- return `<section class="pane"><div class="wrap"><p class="legend">Klik op een ouder of kind om door de stamboom te lopen. Onderaan staan alle generaties.</p>
+ const st=SIDES[side].start;
+ return `<section class="pane"><div class="wrap"><p class="legend">Klik op een ouder of kind om door de stamboom te lopen. Onderaan staan alle generaties.${focus!==st?` <button class="back" data-p="${esc(st)}">↺ Terug naar ${esc(P[st].n)}</button>`:''}</p>
  <div class="tree">${rows.join('')}</div>${fanPane()}<div class="gens"><h2>Alle generaties</h2>${gens}</div></div></section>`}
 
 function thumb(s,p){
@@ -486,14 +512,14 @@ function factPane(){
  </div></section>`}
 
 function render(){
- const t=location.hash.slice(1);if(TABS.includes(t))tab=t;
+ const t=location.hash.slice(1);tab=TABS.includes(t)?t:'start';
  if(!focus||!P[focus])focus=SIDES[side].start;
  document.title="Familie "+SIDES[side].name;
- const pane={stamboom:treePane,verhalen:storyPane,kaart:mapPane,tijdlijn:timePane,beroepen:jobPane,vragen:qPane,feiten:factPane,bronnen:srcPane,zoeken:searchPane}[tab]();
+ const pane={start:startPane,stamboom:treePane,verhalen:storyPane,kaart:mapPane,tijdlijn:timePane,beroepen:jobPane,vragen:qPane,feiten:factPane,bronnen:srcPane,zoeken:searchPane}[tab]();
  app.innerHTML=shell(pane);
 }
 function go(id){const p=P[id];if(!p||p.living)return;focus=id;tab='stamboom';
- history.replaceState(null,'',location.pathname+location.search);render();
+ history.replaceState(null,'','#stamboom');render();
  document.querySelector('.tree')?.scrollIntoView({block:'start'})}
 
 app.addEventListener('click',e=>{
@@ -501,7 +527,7 @@ app.addEventListener('click',e=>{
  const rg=e.target.closest('[data-region]');if(rg){region=+rg.dataset.region;render();return}
  const pl=e.target.closest('[data-place]');if(pl){selPlace=pl.dataset.place;if(pl.tagName==='BUTTON'){region=0}render();if(pl.tagName==='BUTTON')document.querySelector('.map')?.scrollIntoView({block:'center'});return}
  const pb=e.target.closest('[data-p]');if(pb){e.preventDefault();go(pb.dataset.p);return}
- const tb=e.target.closest('[data-tab]');if(tb){tab=tb.dataset.tab;history.replaceState(null,'',tab==='stamboom'?location.pathname+location.search:'#'+tab);render();
+ const tb=e.target.closest('[data-tab]');if(tb){e.preventDefault();if(tb.dataset.focus)focus=tb.dataset.focus;tab=tb.dataset.tab;history.replaceState(null,'',tab==='start'?location.pathname+location.search:'#'+tab);render();
   document.querySelector('.tabs')?.scrollIntoView({block:'start'})}
 });
 app.addEventListener('input',e=>{
