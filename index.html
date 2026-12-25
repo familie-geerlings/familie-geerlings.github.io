@@ -514,14 +514,15 @@ function factPane(){
  </div></section>`}
 
 function render(){
- const t=location.hash.slice(1);tab=TABS.includes(t)?t:'start';
+ const [t,pid]=location.hash.slice(1).split('/');tab=TABS.includes(t)?t:'start';
+ if(pid&&P[pid]&&!P[pid].living)focus=pid;
  if(!focus||!P[focus])focus=SIDES[side].start;
  document.title="Familie "+SIDES[side].name;
  const pane={start:startPane,stamboom:treePane,verhalen:storyPane,kaart:mapPane,tijdlijn:timePane,beroepen:jobPane,vragen:qPane,feiten:factPane,bronnen:srcPane,zoeken:searchPane}[tab]();
  app.innerHTML=shell(pane);
 }
 function go(id){const p=P[id];if(!p||p.living)return;focus=id;tab='stamboom';
- history.replaceState(null,'','#stamboom');render();
+ history.replaceState(null,'','#stamboom/'+id);render();
  document.querySelector('.tree')?.scrollIntoView({block:'start'})}
 
 app.addEventListener('click',e=>{
