@@ -83,6 +83,42 @@ section.pane{padding:28px 0 60px}
 .chip.on{background:var(--side);color:#fff;border-color:var(--side)}
 .chip i{font-style:normal;display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:middle}
 @media(max-width:600px){.gen{grid-template-columns:1fr}.focus dl{grid-template-columns:1fr}.focus dt{margin-top:6px}}
+/* drie generaties: elk paar hangt met een lijn aan het kind eronder */
+.drie{--tussen:16px;--lucht:32px;display:grid;grid-template-columns:7em minmax(0,1fr);row-gap:var(--lucht);width:100%}
+.drie>h3{align-self:center;margin:0;font:400 16px/1.3 Georgia,serif;color:var(--mute)}
+.rij{display:grid;grid-template-columns:1fr 1fr;gap:var(--tussen)}.rij>.paar{grid-column:1/-1}.kant{display:grid}
+.paar{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:var(--tussen)}
+.paar::before,.paar::after{content:"";position:absolute;top:50%;border:0 solid var(--lijn)}
+.paar::before{left:25%;right:25%;border-top-width:2px}.paar::after{left:calc(50% - 1px);bottom:calc(-1*var(--lucht));border-left-width:2px}
+.drie,.boom{--lijn:light-dark(#b8a27c,#6b5946)}
+.doos{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:10px 8px;text-align:center;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--side);border-radius:2px;overflow-wrap:anywhere}
+.doos small,.doos .dt{font-size:14px;line-height:1.35;color:var(--mute)}
+.doos.los{border-style:dashed;border-top-width:2px}.doos.leeg{border:1px dashed var(--line);background:none;color:var(--mute)}
+.ouders .doos{justify-self:center;width:min(100%,320px)}.kant.geen,p.geen{align-self:center;padding:0 12px;text-align:center;color:var(--mute);font-size:15px}p.geen{grid-column:1/-1}
+.nmk{background:none;border:0;padding:3px 0;font-weight:700;color:var(--ink);cursor:pointer;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px;overflow-wrap:anywhere}
+.nmk:hover{text-decoration-color:currentColor}
+.meer{background:none;border:0;padding:8px 4px;min-height:36px;font-size:14px;color:var(--sepia);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.zelf{grid-column:1/-1;display:grid;justify-items:center;width:100%}
+@media(max-width:700px){.drie{grid-template-columns:minmax(0,1fr);--tussen:10px;row-gap:12px}.drie>.rij.ouders{margin-bottom:20px}.rij:not(.ouders){grid-template-columns:1fr;gap:12px}.kant .paar::after{display:none}}
+/* de hele lijn terug */
+.boom{--in:28px;width:100%;overflow-x:auto;padding:6px 0 10px}
+.tak{position:relative}.tak .tak{margin-left:var(--in)}
+.mens{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;min-height:44px}
+.mens>span{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:0 10px;margin-left:var(--in)}.eerste>.mens>span{margin-left:0}
+.mens .nmk{text-align:left}.mens .dt{font-size:14px;color:var(--mute)}.mens .ik{background:var(--card);padding:2px 10px;border:1px solid var(--line);border-left:4px solid var(--side)}
+.tak .tak>.mens::before,.tak .tak>.mens::after,.va>.mo::before,.mo>.va::before{content:"";position:absolute;border:0 solid var(--lijn)}
+.tak .tak>.mens::before{left:calc(12px - var(--in));width:calc(var(--in)*2 - 20px);height:50%;border-left-width:2px}
+.tak .tak>.mens::after{left:12px;top:50%;bottom:50%}.tak .tak>.op::after{top:0;border-left-width:2px}.tak .tak>.neer::after{bottom:0;border-left-width:2px}
+.tak .va>.mens::before{top:50%;border-top-width:2px}.tak .mo>.mens::before{bottom:50%;border-bottom-width:2px}
+.va>.mo::before,.mo>.va::before{top:0;bottom:0;left:calc(12px - var(--in)*2);border-left-width:2px}
+.tak .tak.los>.mens::before{border-style:dashed}
+@media(max-width:600px){.boom{--in:20px}.mens>span{flex-direction:column;gap:0}.mens .meer{padding:4px 0 8px}}
+/* levensverhaal, laatst bijgewerkt */
+.zin{font-size:20px;line-height:1.6;max-width:52ch;margin:14px 0 6px}
+.klein{font-size:15px;color:var(--mute);margin:0 0 10px}
+.focus dd .lbl{margin-left:4px}
+.nieuws{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--side);padding:16px 20px;border-radius:2px;margin:22px 0}
+.nieuws h3{margin:0}.nieuws ul{list-style:none;margin:10px 0 0;padding:0}.nieuws li{padding:10px 0;border-top:1px dotted var(--line);max-width:80ch}
 /* stories */
 .story{display:grid;grid-template-columns:9em minmax(0,1fr);gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}
 .story .era{font:700 20px "EB Garamond",Georgia,serif;color:var(--side)}
@@ -172,7 +208,11 @@ dialog::backdrop{background:#000c}
 .fan .fs:hover path,.fan .fs:focus path{stroke:var(--ink);stroke-width:2.5}
 .fan .fs.on path{stroke:var(--ink);stroke-width:3}
 .fan .z{fill:var(--z)}.fan .w{fill:var(--w)}.fan .o{fill:var(--o)}.fan .x{fill:var(--card);stroke:var(--line)!important;stroke-dasharray:3 3}
+.fan .v0{fill:color-mix(in oklab,var(--side) 9%,var(--card))}.fan .v1{fill:color-mix(in oklab,var(--side) 27%,var(--card))}.fan .v2{fill:color-mix(in oklab,var(--side) 50%,var(--card))}
+.fan .v3{fill:var(--side)}.fan .v4{fill:color-mix(in oklab,var(--side) 72%,light-dark(#000,#fff))}
+.fkey{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:15px;color:var(--mute);margin:0 0 12px}.fan.fkey svg{display:inline-block;width:18px;height:18px;vertical-align:-4px;margin-right:6px}.fkey rect{stroke:var(--line)}
 .fan text{fill:#fff;font-family:Georgia,serif;pointer-events:none}
+.fan .v0~text,.fan .v1~text,.fan .v2~text{fill:var(--ink)}.fan .v4~text{fill:light-dark(#fff,#1c1611)}
 .fan .gl{fill:var(--mute);font-size:13px}
 /* handtekeningen */
 .sigs{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:10px 0 6px}
@@ -213,14 +253,14 @@ dialog::backdrop{background:#000c}
  </div>
 </dialog>
 
-<script src="data.js?v=1d5827e4"></script>
+<script src="data.js?v=2b39eeae"></script>
 <script src="thumbs.js?v=5886affb"></script>
 <script>
 {
 const P={};PERSONS.forEach(p=>P[p.id]=p);
 const kids={};PERSONS.forEach(p=>[p.f,p.m].forEach(x=>{if(x)(kids[x]=kids[x]||[]).push(p.id)}));
 const ARCH={SAB:"Stadsarchief Breda",BHIC:"Brabants Historisch Informatie Centrum",GRA:"Groninger Archieven",SOZ:"Stichting Oud Zoeterwoude",RHL:"RHC Rijnstreek en Lopikerwaard",MAT:"Matricula, Bistum Münster (licentie CC BY-NC-ND 2.0)",ELO:"Erfgoed Leiden en Omstreken",NHA:"Noord-Hollands Archief",WFA:"Westfries Archief",WBA:"West-Brabants Archief",NLE:"Nieuw Land Erfgoedcentrum",DAR:"Drents Archief",FAM:"Familiearchief",NA:"Nationaal Archief",FS:"FamilySearch",NOV:"NoVaTo",LIT:"Uitgave",'':"Krant"};
-const LBL={z:["zeker","Gelezen in de akte of het kerkboek zelf."],w:["waarschijnlijk","Uit een index, of goed onderbouwd maar niet direct bewezen."],o:["onzeker","Alleen uit een online stamboom of een onzekere lezing. Nog controleren."]};
+const LBL={z:["zeker","Gelezen in de akte of het kerkboek zelf."],w:["waarschijnlijk","Uit een index, of goed onderbouwd maar niet zelf in een akte gelezen."],o:["onzeker","Alleen uit een online stamboom of een onzekere lezing. Nog controleren."]};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const TABS=["start","stamboom","verhalen","kaart","tijdlijn","beroepen","vragen","feiten","bronnen","zoeken"];
 const app=document.getElementById('app');
@@ -262,7 +302,7 @@ function shell(inner){
   ${[["start","Start"],["stamboom","Stamboom"],["verhalen","Verhalen"],["kaart","Kaart"],["tijdlijn","Tijdlijn"],["beroepen","Beroepen"],["vragen","Open vragen"],["feiten","Feiten en cijfers"],["bronnen","Bronnen"],["zoeken","Zoeken"]].map(([k,t])=>`<button role="tab" data-tab="${k}" aria-selected="${tab===k}">${t}</button>`).join('')}
  </div></div>
  <div style="--side:${s.color}">${inner}</div>
- <footer><div class="wrap">Levende personen staan er alleen met voor- en achternaam, zonder andere gegevens. Labels: ${lbl('z')} ${esc(LBL.z[1])} ${lbl('w')} ${esc(LBL.w[1])} ${lbl('o')} ${esc(LBL.o[1])}<br>
+ <footer><div class="wrap">Levende personen staan er alleen met voor- en achternaam, zonder andere gegevens. Bij elk gegeven staat hoe zeker het is: ${lbl('z')} ${esc(LBL.z[1])} ${lbl('w')} ${esc(LBL.w[1])} ${lbl('o')} ${esc(LBL.o[1])}<br>
  ${'Kerkboekscans uit Diestedde en Sünninghausen: Matricula, Bistum Münster, licentie CC BY-NC-ND 2.0, niet-commercieel. '}Akten uit Nederlandse archieven met bronvermelding en link naar het archief.
  Ziet u een fout of heeft u een aanvulling? Mail de samensteller: <a href="mailto:stamboomonderzoeken@icloud.com">stamboomonderzoeken@icloud.com</a>.</div></footer>`}
 
@@ -281,20 +321,99 @@ function startPane(){
  <h2>Welkom</h2>
  <p class="intro">Dit is de stamboom van de familie ${esc(s.name)}: ${esc(s.sub.charAt(0).toLowerCase()+s.sub.slice(1))}. Alles is uitgezocht in akten, kerkboeken en kranten, en bij elke voorouder staat waar het vandaan komt. Waar wil je beginnen?</p>
  <div class="tiles">${T.map(([k,t,d,f])=>`<button class="tile" data-tab="${k}"${f?` data-focus="${esc(f)}"`:''}><b>${t}</b><span>${d}</span></button>`).join('')}</div>
+ ${NIEUWS.length?`<section class="nieuws"><h3>Laatst bijgewerkt: ${esc(NIEUWS[0][0])}</h3><ul>${NIEUWS.slice(0,6).map(([d,id,t])=>`<li>${d===NIEUWS[0][0]?'':`<b>${esc(d)}.</b> `}${esc(t)} <button class="meer" data-p="${esc(id)}">Bekijk ${esc(P[id].n.replace(/\s*\(.*?\)/g,''))}</button></li>`).join('')}</ul></section>`:''}
  <p class="legend">Via de tab Start bovenaan, of door op de familienaam te klikken, kom je altijd weer hier terug.</p>
  </div></section>`}
 
+// ---------- levensverhaal in gewone zinnen (zelfde opzet als in de familie-app)
+const MAAND={jan:"januari",feb:"februari",mrt:"maart",apr:"april",mei:"mei",jun:"juni",jul:"juli",aug:"augustus",sep:"september",okt:"oktober",nov:"november",dec:"december"};
+const hoofd=t=>t.charAt(0).toUpperCase()+t.slice(1);
+const vn=p=>esc(nm(p).split(' ')[0]);
+const enz=l=>l.length>1?l.slice(0,-1).join(', ')+' en '+l[l.length-1]:l.join('');
+const opJaar=(a,b)=>(yr(a.b)||yr(a.d)||9999)-(yr(b.b)||yr(b.d)||9999);
+/* "waarschijnlijk gedoopt 29 mrt 1766, Diestedde (index)" uit elkaar halen */
+function moment(t){
+ if(!t)return null;
+ const index=/index\)/.test(t);let doop='';
+ t=t.replace(/\s*\(index\)|; index(?=\))/,'').replace(/[;,]?\s*\(?(gedoopt|begraven) ([^);]+)\)?$/,(x,w,d,i)=>{if(!i||/^(mogelijk|waarschijnlijk)$/.test(t.slice(0,i).trim()))return x;doop=[w,d];return ''});
+ let twijfel='',wat='';
+ t=t.replace(/^(mogelijk|waarschijnlijk) /,(_,x)=>{twijfel=x+' ';return ''}).replace(/^(gedoopt|begraven) /,(_,x)=>{wat=x;return ''});
+ let datum='',plaats=t;
+ const m=/^(.*?\d{4}(?:–\d{4})?)(?:,\s*|\s+)?(.*)$/.exec(t);
+ if(m){datum=m[1];plaats=m[2].replace(/^\(([^()]*)\)$/,'$1')}
+ const mooi=x=>x.replace(/\bca\. /,'rond ').replace(/\b(jan|feb|mrt|apr|mei|jun|jul|aug|sep|okt|nov|dec)\b/g,x=>MAAND[x]);
+ datum=mooi(datum);if(doop)doop[1]=mooi(doop[1]);
+ const tussen=/^rond (\d{4})–(\d{4})$/.exec(datum);
+ const wanneer=!datum?'':tussen?`tussen ${tussen[1]} en ${tussen[2]}`:/^\d{1,2} /.test(datum)?'op '+datum:/^(rond|vóór|na) /.test(datum)?datum:'in '+datum;
+ return {index,twijfel,wat,wanneer,plaats,doop,dag:/^\d{1,2} \S+ \d{4}$/.test(datum)}}
+const waar=pl=>{if(!pl)return '';const n=pl.replace(/ \((aanname|lezing waarschijnlijk)\)$/,'');return `${n===pl?'':' waarschijnlijk'} ${n==='Urk'?'op':'in'} ${esc(n)}`};
+const MISS={w:'waarschijnlijk ',o:'mogelijk '};
+function verhaal(id){
+ const p=P[id],[hij,zijn,ouder]=p.s==='v'?['zij','haar','moeder']:['hij','zijn','vader'],Hij=hoofd(hij);
+ const wie=q=>q.living?vn(q):`<a href="#" data-p="${esc(q.id)}">${vn(q)}</a>`;
+ const g=moment(p.b),o=moment(p.d),z=[],naam=vn(p);
+ if(g){const extra=g.doop?` en ${/^\d/.test(g.doop[1])?'op ':''}${esc(g.doop[1])} gedoopt`:'';
+  z.push(`${naam} werd ${g.twijfel}${esc(g.wanneer)}${waar(g.plaats)} ${g.wat||'geboren'}${extra}.`)}
+ else z.push(o?`Wanneer ${naam} werd geboren, weten we niet.`:`Van ${naam} weten we niet wanneer ${hij} leefde.`);
+ if(p.o){const gewoon=/^[a-zë ]+(, [a-zë ]+)*$/.test(p.o)&&!/later|mogelijk/.test(p.o);
+  z.push(gewoon?`${Hij} was ${esc(enz(p.o.split(', ')))}.`:`Als beroep staat genoteerd: ${esc(p.o)}.`)}
+ if(o){const beg=o.wat==='begraven';let oud='';
+  if(g&&g.twijfel);else if(g&&g.dag&&o.dag)oud=(g.wat||beg?'ongeveer ':'')+leeftijd(p);else if(yr(p.b)&&yr(p.d)&&!/–/.test(p.b)&&!/^vóór/.test(p.d))oud='ongeveer '+(yr(p.d)-yr(p.b));
+  const na=o.doop?` en ${/^\d/.test(o.doop[1])?'op ':''}${esc(o.doop[1])} begraven`:'';
+  z.push(`${Hij} ${beg?'werd':na?'is':'overleed'} ${o.twijfel}${esc(o.wanneer)}${waar(o.plaats)}${beg?' begraven':na?' overleden'+na:''}${oud!==''?`, ${oud} jaar oud`:''}.`)}
+ else if(g)z.push(`Wanneer ${hij} overleed, weten we niet.`);
+ const F=P[p.f],M=P[p.m];
+ if(F&&M&&p.zk.f===p.zk.m)z.push(`${hoofd(zijn)} ouders waren ${MISS[p.zk.f]||''}${wie(F)} en ${wie(M)}.`);
+ else if(F||M)z.push(hoofd([F&&['f','vader',F],M&&['m','moeder',M]].filter(Boolean).map(([r,w,q],i)=>`${zijn} ${w} ${i?'':'was '}${MISS[p.zk[r]]||''}${wie(q)}`).join(' en '))+'.');
+ const per=new Map();
+ (kids[id]||[]).map(k=>P[k]).sort(opJaar).forEach(k=>{const q=k.f===id?k.m:k.f,c=k.zk[k.f===id?'f':'m'],s=(q||'')+'|'+c;if(!per.has(s))per.set(s,[q,c,[]]);per.get(s)[2].push(k)});
+ for(const [q,c,l] of per.values())z.push(`${q&&P[q]?`${naam} en ${wie(P[q])} waren`:`${naam} was`} ${MISS[c]||''}de ${q&&P[q]?'ouders':ouder} van ${enz(l.map(wie))}.`);
+ return z.join(' ').replace(/ {2,}/g,' ')}
+function leeftijd(p){const a=fullDate(p.b),b=fullDate(p.d);let n=b.getFullYear()-a.getFullYear();if(b.getMonth()<a.getMonth()||(b.getMonth()===a.getMonth()&&b.getDate()<a.getDate()))n--;return n}
+
+// ---------- hoe ver is iemand uitgezocht: 0 tot 4
+function ver(p){
+ const vast=t=>Boolean(yr(t))&&!/ca\.|mogelijk|waarschijnlijk|aanname|vóór|–/.test(t);
+ const l=[['geboorte of doop',vast(p.b)],['overlijden',vast(p.d)],['beide ouders',Boolean(p.f&&p.m)],['een scan van een akte',(p.src||[]).some(s=>s[2])]];
+ return {n:l.filter(x=>x[1]).length,mist:l.filter(x=>!x[1]).map(x=>x[0])}}
+
+// ---------- drie generaties en de hele lijn terug
+const terug=id=>{const w=new Set(),op=i=>{if(i&&P[i]&&!w.has(i)){w.add(i);op(P[i].f);op(P[i].m)}};op(P[id].f);op(P[id].m);return w};
+const naamKnop=p=>p.living?`<b>${esc(nm(p))}</b>`:`<button class="nmk" data-p="${esc(p.id)}">${esc(p.n)}</button>`;
+const jaren=p=>p.living?'':[yr(p.b),yr(p.d)].map(x=>x||'?').join('–').replace('?–?','jaren onbekend');
+const los=(kind,r)=>(kind.zk[r]||'z')==='z'?'':' los';
+let lijn=false;const open=new Map();
+function drie(id){
+ const p=P[id];
+ const doos=(kind,r,oud)=>{const q=P[kind[r]],rol=`${r==='f'?'Vader':'Moeder'} van ${vn(kind)}`;
+  if(!q)return `<div class="doos leeg"><small>${rol}</small><span>nog niet gevonden</span></div>`;
+  const n=oud?terug(q.id).size:0;
+  return `<div class="doos${los(kind,r)}"><small>${rol}</small>${naamKnop(q)}<span class="dt">${jaren(q)}</span>${n?`<button class="meer" data-p="${esc(q.id)}">+ ${n} verder terug</button>`:''}</div>`};
+ const paar=(k,oud)=>`<div class="paar">${doos(k,'f',oud)}${doos(k,'m',oud)}</div>`;
+ const F=P[p.f],M=P[p.m],heeft=q=>q&&(q.f||q.m);
+ const kant=q=>heeft(q)?`<div class="kant">${paar(q,true)}</div>`:`<div class="kant geen">${q?`De ouders van ${vn(q)} zijn nog niet gevonden.`:''}</div>`;
+ return `${heeft(F)||heeft(M)?`<h3>Grootouders</h3><div class="rij">${kant(F)}${kant(M)}</div>`:''}${F||M?`<h3>Ouders</h3><div class="rij ouders">${paar(p,false)}</div>`:`<p class="geen">De ouders van ${vn(p)} zijn nog niet gevonden.</p>`}`}
+function heleLijn(id){
+ const tak=(q,diep,r,kind)=>{const ou=q.f||q.m,isOpen=open.get(q.id)??diep<3,n=ou?terug(q.id).size:0;
+  const t=isOpen?'inklappen':`+ ${n} verder terug`,op=isOpen&&P[q.f],neer=isOpen&&P[q.m];
+  return `<div class="tak ${r==='f'?'va':r==='m'?'mo':'eerste'}${kind?los(kind,r):''}">${op?tak(P[q.f],diep+1,'f',q):''}<div class="mens${op?' op':''}${neer?' neer':''}"><span${diep?'':' class="ik"'}>${naamKnop(q)} <span class="dt">${kind?`${r==='f'?'vader':'moeder'} van ${vn(kind)}, `:''}${jaren(q)}</span>${ou&&diep?`<button class="meer" data-tak="${esc(q.id)}" aria-expanded="${isOpen}" aria-label="${t}: ${esc(q.n)}">${t}</button>`:''}</span></div>${neer?tak(P[q.m],diep+1,'m',q):''}</div>`};
+ return `<p class="legend" style="margin:0">Boven elke naam staat de vader, eronder de moeder.</p><div class="bar" style="margin:0"><button class="seg" data-alles="1">Alles uitklappen</button><button class="seg" data-alles="0">Alles inklappen</button></div><div class="boom">${tak(P[id],0,'',null)}</div>`}
+
 function treePane(){
- const p=P[focus],f=p.f,m=p.m;
- const ch=(kids[focus]||[]);
- const partners=[...new Set(ch.map(c=>P[c].f===focus?P[c].m:P[c].f).filter(Boolean))];
- const rows=[];
- rows.push(`<div class="row">${card(f)}${card(m)}</div><div class="conn"></div>`);
- let det=`<div class="focus"><h2>${esc(nm(p))} ${lbl(p.c)}</h2>${p.alt?`<p class="alt">${esc(p.alt)}</p>`:''}<dl>
-  ${p.b?`<dt>Geboren</dt><dd>${esc(p.b)}</dd>`:''}${p.d?`<dt>Overleden</dt><dd>${esc(p.d)}</dd>`:''}
+ const p=P[focus],ch=(kids[focus]||[]).map(c=>P[c]).sort(opJaar);
+ const partners=[...new Set(ch.map(c=>c.f===focus?c.m:c.f).filter(Boolean))];
+ const naar=q=>q.living?esc(nm(q)):`<a href="#" data-p="${esc(q.id)}">${esc(q.n)}</a>`;
+ const v=ver(p),ouders=[['f','vader'],['m','moeder']].filter(([r])=>P[p[r]]);
+ const uitIndex=[[p.b,/gedoopt/.test(p.b)?'de doop':'de geboorte'],[p.d,/^begraven/.test(p.d)?'de begrafenis':'het overlijden']].filter(x=>/index\)/.test(x[0]||'')).map(x=>x[1]);
+ let det=`<div class="focus"><h2>${esc(nm(p))}</h2>${p.alt?`<p class="alt">${esc(p.alt)}</p>`:''}
+  <p class="zin">${verhaal(focus)}</p>${uitIndex.length?`<p class="klein">De datum van ${enz(uitIndex)} komt uit een index. De akte zelf is nog niet gelezen.</p>`:''}<dl>
+  ${p.b?`<dt>Geboren</dt><dd>${esc(p.b)} ${lbl(p.zk.b)}</dd>`:''}${p.d?`<dt>Overleden</dt><dd>${esc(p.d)} ${lbl(p.zk.d)}</dd>`:''}
+  ${ouders.map(([r,w])=>`<dt>${hoofd(w)}</dt><dd>${naar(P[p[r]])} ${lbl(p.zk[r])}</dd>`).join('')}
+  ${partners.length?`<dt>Partner</dt><dd>${partners.map(x=>naar(P[x])).join(', ')}</dd>`:''}
+  ${ch.length?`<dt>${ch.length>1?'Kinderen':'Kind'}</dt><dd>${ch.map(c=>`${naar(c)} ${lbl(c.zk[c.f===focus?'f':'m'])}`).join('<br>')}</dd>`:''}
   ${p.o?`<dt>Beroep</dt><dd>${esc(p.o)}</dd>`:''}
-  ${partners.length?`<dt>Partner</dt><dd>${partners.map(x=>P[x].living?esc(nm(P[x])):`<a href="#" data-p="${esc(x)}">${esc(P[x].n)}</a>`).join(', ')}</dd>`:''}
-  <dt>Generatie</dt><dd>${genOf[focus]?`${genOf[focus]} (${genName(genOf[focus])})`:''}</dd></dl>
+  ${genOf[focus]?`<dt>Generatie</dt><dd>${genOf[focus]} (${genName(genOf[focus])})</dd>`:''}
+  <dt>Uitgezocht</dt><dd>${v.n} van de 4${v.mist.length?`. Nog te vinden: ${enz(v.mist)}`:': geboorte of doop, overlijden, ouders en een akte'}</dd></dl>
   ${p.t?`<p>${esc(p.t)}</p>`:''}`;
  const sg=SIGS.filter(x=>x[0]===focus);
  if(sg.length)det+=`<h3>${sg.length>1?'Handtekeningen':'Handtekening'}</h3><div class="sigs">${sg.map(x=>sigFig(x,false)).join('')}</div>`;
@@ -303,12 +422,12 @@ function treePane(){
  if(ln.length)det+=`<ul class="links">${ln.map(s=>`<li>${s[3]?`<a href="${esc(s[3])}" target="_blank" rel="noopener">${esc(s[0])}</a>`:esc(s[0])} <small>(${esc(ARCH[s[1]])})</small></li>`).join('')}</ul>`;
  if(!src.length)det+=`<p style="color:var(--mute);font-size:15px">Bekend uit de akten van een kind of kleinkind.</p>`;
  det+=`</div>`;
- rows.push(det);
- if(ch.length)rows.push(`<div class="conn"></div><div class="row">${ch.map(c=>card(c)).join('')}</div>`);
+ const kaarten=ch.length?`<div class="conn"></div><div class="row">${ch.map(c=>card(c.id)).join('')}</div>`:'';
  const gens=GEN[side].map((l,i)=>`<div class="gen"><h3>Generatie ${i+1+OFF}<small>${genName(i+1+OFF)}</small></h3><div class="chips">${l.map(id=>`<button class="chip ${id===focus?'on':''}" data-p="${esc(id)}"><i style="background:var(--${P[id].c||'w'})"></i>${esc(P[id].n)}</button>`).join('')}</div></div>`).join('');
  const st=SIDES[side].start;
- return `<section class="pane"><div class="wrap"><p class="legend">Klik op een ouder of kind om door de stamboom te lopen. Onderaan staan alle generaties.${focus!==st?` <button class="back" data-p="${esc(st)}">↺ Terug naar ${esc(P[st].n)}</button>`:''}</p>
- <div class="tree">${rows.join('')}</div>${fanPane()}${(SIDES[side].fans||[]).map(x=>fanPane(x.root,x.title,x.intro)).join('')}<div class="gens"><h2>Alle generaties</h2>${gens}</div></div></section>`}
+ return `<section class="pane"><div class="wrap"><p class="legend">Klik op een naam om door de stamboom te lopen. Een stippellijn betekent: waarschijnlijk of niet zeker. Onderaan staan alle generaties.${focus!==st?` <button class="back" data-p="${esc(st)}">↺ Terug naar ${esc(P[st].n)}</button>`:''}</p>
+ <div class="tree">${p.f||p.m?`<button class="seg" data-lijn>${lijn?'Toon drie generaties':'Toon de hele lijn terug'}</button>`:''}
+ ${lijn&&(p.f||p.m)?heleLijn(focus)+det:`<div class="drie">${drie(focus)}<div class="zelf">${det}</div></div>`}${kaarten}</div>${fanPane()}${(SIDES[side].fans||[]).map(x=>fanPane(x.root,x.title,x.intro)).join('')}<div class="gens"><h2>Alle generaties</h2>${gens}</div></div></section>`}
 
 function thumb(s,p){
  const t=(typeof THUMBS!=='undefined'&&THUMBS[s[2]])||s[2];
@@ -318,7 +437,7 @@ function storyPane(){
  return `<section class="pane"><div class="wrap"><p class="legend">Scroll door de verhalen. Naast elk verhaal lopen een kaartje en een akte mee. Klik op de akte om hem groot te bekijken.</p>${STORIES[side].map(s=>{const m=STORYMEDIA[s.title];
  return `<article class="story${m?' sm':''}"><div class="era">${esc(s.era)}</div><div><h2>${esc(s.title)}</h2>${s.text.split('\n\n').map(t=>`<p>${esc(t)}</p>`).join('')}
  <div class="chips">${s.ids.map(id=>`<button class="chip" data-p="${esc(id)}">${esc(P[id].n)}</button>`).join('')}</div></div>${m?`<aside class="smed"><div class="stick">${miniMap(m.places)}${m.scan?`<figure class="sfig">${(()=>{const se=srcsOf(side).find(x=>x.s[2]===m.scan);return thumb([m.cap,se?se.s[1]:'FAM',m.scan,se?se.s[3]||'':''],null)})()}</figure>`:''}</div></aside>`:''}</article>`}).join('')}
- <p class="legend" style="margin-top:18px">Woorden als "vermoedelijk" en "waarschijnlijk" zijn bewust: niet alles is met een akte bewezen. De labels in de stamboom laten per persoon zien hoe zeker het is.</p></div></section>`}
+ <p class="legend" style="margin-top:18px">Woorden als "vermoedelijk" en "waarschijnlijk" zijn bewust: niet alles is met een akte bewezen. De labels in de stamboom laten per gegeven zien hoe zeker het is.</p></div></section>`}
 
 // klein kaartje bij een verhaal
 function miniMap(list){
@@ -346,6 +465,8 @@ function miniMap(list){
  return `<div class="mini"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Kaartje: ${esc(hit.join(', '))}"><rect class="sea" width="${W}" height="${H}"/><path class="land" d="${land}"/><path class="sea" d="${lakes}"/><g class="brd">${brd}</g>${others.map(x=>`<circle class="dot" cx="${X(PLACES[x][1])}" cy="${Y(PLACES[x][0])}" r="2.5"><title>${esc(x)}</title></circle>`).join('')}${rt}${lab}</svg></div>`}
 
 // waaier: kwartierstaat als halve cirkel
+let fanKleur='ver';
+const VER=['alleen een naam, of een schatting','1 van de 4 gevonden','2 van de 4','3 van de 4','alle 4 gevonden'];
 function fanPane(root,title,intro){
  const dep=id=>{const p=P[id];return p?1+Math.max(dep(p.f),dep(p.m)):0};
  root=root||SIDES[side].start;const A={1:root},G=Math.min(root===SIDES[side].start?GEN[side].length:dep(root),9);
@@ -358,7 +479,7 @@ function fanPane(root,title,intro){
    const a0=Math.PI+Math.PI*i/N,a1=Math.PI+Math.PI*(i+1)/N,am=(a0+a1)/2;
    const d=g===1?`M${cx-r1},${cy}A${r1},${r1} 0 0 1 ${cx+r1},${cy}Z`:`M${pt(r1,a0)}A${r1},${r1} 0 0 1 ${pt(r1,a1)}L${pt(r0,a1)}A${r0},${r0} 0 0 0 ${pt(r0,a0)}Z`;
    if(!p){out+=`<path class="x" d="${d}"><title>Nog niet gevonden</title></path>`;continue}
-   const nmx=nm(p),c=p.c||'w',rm=(r0+r1)/2;
+   const nmx=nm(p),u=ver(p),c=p.living?'x':fanKleur==='ver'?'v'+u.n:p.c||'w',rm=(r0+r1)/2;
    let txt='';
    if(g===1){const parts=nmx.split(' ');txt=`<text x="${cx}" y="${cy-34}" text-anchor="middle" font-size="15">${esc(parts[0])}</text><text x="${cx}" y="${cy-15}" text-anchor="middle" font-size="15">${esc(parts.slice(1).join(' '))}</text>`}
    else if(g<=3){const deg=am*180/Math.PI+90,x=f(cx+rm*Math.cos(am)),y=f(cy+rm*Math.sin(am)),fs=g===2?14:12;
@@ -367,9 +488,12 @@ function fanPane(root,title,intro){
    else if(g<=5){let deg=am*180/Math.PI;const left=deg<270;if(left)deg+=180;const x=f(cx+rm*Math.cos(am)),y=f(cy+rm*Math.sin(am));
     let first=nmx.replace(/\s*\(.*?\)/,'').split(' ')[0];if(first.length>11)first=first.slice(0,10)+'…';
     txt=`<text transform="translate(${x},${y}) rotate(${f(deg)})" text-anchor="middle" dy="4" font-size="${g===4?12:11}">${esc(first)}</text>`}
-   out+=`<g class="fs${id===focus?' on':''}" data-p="${esc(id)}" tabindex="0" role="button" aria-label="${esc(nmx)}"><title>${esc(nmx)}${p.b?' · ° '+esc(p.b):''}${p.d?' · † '+esc(p.d):''} · ${LBL[c][0]}</title><path class="${c}" d="${d}"/>${txt}</g>`}}
+   out+=`<g class="fs${id===focus?' on':''}" data-p="${esc(id)}" tabindex="0" role="button" aria-label="${esc(nmx)}"><title>${esc(nmx)}${p.b?' · ° '+esc(p.b):''}${p.d?' · † '+esc(p.d):''} ${p.living?'':` · ${LBL[p.c||'w'][0]} · uitgezocht: ${u.n} van de 4`}</title><path class="${c}" d="${d}"/>${txt}</g>`}}
  const glab=[2,3,4,5,G].filter((v,i,a)=>v<=G&&a.indexOf(v)===i).map(g=>`<text class="gl" x="${f(cx+R[g]+4)}" y="${cy+16}" text-anchor="end">${g}</text>`).join('');
- return `<div class="fanbox"><h2>${esc(title||'Waaier')}</h2><p class="legend">${intro?esc(intro)+' ':'Alle voorouders in één halve cirkel: vaders links, moeders rechts, elke ring een generatie verder terug. '} De kleur is het label: <span>${lbl('z')} ${lbl('w')} ${lbl('o')}</span> Een leeg vak is een voorouder die nog niet gevonden is. Klik op een vak om naar die persoon te gaan.</p>
+ return `<div class="fanbox"><h2>${esc(title||'Waaier')}</h2><p class="legend">${intro?esc(intro)+' ':'Alle voorouders in één halve cirkel: vaders links, moeders rechts, elke ring een generatie verder terug. '} Een leeg vak is een voorouder die nog niet gevonden is. Klik op een vak om naar die persoon te gaan.</p>
+ <div class="bar" style="margin-bottom:10px" role="group" aria-label="Wat laat de kleur zien?"><button class="seg" data-fan="ver" aria-pressed="${fanKleur==='ver'}">Hoe ver uitgezocht</button><button class="seg" data-fan="zeker" aria-pressed="${fanKleur==='zeker'}">Hoe zeker</button></div>
+ <p class="fkey fan" style="max-width:none">${fanKleur==='ver'?VER.map((t,i)=>`<span><svg viewBox="0 0 18 18" aria-hidden="true"><rect class="v${i}" x="1" y="1" width="16" height="16"/></svg>${t}</span>`).join(''):`<span>Hoort deze persoon in de stamboom? ${lbl('z')} ${lbl('w')} ${lbl('o')}</span>`}</p>
+ ${fanKleur==='ver'?'<p class="klein">We tellen vier dingen: geboorte of doop, overlijden, beide ouders en een scan van een akte. Hoe fletser het vak, hoe meer er nog te vinden is.</p>':''}
  <div class="fan"><svg viewBox="0 0 1000 530" role="group" aria-label="Waaier van ${G} generaties">${out}${glab}<text class="gl" x="${cx}" y="${cy+20}" text-anchor="middle">generatie</text></svg></div></div>`}
 
 function sigFig(x,withName){
@@ -487,13 +611,13 @@ function qPane(){
  <p class="legend">Wat we nog niet weten. Weet u meer, heeft u een foto, bidprentje of akte? Mail de samensteller: <a href="mailto:stamboomonderzoeken@icloud.com">stamboomonderzoeken@icloud.com</a>.</p>
  <div class="qs">${QUESTIONS.map((x,i)=>`<article class="q"><h3><span>${i+1}</span>${esc(x.q)}</h3>${x.ok?'<p class="qok">Beantwoord</p>':''}<p>${esc(x.t)}</p>${x.z?`<details class="qz"${x.ok?'':' open'}><summary>Waar we al zochten</summary><dl>${x.z.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>${x.n?`<p><b>Nog niet bekeken:</b> ${esc(x.n)}</p>`:''}</details>`:''}<div class="chips">${x.ids.filter(id=>P[id]).map(id=>`<button class="chip" data-p="${esc(id)}">${esc(P[id].n)}</button>`).join('')}</div></article>`).join('')}</div>
  <h3 style="margin-top:28px">Nog te bewijzen</h3>
- <p class="legend">${unsure.length} voorouders zijn ${lbl('o')} en ${maybe.length} zijn ${lbl('w')}. Elke akte die we vinden kan een label naar zeker brengen.</p>
+ <p class="legend">Van ${unsure.length} voorouders is ${lbl('o')} of ze in deze stamboom horen, van ${maybe.length} is het ${lbl('w')}. Elke akte die we vinden kan een label naar zeker brengen.</p>
  ${unsure.length?`<div class="chips">${unsure.map(p=>`<button class="chip" data-p="${esc(p.id)}"><i style="background:var(--o)"></i>${esc(p.n)}</button>`).join('')}</div>`:''}
  <div class="chips" style="margin-top:8px">${maybe.map(p=>`<button class="chip" data-p="${esc(p.id)}"><i style="background:var(--w)"></i>${esc(p.n)}</button>`).join('')}</div>
  </div></section>`}
 
 function factPane(){
- const ps=me(),cnt={z:0,w:0,o:0};ps.forEach(p=>cnt[p.c]=(cnt[p.c]||0)+1);
+ const ps=me(),cnt={z:0,w:0,o:0};ps.forEach(p=>Object.values(p.zk).forEach(c=>cnt[c]++));
  const ages=ps.map(p=>{const a=fullDate(p.b),b=fullDate(p.d);let age=null,exact=false;
   if(a&&b&&!isCa(p.b)&&!isCa(p.d)){age=Math.floor((b-a)/31557600000);exact=true}else if(yr(p.b)&&yr(p.d)&&!/–/.test(p.b+p.d))age=yr(p.d)-yr(p.b);
   return age!=null&&age>=0?{p,age,exact}:null}).filter(Boolean);
@@ -507,13 +631,13 @@ function factPane(){
  const jobs=new Set();ps.forEach(p=>(p.o||'').split(/[,;]/).forEach(t=>t.trim()&&jobs.add(t.trim().toLowerCase())));
  const box=(b,t)=>`<div class="fact"><b>${b}</b><span>${t}</span></div>`;
  return `<section class="pane"><div class="wrap">
- <div class="factgrid">${box(ps.length,'voorouders')}${box(GEN[side].length,'generaties')}${box(Math.min(...years)+'–'+Math.max(...years),'oudste en jongste jaartal')}${box(pls.size,'plaatsen')}${box(scans,'scans van akten')}${box(cnt.z,'zeker')}${box(cnt.w,'waarschijnlijk')}${box(cnt.o,'onzeker')}</div>
+ <div class="factgrid">${box(ps.length,'voorouders')}${box(GEN[side].length,'generaties')}${box(Math.min(...years)+'–'+Math.max(...years),'oudste en jongste jaartal')}${box(pls.size,'plaatsen')}${box(scans,'scans van akten')}${box(cnt.z,'gegevens zeker')}${box(cnt.w,'gegevens waarschijnlijk')}${box(cnt.o,'gegevens onzeker')}</div>
  <div class="cols">
  <div><h3>Hoe oud werden ze?</h3>${avg!=null?`<p>Gemiddeld ${avg} jaar, over ${ages.length} voorouders van wie het geboorte- en sterfjaar bekend is.</p>`:''}
  <ul class="evl">${old.map(x=>`<li><span class="yr">${x.exact?'':'ca. '}${x.age} jaar</span> <a href="#" data-p="${esc(x.p.id)}">${esc(x.p.n)}</a></li>`).join('')}</ul></div>
  <div><h3>Voornamen die terugkomen</h3><ul class="evl">${topF.map(([f,v])=>`<li><span class="yr">${v.length}×</span> ${esc(f)}</li>`).join('')}</ul></div>
  </div>
- <p class="legend" style="margin-top:18px">Alles op deze pagina wordt berekend uit de stamboom en groeit mee als er nieuwe voorouders bijkomen. Leeftijden met "ca." of alleen een jaartal zijn bij benadering.</p>
+ <p class="legend" style="margin-top:18px">Met gegevens bedoelen we: geboorte of doop, overlijden, vader en moeder van elke voorouder. Alles op deze pagina wordt berekend uit de stamboom en groeit mee als er nieuwe voorouders bijkomen. Leeftijden met "ca." of alleen een jaartal zijn bij benadering.</p>
  </div></section>`}
 
 function render(){
@@ -528,10 +652,18 @@ function go(id){const p=P[id];if(!p||p.living)return;focus=id;tab='stamboom';
  history.replaceState(null,'','#stamboom/'+id);render();
  document.querySelector('.tree')?.scrollIntoView({block:'start'})}
 
+// opnieuw tekenen, maar de knop waarop is geklikt blijft op zijn plek
+function blijf(knop,doe,kiezer){
+ const nr=[...app.querySelectorAll(kiezer)].indexOf(knop),y=knop.getBoundingClientRect().top;doe();render();
+ const n=app.querySelectorAll(kiezer)[Math.max(nr,0)];if(!n)return;n.focus({preventScroll:true});scrollBy({top:n.getBoundingClientRect().top-y,behavior:'instant'})}
 app.addEventListener('click',e=>{
  const z=e.target.closest('[data-zoom]');if(z){e.preventDefault();openLb(z.dataset.zoom,z.dataset.cap,z.dataset.link);return}
  const rg=e.target.closest('[data-region]');if(rg){region=+rg.dataset.region;render();return}
  const pl=e.target.closest('[data-place]');if(pl){selPlace=pl.dataset.place;if(pl.tagName==='BUTTON'){region=0}render();if(pl.tagName==='BUTTON')document.querySelector('.map')?.scrollIntoView({block:'center'});return}
+ const fk=e.target.closest('[data-fan]');if(fk){blijf(fk,()=>{fanKleur=fk.dataset.fan},`[data-fan="${fk.dataset.fan}"]`);return}
+ if(e.target.closest('[data-lijn]')){blijf(e.target.closest('[data-lijn]'),()=>{lijn=!lijn},'[data-lijn]');return}
+ const al=e.target.closest('[data-alles]');if(al){blijf(al,()=>{open.clear();if(al.dataset.alles==='1')for(const i of terug(focus))open.set(i,true)},`[data-alles="${al.dataset.alles}"]`);return}
+ const tk=e.target.closest('[data-tak]');if(tk){blijf(tk,()=>open.set(tk.dataset.tak,tk.getAttribute('aria-expanded')!=='true'),`[data-tak="${CSS.escape(tk.dataset.tak)}"]`);return}
  const pb=e.target.closest('[data-p]');if(pb){e.preventDefault();go(pb.dataset.p);return}
  const tb=e.target.closest('[data-tab]');if(tb){e.preventDefault();if(tb.dataset.focus)focus=tb.dataset.focus;tab=tb.dataset.tab;history.replaceState(null,'',tab==='start'?location.pathname+location.search:'#'+tab);render();
   document.querySelector('.tabs')?.scrollIntoView({block:'start'})}
