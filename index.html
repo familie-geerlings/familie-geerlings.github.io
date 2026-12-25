@@ -145,6 +145,8 @@ dialog::backdrop{background:#000c}
 .job h3{margin:0 0 4px;text-transform:capitalize}.gl{margin:0 0 8px;font-size:15px;color:var(--mute);font-style:italic}
 .qs{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px}
 .q h3{display:flex;gap:10px;align-items:baseline}.q h3 span{color:var(--side);font-size:26px}.q p{margin:0 0 8px;font-size:16px}
+.q .qok{display:inline-block;font-size:14px;font-weight:600;border:1px solid var(--z);border-radius:99px;padding:1px 10px}
+.qz{margin:0 0 12px;border-top:1px solid var(--line);padding-top:8px}.qz summary{cursor:pointer;font-weight:600;font-size:15px}.qz dl{margin:8px 0}.qz dt{font-size:15px;font-weight:600}.qz dd{margin:0 0 8px;font-size:15px}.qz p{font-size:15px;margin:0}
 .factgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px;margin-bottom:24px}
 .fact{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--side);border-radius:6px;padding:14px}
 .fact b{display:block;font:700 32px/1.1 "EB Garamond",Georgia,serif;color:var(--side)}.fact span{color:var(--mute);font-size:15px}
@@ -211,7 +213,7 @@ dialog::backdrop{background:#000c}
  </div>
 </dialog>
 
-<script src="data.js?v=202b7ab8"></script>
+<script src="data.js?v=fb8cd733"></script>
 <script src="thumbs.js?v=5886affb"></script>
 <script>
 {
@@ -482,7 +484,7 @@ function qPane(){
  const unsure=me().filter(p=>p.c==='o'),maybe=me().filter(p=>p.c==='w');
  return `<section class="pane"><div class="wrap">
  <p class="legend">Wat we nog niet weten. Weet u meer, heeft u een foto, bidprentje of akte? Mail de samensteller: <a href="mailto:stamboomonderzoeken@icloud.com">stamboomonderzoeken@icloud.com</a>.</p>
- <div class="qs">${QUESTIONS.map((x,i)=>`<article class="q"><h3><span>${i+1}</span>${esc(x.q)}</h3><p>${esc(x.t)}</p><div class="chips">${x.ids.filter(id=>P[id]).map(id=>`<button class="chip" data-p="${esc(id)}">${esc(P[id].n)}</button>`).join('')}</div></article>`).join('')}</div>
+ <div class="qs">${QUESTIONS.map((x,i)=>`<article class="q"><h3><span>${i+1}</span>${esc(x.q)}</h3>${x.ok?'<p class="qok">Beantwoord</p>':''}<p>${esc(x.t)}</p>${x.z?`<details class="qz"${x.ok?'':' open'}><summary>Waar we al zochten</summary><dl>${x.z.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>${x.n?`<p><b>Nog niet bekeken:</b> ${esc(x.n)}</p>`:''}</details>`:''}<div class="chips">${x.ids.filter(id=>P[id]).map(id=>`<button class="chip" data-p="${esc(id)}">${esc(P[id].n)}</button>`).join('')}</div></article>`).join('')}</div>
  <h3 style="margin-top:28px">Nog te bewijzen</h3>
  <p class="legend">${unsure.length} voorouders zijn ${lbl('o')} en ${maybe.length} zijn ${lbl('w')}. Elke akte die we vinden kan een label naar zeker brengen.</p>
  ${unsure.length?`<div class="chips">${unsure.map(p=>`<button class="chip" data-p="${esc(p.id)}"><i style="background:var(--o)"></i>${esc(p.n)}</button>`).join('')}</div>`:''}
