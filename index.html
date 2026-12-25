@@ -213,7 +213,7 @@ dialog::backdrop{background:#000c}
  </div>
 </dialog>
 
-<script src="data.js?v=fb8cd733"></script>
+<script src="data.js?v=17087fed"></script>
 <script src="thumbs.js?v=5886affb"></script>
 <script>
 {
@@ -231,7 +231,8 @@ const GEN={};
 for(const k of [SITE]){let lvl=[SIDES[k].start],g=1,seen=new Set();GEN[k]=[];
  while(lvl.length){GEN[k].push(lvl);lvl.forEach(i=>seen.add(i));
   lvl=lvl.flatMap(i=>[P[i].f,P[i].m]).filter(i=>i&&P[i]&&!seen.has(i));g++}}
-const genOf={};for(const k in GEN)GEN[k].forEach((l,i)=>l.forEach(id=>genOf[id]=i+1));
+const OFF=SIDES[SITE].off||0;
+const genOf={};for(const k in GEN)GEN[k].forEach((l,i)=>l.forEach(id=>genOf[id]=i+1+OFF));
 const genName=n=>["ouder","grootouders","overgrootouders","betovergrootouders"][n-1]||(n+" generaties terug");
 
 const nm=p=>p.living?(p.ln||"Levend"):p.n;
@@ -304,7 +305,7 @@ function treePane(){
  det+=`</div>`;
  rows.push(det);
  if(ch.length)rows.push(`<div class="conn"></div><div class="row">${ch.map(c=>card(c)).join('')}</div>`);
- const gens=GEN[side].map((l,i)=>`<div class="gen"><h3>Generatie ${i+1}<small>${genName(i+1)}</small></h3><div class="chips">${l.map(id=>`<button class="chip ${id===focus?'on':''}" data-p="${esc(id)}"><i style="background:var(--${P[id].c||'w'})"></i>${esc(P[id].n)}</button>`).join('')}</div></div>`).join('');
+ const gens=GEN[side].map((l,i)=>`<div class="gen"><h3>Generatie ${i+1+OFF}<small>${genName(i+1+OFF)}</small></h3><div class="chips">${l.map(id=>`<button class="chip ${id===focus?'on':''}" data-p="${esc(id)}"><i style="background:var(--${P[id].c||'w'})"></i>${esc(P[id].n)}</button>`).join('')}</div></div>`).join('');
  const st=SIDES[side].start;
  return `<section class="pane"><div class="wrap"><p class="legend">Klik op een ouder of kind om door de stamboom te lopen. Onderaan staan alle generaties.${focus!==st?` <button class="back" data-p="${esc(st)}">↺ Terug naar ${esc(P[st].n)}</button>`:''}</p>
  <div class="tree">${rows.join('')}</div>${fanPane()}${(SIDES[side].fans||[]).map(x=>fanPane(x.root,x.title,x.intro)).join('')}<div class="gens"><h2>Alle generaties</h2>${gens}</div></div></section>`}
