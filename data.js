@@ -691,7 +691,27 @@ null
 "f": "G38",
 "m": "G39",
 "c": "z",
-"t": "Naam zeker (huwelijksakte 1847, overlijdensakte man 1861). Overlijden en ouders uit de index van haar overlijdensakte (77 jaar, geboren Haarlem); de akte zelf is niet bekeken."
+"t": "Naam zeker (huwelijksakte 1847, overlijdensakte man 1861). Overlijden en ouders uit de index van haar overlijdensakte (77 jaar, geboren Haarlem); de akte zelf is niet bekeken.",
+"src": [
+[
+"Dochter Maria: huwelijksakte Heemstede 1847",
+"NHA",
+"img/huwelijk-heemstede-1847-johannes-hermannus-enstergerling-x-maria-weijers.jpg",
+null
+],
+[
+"Dochter Maria: overlijdensakte Noordwijkerhout 1884 nr 2",
+"ELO",
+"img/overlijden-noordwijkerhout-1884-nr-2-maria-weijers.jpg",
+"https://www.openarchieven.nl/elo:44743973-337d-b8cb-d030-df73675909b6"
+],
+[
+"Overlijdensakte Heemstede 1852 (index)",
+"NHA",
+null,
+"https://www.openarchieven.nl/nha:2E452FAE-A0CC-41A6-AABC-0FC6902EA660"
+]
+]
 },
 {
 "id": "G20",
@@ -895,7 +915,27 @@ null
 "f": "G60",
 "m": "G61",
 "c": "w",
-"t": "Bij de geboorte van haar dochter Grietje (1831), het huwelijk van die dochter (1853) en haar overlijden (1908) heet ze Johanna. Haar eigen huwelijk (1826) en het overlijden van dochter Anna (1865) noemen haar Antje; zo tekende ze ook. Zeer waarschijnlijk is het één vrouw."
+"t": "Bij de geboorte van haar dochter Grietje (1831), het huwelijk van die dochter (1853) en haar overlijden (1908) heet ze Johanna. Haar eigen huwelijk (1826) en het overlijden van dochter Anna (1865) noemen haar Antje; zo tekende ze ook. Zeer waarschijnlijk is het één vrouw.",
+"src": [
+[
+"Huwelijksakte Lisse 1826 nr 8 (slot)",
+"ELO",
+"img/huwelijk-lisse-1826-nr-8-meijer-x-leijten-slot-en-handtekeningen.jpg",
+"https://www.openarchieven.nl/elo:ee09df19-60bc-e677-b178-0258a1dc0d30"
+],
+[
+"Dochter Margaretha: huwelijksakte Noordwijkerhout 1853 nr 10",
+"ELO",
+"img/huwelijk-noordwijkerhout-1853-nr-10-pieter-van-den-berg-x-margaretha-johanna-mei.jpg",
+null
+],
+[
+"Dochter Margaretha: overlijdensakte Noordwijkerhout 1908 nr 32",
+"ELO",
+"img/overlijden-noordwijkerhout-1908-nr-32-margaretha-johanna-meijer.jpg",
+"https://www.openarchieven.nl/elo:6c6f1954-b39a-f3a1-30aa-a8d5fb61ef1f"
+]
+]
 },
 {
 "id": "G28",
@@ -954,7 +994,27 @@ null
 "f": "G62",
 "m": "G63",
 "c": "z",
-"t": "Overlijden uit de index (58 jaar, visser)."
+"t": "Overlijden uit de index (58 jaar, visser).",
+"src": [
+[
+"Dochter Willemina: geboorteakte Noordwijk 1828 nr 104",
+"ELO",
+"img/geboorte-noordwijk-1828-nr-104-willemina-johanna-mooijekind.jpg",
+null
+],
+[
+"Dochter Willemina: overlijdensakte Noordwijkerhout 1879 nr 18",
+"ELO",
+"img/overlijden-noordwijkerhout-1879-nr-18-willemina-johanna-mooijekind.jpg",
+"https://www.openarchieven.nl/elo:991edecc-1c1c-50b1-c6ab-617754f92920"
+],
+[
+"Overlijdensakte Noordwijk 1849 nr 149 (index)",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:9f6c153f-0c65-9374-e04f-262401f3949e"
+]
+]
 },
 {
 "id": "G31",
@@ -1076,7 +1136,21 @@ null
 "s": "v",
 "k": "G",
 "c": "o",
-"t": "Mogelijk de moeder van Elisabeth Feldhaus; zie bij Herman Feldhaus."
+"t": "Mogelijk de moeder van Elisabeth Feldhaus; zie bij Herman Feldhaus.",
+"src": [
+[
+"Trouwboek Diestedde 1759",
+"MAT",
+"img/trouwboek-diestedde-1759-herm-feldman-x-elisabeth-korf.jpg",
+null
+],
+[
+"Dochter Elisabeth (mogelijk): doop Diestedde 1766",
+"MAT",
+"img/doopboek-diestedde-1766-joan-hermen-29-maart-en-elisabeth-feldhus-28-jan.jpg",
+"https://data.matricula-online.eu/de/deutschland/muenster/diestedde-st-nikolaus/KB003/?pg=61"
+]
+]
 },
 {
 "id": "G36",
@@ -1084,14 +1158,31 @@ null
 "s": "m",
 "k": "G",
 "c": "w",
-"t": "Zo genoemd in de overlijdensakte van zijn zoon Pieter (1861): Maarten Selis Weijers. De index leest het ook zo; zijn vader heette dus waarschijnlijk Selis."
+"t": "Zo genoemd in de overlijdensakte van zijn zoon Pieter (1861): Maarten Selis Weijers. De index leest het ook zo; zijn vader heette dus waarschijnlijk Selis.",
+"src": [
+[
+"Zoon Pieter: overlijdensakte Bennebroek 1861",
+"NHA",
+"img/overlijden-bennebroek-1861-pieter-weijers.jpg",
+"https://www.openarchieven.nl/nha:7C912341-DDB8-4793-8952-16C28983FB64"
+]
+]
 },
 {
 "id": "G37",
 "n": "Antje (Pieterse) van Roon",
 "s": "v",
 "k": "G",
-"c": "w"
+"c": "w",
+"t": "Genoemd in de overlijdensakte van haar zoon Pieter (Bennebroek 1861).",
+"src": [
+[
+"Zoon Pieter: overlijdensakte Bennebroek 1861",
+"NHA",
+"img/overlijden-bennebroek-1861-pieter-weijers.jpg",
+"https://www.openarchieven.nl/nha:7C912341-DDB8-4793-8952-16C28983FB64"
+]
+]
 },
 {
 "id": "G38",
@@ -1099,14 +1190,31 @@ null
 "s": "m",
 "k": "G",
 "c": "w",
-"t": "Genoemd in de index van het overlijden van zijn dochter (1852)."
+"t": "Genoemd in de index van het overlijden van zijn dochter (1852).",
+"src": [
+[
+"Dochter Geertruida: overlijdensakte Heemstede 1852 (index)",
+"NHA",
+null,
+"https://www.openarchieven.nl/nha:2E452FAE-A0CC-41A6-AABC-0FC6902EA660"
+]
+]
 },
 {
 "id": "G39",
 "n": "Cornelia Smit",
 "s": "v",
 "k": "G",
-"c": "w"
+"c": "w",
+"t": "Genoemd in de index van het overlijden van haar dochter (1852).",
+"src": [
+[
+"Dochter Geertruida: overlijdensakte Heemstede 1852 (index)",
+"NHA",
+null,
+"https://www.openarchieven.nl/nha:2E452FAE-A0CC-41A6-AABC-0FC6902EA660"
+]
+]
 },
 {
 "id": "G40",
@@ -1184,7 +1292,21 @@ null
 "s": "v",
 "k": "G",
 "c": "w",
-"t": "De akten zelf zijn zeker gelezen. Dat deze voorouders bij onze lijn horen, is waarschijnlijk, niet bewezen: het hangt aan de koppeling van Johann Hermann Eustergerling aan de doop van 1766."
+"t": "De akten zelf zijn zeker gelezen. Dat deze voorouders bij onze lijn horen, is waarschijnlijk, niet bewezen: het hangt aan de koppeling van Johann Hermann Eustergerling aan de doop van 1766.",
+"src": [
+[
+"Trouwboek Sünninghausen 1721",
+"MAT",
+"img/trouwboek-sunninghausen-1718-1728-overzicht-h-075.jpg",
+null
+],
+[
+"Zoon Joseph: doop Sünninghausen 1732",
+"MAT",
+"img/doopboek-sunninghausen-1732-joannes-josephus-ouders-antonius-thies-x-anna-barbar.jpg",
+null
+]
+]
 },
 {
 "id": "G44",
@@ -1245,7 +1367,21 @@ null
 "s": "m",
 "k": "G",
 "c": "w",
-"t": "Genoemd in de doop van zijn zoon (1715). Trouwde in 1705 in Diestedde (scan gelezen). De akten zelf zijn zeker gelezen. Dat deze voorouders bij onze lijn horen, is waarschijnlijk, niet bewezen: het hangt aan de koppeling van Johann Hermann Eustergerling aan de doop van 1766."
+"t": "Genoemd in de doop van zijn zoon (1715). Trouwde in 1705 in Diestedde (scan gelezen). De akten zelf zijn zeker gelezen. Dat deze voorouders bij onze lijn horen, is waarschijnlijk, niet bewezen: het hangt aan de koppeling van Johann Hermann Eustergerling aan de doop van 1766.",
+"src": [
+[
+"Trouwboek Diestedde 1705",
+"MAT",
+null,
+"https://data.matricula-online.eu/de/deutschland/muenster/diestedde-st-nikolaus/KB002_1/?pg=26"
+],
+[
+"Zoon Gerlacus: doop Diestedde 1715",
+"MAT",
+"img/doopboek-diestedde-1715-overzicht-t-135.jpg",
+null
+]
+]
 },
 {
 "id": "G47",
@@ -1256,7 +1392,27 @@ null
 "f": "G73",
 "m": "G74",
 "c": "w",
-"t": "De akten zelf zijn zeker gelezen. Dat deze voorouders bij onze lijn horen, is waarschijnlijk, niet bewezen: het hangt aan de koppeling van Johann Hermann Eustergerling aan de doop van 1766."
+"t": "De akten zelf zijn zeker gelezen. Dat deze voorouders bij onze lijn horen, is waarschijnlijk, niet bewezen: het hangt aan de koppeling van Johann Hermann Eustergerling aan de doop van 1766.",
+"src": [
+[
+"Trouwboek Diestedde 1705",
+"MAT",
+null,
+"https://data.matricula-online.eu/de/deutschland/muenster/diestedde-st-nikolaus/KB002_1/?pg=26"
+],
+[
+"Zoon Gerlacus: doop Diestedde 1715",
+"MAT",
+"img/doopboek-diestedde-1715-overzicht-t-135.jpg",
+null
+],
+[
+"Doopboek Diestedde 1673",
+"MAT",
+null,
+"https://data.matricula-online.eu/de/deutschland/muenster/diestedde-st-nikolaus/KB001_1/?pg=77"
+]
+]
 },
 {
 "id": "G48",
@@ -1264,7 +1420,21 @@ null
 "s": "m",
 "k": "G",
 "c": "w",
-"t": "Genoemd in de doop van zijn dochter (1713). Trouwde in 1709 (scan gelezen). De akten zelf zijn zeker gelezen. Dat deze voorouders bij onze lijn horen, is waarschijnlijk, niet bewezen: het hangt aan de koppeling van Johann Hermann Eustergerling aan de doop van 1766."
+"t": "Genoemd in de doop van zijn dochter (1713). Trouwde in 1709 (scan gelezen). De akten zelf zijn zeker gelezen. Dat deze voorouders bij onze lijn horen, is waarschijnlijk, niet bewezen: het hangt aan de koppeling van Johann Hermann Eustergerling aan de doop van 1766.",
+"src": [
+[
+"Trouwboek Diestedde 1709",
+"MAT",
+null,
+"https://data.matricula-online.eu/de/deutschland/muenster/diestedde-st-nikolaus/KB002_1/?pg=27"
+],
+[
+"Dochter Agatha Catharina: doop Diestedde 1713",
+"MAT",
+"img/doopboek-diestedde-1712-1713-overzicht-t-132.jpg",
+null
+]
+]
 },
 {
 "id": "G49",
@@ -1272,7 +1442,21 @@ null
 "s": "v",
 "k": "G",
 "c": "w",
-"t": "De akten zelf zijn zeker gelezen. Dat deze voorouders bij onze lijn horen, is waarschijnlijk, niet bewezen: het hangt aan de koppeling van Johann Hermann Eustergerling aan de doop van 1766."
+"t": "De akten zelf zijn zeker gelezen. Dat deze voorouders bij onze lijn horen, is waarschijnlijk, niet bewezen: het hangt aan de koppeling van Johann Hermann Eustergerling aan de doop van 1766.",
+"src": [
+[
+"Trouwboek Diestedde 1709",
+"MAT",
+null,
+"https://data.matricula-online.eu/de/deutschland/muenster/diestedde-st-nikolaus/KB002_1/?pg=27"
+],
+[
+"Dochter Agatha Catharina: doop Diestedde 1713",
+"MAT",
+"img/doopboek-diestedde-1712-1713-overzicht-t-132.jpg",
+null
+]
+]
 },
 {
 "id": "G50",
@@ -1282,7 +1466,45 @@ null
 "b": "Alphen",
 "d": "15 sep 1803, Delfshaven",
 "c": "z",
-"t": "Ondertrouw in Leiderdorp op 9 mei 1767. Liet in Leiden kinderen dopen in 1771, 1773, 1776 en 1780."
+"t": "Ondertrouw in Leiderdorp op 9 mei 1767. Liet in Leiden kinderen dopen in 1771, 1773, 1776 en 1780.",
+"src": [
+[
+"Ondertrouw Leiderdorp 1767",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:6fa92cf6-7fbe-4100-3c60-efca13929e42"
+],
+[
+"Zoon Theodorus: doop Leiden 1780",
+"ELO",
+"img/doop-leiden-1780-theodorus-berkhout-detail.jpg",
+"https://www.openarchieven.nl/elo:8b934a5e-13a4-aba5-8b13-fca253833469"
+],
+[
+"Zoon Theodorus: huwelijksakte Zoeterwoude 1821 nr 7",
+"ELO",
+"img/huwelijk-zoeterwoude-1821-nr-7-berkhout-x-windmeijer-1-bruidegom.jpg",
+"https://www.openarchieven.nl/elo:d3fb53ae-ace7-e814-da0e-2d658341a730"
+],
+[
+"Zoon Cornelis: doop Leiden 1771",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:974a7125-6ecd-823b-47c8-fb30c40dffba"
+],
+[
+"Dochter Cornelia: doop Leiden 1773",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:de789c28-d2fd-7963-f9ee-e9566c390449"
+],
+[
+"Zoon Cornelis: doop Leiden 1776",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:97169383-273f-1a5c-bce0-9a4b949ae86d"
+]
+]
 },
 {
 "id": "G51",
@@ -1292,7 +1514,45 @@ null
 "d": "begraven aug 1792, Leiden",
 "c": "z",
 "b": "Leimuiden",
-"t": "Ondertrouw in Leiderdorp op 9 mei 1767, pro Deo; daar heet ze Weijntje. In Hazerswoude, waar ze woonde, schreef de secretaris Trijntje. Begraven in Leiden tussen 11 en 18 augustus 1792, zo zegt de huwelijksakte van haar zoon (1821)."
+"t": "Ondertrouw in Leiderdorp op 9 mei 1767, pro Deo; daar heet ze Weijntje. In Hazerswoude, waar ze woonde, schreef de secretaris Trijntje. Begraven in Leiden tussen 11 en 18 augustus 1792, zo zegt de huwelijksakte van haar zoon (1821).",
+"src": [
+[
+"Ondertrouw Leiderdorp 1767",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:6fa92cf6-7fbe-4100-3c60-efca13929e42"
+],
+[
+"Zoon Theodorus: doop Leiden 1780",
+"ELO",
+"img/doop-leiden-1780-theodorus-berkhout-detail.jpg",
+"https://www.openarchieven.nl/elo:8b934a5e-13a4-aba5-8b13-fca253833469"
+],
+[
+"Zoon Theodorus: huwelijksakte Zoeterwoude 1821 nr 7",
+"ELO",
+"img/huwelijk-zoeterwoude-1821-nr-7-berkhout-x-windmeijer-1-bruidegom.jpg",
+"https://www.openarchieven.nl/elo:d3fb53ae-ace7-e814-da0e-2d658341a730"
+],
+[
+"Zoon Cornelis: doop Leiden 1771",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:974a7125-6ecd-823b-47c8-fb30c40dffba"
+],
+[
+"Dochter Cornelia: doop Leiden 1773",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:de789c28-d2fd-7963-f9ee-e9566c390449"
+],
+[
+"Zoon Cornelis: doop Leiden 1776",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:97169383-273f-1a5c-bce0-9a4b949ae86d"
+]
+]
 },
 {
 "id": "G52",
@@ -1319,7 +1579,27 @@ null
 "s": "v",
 "k": "G",
 "c": "z",
-"t": "Uit Zegwaard. Overleden in Stompwijk vóór 1821."
+"t": "Uit Zegwaard. Overleden in Stompwijk vóór 1821.",
+"src": [
+[
+"Ondertrouw Zoeterwoude 1792",
+"ELO",
+"img/ondertrouw-zoeterwoude-1792-hendrik-windmeijer-x-jannetje-baars.jpg",
+null
+],
+[
+"Dochter Elisabeth: doop Rijnsaterwoude 1793",
+"ELO",
+"img/doop-rijnsaterwoude-1793-elisabeth-windmeijer-detail.jpg",
+null
+],
+[
+"Dochter Elisabeth: huwelijksakte Zoeterwoude 1821 nr 7",
+"ELO",
+"img/huwelijk-zoeterwoude-1821-nr-7-berkhout-x-windmeijer-2-bruid.jpg",
+null
+]
+]
 },
 {
 "id": "G54",
@@ -1399,14 +1679,31 @@ null
 "s": "m",
 "k": "G",
 "c": "w",
-"t": "Alleen uit de index van het huwelijk van zijn zoon (1826)."
+"t": "Alleen uit de index van het huwelijk van zijn zoon (1826).",
+"src": [
+[
+"Zoon Johannes: huwelijksakte Lisse 1826 nr 8 (index)",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:ee09df19-60bc-e677-b178-0258a1dc0d30"
+]
+]
 },
 {
 "id": "G59",
 "n": "Grietje Tien",
 "s": "v",
 "k": "G",
-"c": "w"
+"c": "w",
+"t": "Genoemd in de index van het huwelijk van haar zoon Johannes (Lisse 1826).",
+"src": [
+[
+"Zoon Johannes: huwelijksakte Lisse 1826 nr 8 (index)",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:ee09df19-60bc-e677-b178-0258a1dc0d30"
+]
+]
 },
 {
 "id": "G60",
@@ -1432,7 +1729,22 @@ null
 "n": "Jannetje Adolf",
 "s": "v",
 "k": "G",
-"c": "w"
+"c": "w",
+"t": "Genoemd in de overlijdensakte van haar man Cornelis Leijten (Noordwijkerhout 1823). Zij was toen al overleden.",
+"src": [
+[
+"Echtgenoot Cornelis: overlijden Noordwijkerhout 23 nov 1823",
+"ELO",
+"img/overlijden-noordwijkerhout-1823-11-23-kornelis-leijten.jpg",
+"https://www.openarchieven.nl/elo:e3393794-08fb-c611-7021-15f4e6006a65"
+],
+[
+"Dochter Johanna: huwelijksakte Lisse 1826 nr 8 (index)",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:ee09df19-60bc-e677-b178-0258a1dc0d30"
+]
+]
 },
 {
 "id": "G62",
@@ -1440,7 +1752,21 @@ null
 "s": "m",
 "k": "G",
 "c": "w",
-"t": "Alleen uit de index van het overlijden van zijn zoon (1849)."
+"t": "Alleen uit de index van het overlijden van zijn zoon (1849).",
+"src": [
+[
+"Zoon Nicolaas: overlijdensakte Noordwijk 1849 nr 149 (index)",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:9f6c153f-0c65-9374-e04f-262401f3949e"
+],
+[
+"Weduwe Jannetje: overlijdensakte Noordwijk 1838 nr 39",
+"ELO",
+"img/overlijden-noordwijk-1838-nr-39-jannetje-eering.jpg",
+"https://www.openarchieven.nl/elo:6c1e5c2c-b5b9-b639-36df-c0a69d056b9b"
+]
+]
 },
 {
 "id": "G63",
@@ -1467,7 +1793,21 @@ null
 "s": "m",
 "k": "G",
 "c": "z",
-"t": "Genoemd als vader in de overlijdensakte van zijn zoon Cornelis (1861). Zijn vrouw staat er niet in."
+"t": "Genoemd als vader in de overlijdensakte van zijn zoon Cornelis (1861). Zijn vrouw staat er niet in.",
+"src": [
+[
+"Zoon Cornelis: doop Noordwijk 1791",
+"ELO",
+"img/doop-rk-noordwijk-1791-11-03-cornelis-van-duin.jpg",
+"https://www.openarchieven.nl/elo:e75a8ee2-46b9-88ca-65de-711a34156161"
+],
+[
+"Zoon Cornelis: overlijdensakte Noordwijkerhout 1861 nr 12",
+"ELO",
+"img/overlijden-noordwijkerhout-1861-nr-12-cornelis-van-duin.jpg",
+"https://www.openarchieven.nl/elo:2301d456-9f91-7ddc-3335-623ee54b0dd1"
+]
+]
 },
 {
 "id": "G65",
@@ -1523,7 +1863,15 @@ null
 "s": "m",
 "k": "G",
 "c": "w",
-"t": "Genoemd in de overlijdensakte van zijn zoon Frans (1813). Dat die Frans onze voorouder is, is een aanname."
+"t": "Genoemd in de overlijdensakte van zijn zoon Frans (1813). Dat die Frans onze voorouder is, is een aanname.",
+"src": [
+[
+"Zoon Frans: overlijdensakte Noordwijk 1813",
+"ELO",
+"img/overlijden-noordwijk-1813-11-09-frans-van-den-berg.jpg",
+"https://www.openarchieven.nl/elo:5e1177fb-fcda-f963-50c6-49317137a176"
+]
+]
 },
 {
 "id": "G68",
@@ -1531,7 +1879,15 @@ null
 "s": "v",
 "k": "G",
 "c": "w",
-"t": "Genoemd in de overlijdensakte van haar zoon Frans (1813)."
+"t": "Genoemd in de overlijdensakte van haar zoon Frans (1813).",
+"src": [
+[
+"Zoon Frans: overlijdensakte Noordwijk 1813",
+"ELO",
+"img/overlijden-noordwijk-1813-11-09-frans-van-den-berg.jpg",
+"https://www.openarchieven.nl/elo:5e1177fb-fcda-f963-50c6-49317137a176"
+]
+]
 },
 {
 "id": "G69",
@@ -1539,7 +1895,15 @@ null
 "s": "m",
 "k": "G",
 "c": "w",
-"t": "Genoemd in de overlijdensakte van zijn dochter Pieternelletje (1812). Dat zij onze voorouder is, is een aanname."
+"t": "Genoemd in de overlijdensakte van zijn dochter Pieternelletje (1812). Dat zij onze voorouder is, is een aanname.",
+"src": [
+[
+"Dochter Pieternelletje: overlijdensakte Noordwijk 1812",
+"ELO",
+"img/overlijden-noordwijk-1812-12-16-pieternelletje-van-der-hans.jpg",
+"https://www.openarchieven.nl/elo:2849c543-afdf-6e01-095e-cd18a2b7b1d3"
+]
+]
 },
 {
 "id": "G71",
@@ -1548,7 +1912,21 @@ null
 "k": "G",
 "o": "praeco (gerechtsbode)",
 "c": "o",
-"t": "Trouwde op 24 augustus 1677 in Sünninghausen (scan gelezen). Dat hij de vader is van onze Antonius, is een aanname."
+"t": "Trouwde op 24 augustus 1677 in Sünninghausen (scan gelezen). Dat hij de vader is van onze Antonius, is een aanname.",
+"src": [
+[
+"Trouwboek Sünninghausen 1677",
+"MAT",
+null,
+null
+],
+[
+"Zoon Antonius: doop Sünninghausen 1694",
+"MAT",
+null,
+null
+]
+]
 },
 {
 "id": "G72",
@@ -1556,7 +1934,21 @@ null
 "s": "v",
 "k": "G",
 "c": "o",
-"t": "Trouwde in 1677 met Steffen Tijes. Dat zij de moeder is van onze Antonius, is een aanname."
+"t": "Trouwde in 1677 met Steffen Tijes. Dat zij de moeder is van onze Antonius, is een aanname.",
+"src": [
+[
+"Trouwboek Sünninghausen 1677",
+"MAT",
+null,
+null
+],
+[
+"Zoon Antonius: doop Sünninghausen 1694",
+"MAT",
+null,
+null
+]
+]
 },
 {
 "id": "G73",
@@ -1564,7 +1956,15 @@ null
 "s": "m",
 "k": "G",
 "c": "w",
-"t": "Vader bij de doop van Maria Christina op 1 oktober 1673 in Diestedde (scan gelezen). In 1669 doopte hetzelfde paar ook al een Maria Christina; aanname: dat kind stierf jong."
+"t": "Vader bij de doop van Maria Christina op 1 oktober 1673 in Diestedde (scan gelezen). In 1669 doopte hetzelfde paar ook al een Maria Christina; aanname: dat kind stierf jong.",
+"src": [
+[
+"Dochter Maria Christina: doop Diestedde 1673",
+"MAT",
+null,
+"https://data.matricula-online.eu/de/deutschland/muenster/diestedde-st-nikolaus/KB001_1/?pg=77"
+]
+]
 },
 {
 "id": "G74",
@@ -1572,7 +1972,15 @@ null
 "s": "v",
 "k": "G",
 "c": "w",
-"t": "Moeder bij de doop van Maria Christina in 1673; haar achternaam staat er niet bij."
+"t": "Moeder bij de doop van Maria Christina in 1673; haar achternaam staat er niet bij.",
+"src": [
+[
+"Dochter Maria Christina: doop Diestedde 1673",
+"MAT",
+null,
+"https://data.matricula-online.eu/de/deutschland/muenster/diestedde-st-nikolaus/KB001_1/?pg=77"
+]
+]
 },
 {
 "id": "G70",
@@ -1580,7 +1988,15 @@ null
 "s": "v",
 "k": "G",
 "c": "w",
-"t": "Genoemd in de overlijdensakte van haar dochter Pieternelletje (1812); de achternaam is niet ingevuld."
+"t": "Genoemd in de overlijdensakte van haar dochter Pieternelletje (1812); de achternaam is niet ingevuld.",
+"src": [
+[
+"Dochter Pieternelletje: overlijdensakte Noordwijk 1812",
+"ELO",
+"img/overlijden-noordwijk-1812-12-16-pieternelletje-van-der-hans.jpg",
+"https://www.openarchieven.nl/elo:2849c543-afdf-6e01-095e-cd18a2b7b1d3"
+]
+]
 },
 {
 "id": "G75",
@@ -1588,7 +2004,15 @@ null
 "s": "m",
 "k": "G",
 "c": "z",
-"t": "Genoemd in de overlijdensakte van zijn dochter Neeltje (Noordwijkerhout 1872)."
+"t": "Genoemd in de overlijdensakte van zijn dochter Neeltje (Noordwijkerhout 1872).",
+"src": [
+[
+"Dochter Neeltje: overlijdensakte Noordwijkerhout 1872 nr 32",
+"ELO",
+"img/overlijden-noordwijkerhout-1872-nr-32-cornelia-neeltje-zoetendaal.jpg",
+"https://www.openarchieven.nl/elo:d1c2a2b6-a693-89a4-336d-aa2f26370e8c"
+]
+]
 },
 {
 "id": "G76",
@@ -1615,7 +2039,15 @@ null
 "s": "m",
 "k": "G",
 "c": "z",
-"t": "Genoemd in de overlijdensakte van zijn dochter Huibertje (Noordwijk 1838)."
+"t": "Genoemd in de overlijdensakte van zijn dochter Huibertje (Noordwijk 1838).",
+"src": [
+[
+"Dochter Huibertje: overlijdensakte Noordwijk 1838 nr 20",
+"ELO",
+"img/overlijden-noordwijk-1838-nr-20-huibertje-van-stijn.jpg",
+"https://www.openarchieven.nl/elo:4803fc03-5018-bf03-51c9-f170946f89fb"
+]
+]
 },
 {
 "id": "G78",
@@ -1623,7 +2055,15 @@ null
 "s": "v",
 "k": "G",
 "c": "z",
-"t": "Moeder bij de doop van haar zoon Cornelis (Noordwijk 1791)."
+"t": "Moeder bij de doop van haar zoon Cornelis (Noordwijk 1791).",
+"src": [
+[
+"Zoon Cornelis: doop Noordwijk 1791",
+"ELO",
+"img/doop-rk-noordwijk-1791-11-03-cornelis-van-duin.jpg",
+"https://www.openarchieven.nl/elo:e75a8ee2-46b9-88ca-65de-711a34156161"
+]
+]
 },
 {
 "id": "G79",
@@ -1631,7 +2071,21 @@ null
 "s": "m",
 "k": "G",
 "c": "w",
-"t": "Genoemd als vader in de overlijdensakte van zijn zoon Klaas (Zoeterwoude 1870). Aanname: hij is de Jasper van Haaster die met Cornelia Dijkman trouwde en na haar dood hertrouwde met Catharina Hanjoul."
+"t": "Genoemd als vader in de overlijdensakte van zijn zoon Klaas (Zoeterwoude 1870). Aanname: hij is de Jasper van Haaster die met Cornelia Dijkman trouwde en na haar dood hertrouwde met Catharina Hanjoul.",
+"src": [
+[
+"Zoon Klaas: overlijdensakte Zoeterwoude 1870 nr 34",
+"ELO",
+"img/overlijden-zoeterwoude-1870-nr-34-nicolaas-van-haasteren.jpg",
+"https://www.openarchieven.nl/elo:06788c95-ebec-1f8b-7d3e-8760c49b20a4"
+],
+[
+"Zoon Klaas: doop Ter Aar 1802",
+"ELO",
+"img/doop-rk-ter-aar-1802-05-07-nicolaus-van-haaster-pagina.jpg",
+"https://www.openarchieven.nl/elo:a08faeee-699a-6bd3-49bf-912b9b2a2ce6"
+]
+]
 },
 {
 "id": "G80",
@@ -1639,7 +2093,15 @@ null
 "s": "m",
 "k": "G",
 "c": "w",
-"t": "Elsje heet in de doop van haar zoon Floris (1792) Hendriksdochter, dus haar vader heette Hendrik. Aanname: hij is ook de vader van Jannetje Rietmeijer."
+"t": "Elsje heet in de doop van haar zoon Floris (1792) Hendriksdochter, dus haar vader heette Hendrik. Aanname: hij is ook de vader van Jannetje Rietmeijer.",
+"src": [
+[
+"Kleinzoon Floris: doop Noordwijk 1792",
+"ELO",
+"img/doop-rk-noordwijk-1791-11-03-cornelis-van-duin.jpg",
+null
+]
+]
 },
 {
 "id": "G81",
@@ -1647,7 +2109,15 @@ null
 "s": "m",
 "k": "G",
 "c": "w",
-"t": "Jannetje heet Hendriksdochter, dus haar vader heette Hendrik. De index op haar doop (Noordwijk 1769) noemt hem met zijn vrouw Arijaantje van Beelen. Aanname: hij is ook de vader van Elsje Rietmeijer."
+"t": "Jannetje heet Hendriksdochter, dus haar vader heette Hendrik. De index op haar doop (Noordwijk 1769) noemt hem met zijn vrouw Arijaantje van Beelen. Aanname: hij is ook de vader van Elsje Rietmeijer.",
+"src": [
+[
+"Dochter Jannetje: doop Noordwijk 1769",
+"ELO",
+"img/doop-rk-noordwijk-1769-02-18-jannetje-rietmeijer-pagina.jpg",
+"https://www.openarchieven.nl/elo:a055dc0c-95c4-9534-a488-c175d9ac7121"
+]
+]
 },
 {
 "id": "G82",
@@ -1655,7 +2125,15 @@ null
 "s": "m",
 "k": "G",
 "c": "w",
-"t": "Genoemd in de overlijdensakte van zijn dochter Jannetje (Noordwijk 1838)."
+"t": "Genoemd in de overlijdensakte van zijn dochter Jannetje (Noordwijk 1838).",
+"src": [
+[
+"Dochter Jannetje: overlijdensakte Noordwijk 1838 nr 39",
+"ELO",
+"img/overlijden-noordwijk-1838-nr-39-jannetje-eering.jpg",
+"https://www.openarchieven.nl/elo:6c1e5c2c-b5b9-b639-36df-c0a69d056b9b"
+]
+]
 },
 {
 "id": "G83",
@@ -1680,7 +2158,15 @@ null
 "s": "m",
 "k": "G",
 "c": "w",
-"t": "Vader van Arijaantje van Beelen, af te leiden uit haar vadersnaam Arisdochter (index). Verder niets bekend."
+"t": "Vader van Arijaantje van Beelen, af te leiden uit haar vadersnaam Arisze in de doopakte van haar dochter Jannetje (1769). Verder niets bekend.",
+"src": [
+[
+"Kleindochter Jannetje: doop Noordwijk 1769",
+"ELO",
+"img/doop-rk-noordwijk-1769-02-18-jannetje-rietmeijer-pagina.jpg",
+"https://www.openarchieven.nl/elo:a055dc0c-95c4-9534-a488-c175d9ac7121"
+]
+]
 },
 {
 "id": "G85",
