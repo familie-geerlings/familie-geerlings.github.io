@@ -510,6 +510,103 @@ function ondergrond(z, w, n, o, W) {
   return { X, Y, H, svg: `<path class="grond" d="${landen.flat().map(ring).join("")}"/><path class="water" d="${GEO.lakes.map(ring).join("")}"/>` };
 }
 
+// ---- voorlezen, met de stem van de telefoon of computer zelf
+
+const spreker = globalThis.speechSynthesis;
+spreker?.getVoices(); // sommige browsers halen de stemmen pas op als je ernaar vraagt
+const voorleesknop = () => (spreker ? '<div class="row voorlees"><button type="button" class="btn o" data-lees>Lees voor</button><button type="button" class="btn o" data-stop hidden>Stop</button><p role="status"></p></div>' : "");
+
+/** De beste Nederlandse stem op het apparaat zelf. Andere stemmen sturen de tekst naar bijvoorbeeld Google. */
+function stemkeuze(stemmen) {
+  const punten = (s) => (/^nl[-_]NL/i.test(s.lang) ? 2 : 0) + (/enhanced|premium|verbeterd|natural|siri/i.test(s.name) ? 1 : 0);
+  return stemmen.filter((s) => s.localService && /^nl\b|^nl_/i.test(s.lang)).sort((a, b) => punten(b) - punten(a))[0];
+}
+
+/** Knipt een alinea in zinnen: van lange stukken raken sommige browsers de draad kwijt. */
+function zinnenVan(tekst) {
+  const los = Intl.Segmenter ? [...new Intl.Segmenter("nl", { granularity: "sentence" }).segment(tekst)].map((s) => s.segment) : tekst.match(/[^.!?]+[.!?]*["”’')]*\s*|[.!?]+/g) ?? [];
+  const uit = [];
+  for (const zin of los) {
+    if (uit.length && /(?:^|[\s("“„])(?:\p{Lu}|St|nr|ca|ds|dr)\.\s*$/u.test(uit.at(-1))) uit.push(uit.pop() + zin); // "St. Vit" en "P. J." horen bij elkaar
+    else uit.push(zin);
+  }
+  return uit.map((z) => z.trim().replace(/(\d)\s?–\s?(?=\d)/g, "$1 tot ")).filter((z) => /[\p{L}\d]/u.test(z));
+}
+
+/** Zet de knoppen op dit scherm aan. Leest de titel en alle tekst binnen "waar". */
+function voorlezen(waar) {
+  const rij = zoek("#blad .voorlees");
+  if (!rij) return;
+  const [knop, stop] = rij.querySelectorAll("button");
+  const melding = rij.querySelector("p");
+  const zinnen = [zoek("#blad h1"), ...document.querySelectorAll(`#blad ${waar} :is(h2,p,li)`)].flatMap((blok) => zinnenVan(blok.textContent).map((zin) => ({ zin, blok })));
+  let nu = 0;
+  let beurt = 0; // telt op bij elke start en stop, zodat een oude zin niets meer in gang zet
+  let bezig = false;
+  let begonnen = false;
+  let licht;
+
+  const toonStand = (tekst = "") => {
+    knop.textContent = bezig ? "Pauze" : begonnen ? "Lees verder" : "Lees voor";
+    stop.hidden = !begonnen;
+    rij.classList.toggle("aan", begonnen); // dan blijven de knoppen in beeld
+    melding.textContent = tekst;
+  };
+  const markeer = (blok) => {
+    const oud = zoek("#blad .leest");
+    if (oud === blok) return;
+    const inBeeld = (b) => { const r = b.getBoundingClientRect(); return r.bottom > 0 && r.top < innerHeight; };
+    const volgen = blok && (!oud || inBeeld(oud)); // wie zelf is weggescrold, blijft waar die is
+    oud?.classList.remove("leest");
+    blok?.classList.add("leest");
+    if (volgen && blok.getBoundingClientRect().bottom > innerHeight) blok.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" });
+  };
+  const houOp = (tekst) => {
+    beurt++;
+    bezig = false;
+    spreker.cancel();
+    licht?.then((l) => l?.release());
+    licht = undefined;
+    toonStand(tekst);
+  };
+  const klaar = (tekst) => { nu = 0; begonnen = false; markeer(null); houOp(tekst); };
+
+  const zeg = (stem) => {
+    if (nu >= zinnen.length) return klaar();
+    const mijn = beurt;
+    const { zin, blok } = zinnen[nu];
+    const uiting = new SpeechSynthesisUtterance(zin);
+    uiting.lang = stem?.lang.replace("_", "-") ?? "nl-NL";
+    if (stem) uiting.voice = stem;
+    uiting.rate = 0.95;
+    const geenGeluid = "Voorlezen lukt niet in deze browser.";
+    const wacht = setTimeout(() => mijn === beurt && klaar(geenGeluid), 8000);
+    uiting.onstart = () => clearTimeout(wacht);
+    uiting.onend = () => { clearTimeout(wacht); if (mijn === beurt) { nu++; zeg(stem); } };
+    uiting.onerror = () => { clearTimeout(wacht); if (mijn === beurt) klaar(geenGeluid); };
+    voorlezen.uiting = uiting; // bewaren, anders ruimt Chrome hem soms op voor het einde
+    markeer(blok);
+    spreker.speak(uiting);
+  };
+
+  // Pauze stopt de stem en onthoudt de zin: echt pauzeren werkt niet op Android.
+  knop.addEventListener("click", () => {
+    if (bezig) return houOp();
+    const stemmen = spreker.getVoices();
+    const stem = stemkeuze(stemmen);
+    if (stemmen.length && !stem) return toonStand("Er staat geen Nederlandse stem op dit apparaat. Je kunt die toevoegen bij de instellingen voor spraak.");
+    beurt++;
+    bezig = begonnen = true;
+    spreker.cancel();
+    licht = navigator.wakeLock?.request("screen").catch(() => null); // anders gaat het scherm uit en stopt de stem
+    toonStand();
+    zeg(stem);
+  });
+  stop.addEventListener("click", () => { klaar(); knop.focus(); });
+  addEventListener("hashchange", () => klaar(), { once: true });
+  addEventListener("pagehide", () => klaar(), { once: true });
+}
+
 /** Het kaartje bij een verhaal. */
 function kaartje(namen) {
   const hier = namen.filter((x) => PLACES[x]);
@@ -780,9 +877,9 @@ ${lijn ? `<section class="deel"><h2>Levenslijnen</h2><a class="proef" href="#/${
     const volgend = kant.verhalen[i + 1];
     const scan = v.media?.scan && scanNaam(v.media.scan);
     const erbij = v.media ? `<aside class="erbij">${kaartje(v.media.places)}${scan ? `<a href="#/${kant.id}/akte/${esc(scan)}"><img src="${beeld(kant, scan, "groot")}" alt="" loading="lazy"><b>${esc(v.media.cap)}</b><small>Tik om de akte mee te lezen</small></a>` : ""}</aside>` : "";
-    return gewoon(`<h1 tabindex="-1">${esc(v.titel)}</h1>${v.tijd ? `<p class="s">${esc(hoofd(v.tijd))}</p>` : ""}<div class="vertel"><div class="lees">${lang(v.tekst)}</div>${erbij}</div>
+    return { ...gewoon(`<h1 tabindex="-1">${esc(v.titel)}</h1>${v.tijd ? `<p class="s">${esc(hoofd(v.tijd))}</p>` : ""}${voorleesknop()}<div class="vertel"><div class="lees">${lang(v.tekst)}</div>${erbij}</div>
 ${v.mensen.length ? `<h2>Gaat over</h2><div class="lijst">${v.mensen.map((p) => regel(kant, p)).join("")}</div>` : ""}
-<div class="row">${volgend ? link(kant, `verhaal/${esc(volgend.id)}`, `Verder: ${esc(volgend.titel)}`, "btn o") : ""}${link(kant, "verhalen", "Alle verhalen", "btn o")}</div>`);
+<div class="row">${volgend ? link(kant, `verhaal/${esc(volgend.id)}`, `Verder: ${esc(volgend.titel)}`, "btn o") : ""}${link(kant, "verhalen", "Alle verhalen", "btn o")}</div>`), na: () => voorlezen(".lees") };
   },
 
   meer: () => gewoon(`<h1 tabindex="-1">Meer</h1><div class="keus">${[
