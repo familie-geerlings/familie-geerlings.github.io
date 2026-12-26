@@ -253,13 +253,13 @@ dialog::backdrop{background:#000c}
  </div>
 </dialog>
 
-<script src="data.js?v=1830b3e1"></script>
-<script src="thumbs.js?v=5f3f4071"></script>
+<script src="data.js?v=ac5dee33"></script>
+<script src="thumbs.js?v=b6d46478"></script>
 <script>
 {
 const P={};PERSONS.forEach(p=>P[p.id]=p);
 const kids={};PERSONS.forEach(p=>[p.f,p.m].forEach(x=>{if(x)(kids[x]=kids[x]||[]).push(p.id)}));
-const ARCH={HKV:"Historische Kring Voorhout",FRL:"Tresoar, Leeuwarden (AlleFriezen)",SRT:"Stadsarchief Rotterdam",SAB:"Stadsarchief Breda",BHIC:"Brabants Historisch Informatie Centrum",GRA:"Groninger Archieven",SOZ:"Stichting Oud Zoeterwoude",RHL:"RHC Rijnstreek en Lopikerwaard",MAT:"Matricula, Bistum Münster (licentie CC BY-NC-ND 2.0)",PAD:"Matricula, Erzbistum Paderborn",ELO:"Erfgoed Leiden en Omstreken",NHA:"Noord-Hollands Archief",WFA:"Westfries Archief",WBA:"West-Brabants Archief",NLE:"Nieuw Land Erfgoedcentrum",DAR:"Drents Archief",FAM:"Familiearchief",NA:"Nationaal Archief",FS:"FamilySearch",NOV:"NoVaTo",LIT:"Uitgave",'':"Krant"};
+const ARCH={HKV:"Historische Kring Voorhout",FRL:"Tresoar, Leeuwarden (AlleFriezen)",SRT:"Stadsarchief Rotterdam",SAB:"Stadsarchief Breda",BHIC:"Brabants Historisch Informatie Centrum",GRA:"Groninger Archieven",SOZ:"Stichting Oud Zoeterwoude",RHL:"RHC Rijnstreek en Lopikerwaard",MAT:"Matricula, Bistum Münster (licentie CC BY-NC-ND 2.0)",PAD:"Matricula, Erzbistum Paderborn",ELO:"Erfgoed Leiden en Omstreken",NHA:"Noord-Hollands Archief",WFA:"Westfries Archief",WBA:"West-Brabants Archief",NLE:"Nieuw Land Erfgoedcentrum",DAR:"Drents Archief",FAM:"Familiearchief",NA:"Nationaal Archief",FS:"FamilySearch",NOV:"NoVaTo",LIT:"Uitgave",OBG:"Online Begraafplaatsen",'':"Krant"};
 const LBL={z:["zeker","Gelezen in de akte of het kerkboek zelf."],w:["waarschijnlijk","Uit een index, of goed onderbouwd maar niet zelf in een akte gelezen."],o:["onzeker","Alleen uit een online stamboom of een onzekere lezing. Nog controleren."]};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const TABS=["start","stamboom","verhalen","kaart","tijdlijn","beroepen","vragen","feiten","bronnen","zoeken"];
