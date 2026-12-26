@@ -510,11 +510,13 @@ function ondergrond(z, w, n, o, W) {
   return { X, Y, H, svg: `<path class="grond" d="${landen.flat().map(ring).join("")}"/><path class="water" d="${GEO.lakes.map(ring).join("")}"/>` };
 }
 
-// ---- voorlezen, met de stem van de telefoon of computer zelf
+// ---- voorlezen: ingesproken stukken uit geluid/, en anders de stem van de telefoon of computer zelf
+
+const GELUID = new Set(["04bc87ed41f0ebdb", "06b3ea6e283e9a1e", "096d82eb0f8f4fc3", "1a539e7fc8f43990", "1f53e24cd588a27e", "1f877da31260d9d5", "24dc7d30af3ea5d1", "2ce744e90aa1043a", "2dc8e935a9a91ce2", "34a6272253b2246e", "392d40929ebacbd7", "39abdcbc361f1178", "3cf3fca3a5431804", "40b2eb8211f3320f", "40bd9c5e7d4957fa", "41b53e9ddc18466f", "41d2fdb02c149ac1", "45247ca69f97edb7", "4780f4f5105e75ce", "516c8ac51d955cd0", "562ce934ff766ec1", "5b0a0338c9703179", "5fd06ea58e2b92eb", "651dc137f5e945bc", "6a676084f420d5ea", "6ebba1169c59afff", "6fa64738ce04857f", "788f0128ed6c88c3", "7e3c5f1420546c54", "7e41bb9fd90b4e3c", "81512997c88cd7a1", "843506bcdd9037da", "907b881ebf26ddd0", "91c84a86baa4ec27", "9833462915cab36c", "ad19af880b3a3381", "c05b5df926809268", "c4fb455c74a6d3f6", "cbeb3fdf4a000054", "cc09d5868fcddb3c", "cc10aba22db62628", "d15052ccae2344b4", "d7c47c55c87522de", "d809fb7602ee9a8c", "d99c9c47c66309ae", "db91d39784850e52", "dc223269c3b135f0", "de55985cc3d14649", "e08797677c645b57", "e2d72107af6441e6", "ead2d3c1f83cea5f", "ec04f92183d8307e", "edb2aad486ff4b42", "f811a1027110e248"]); // app-vorm.py vult hier de namen van de mp3's in
 
 const spreker = globalThis.speechSynthesis;
 spreker?.getVoices(); // sommige browsers halen de stemmen pas op als je ernaar vraagt
-const voorleesknop = () => (spreker ? '<div class="row voorlees"><button type="button" class="btn o" data-lees>Lees voor</button><button type="button" class="btn o" data-stop hidden>Stop</button><p role="status"></p></div>' : "");
+const voorleesknop = () => (spreker || GELUID.size ? '<div class="row voorlees"><button type="button" class="btn o" data-lees>Lees voor</button><button type="button" class="btn o" data-stop hidden>Stop</button><p role="status"></p></div>' : "");
 
 /** De beste Nederlandse stem op het apparaat zelf. Andere stemmen sturen de tekst naar bijvoorbeeld Google. */
 function stemkeuze(stemmen) {
@@ -533,15 +535,27 @@ function zinnenVan(tekst) {
   return uit.map((z) => z.trim().replace(/(\d)\s?–\s?(?=\d)/g, "$1 tot ")).filter((z) => /[\p{L}\d]/u.test(z));
 }
 
+/** De naam van het geluid bij een stuk tekst, net als in de app: het begin van de sha256. */
+async function geluidsnaam(tekst) {
+  const som = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(tekst.replace(/\s+/g, " ").trim()));
+  return [...new Uint8Array(som)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 16);
+}
+
 /** Zet de knoppen op dit scherm aan. Leest de titel en alle tekst binnen "waar". */
 function voorlezen(waar) {
   const rij = zoek("#blad .voorlees");
   if (!rij) return;
   const [knop, stop] = rij.querySelectorAll("button");
   const melding = rij.querySelector("p");
-  const zinnen = [zoek("#blad h1"), ...document.querySelectorAll(`#blad ${waar} :is(h2,p,li)`)].flatMap((blok) => zinnenVan(blok.textContent).map((zin) => ({ zin, blok })));
+  const LUKTNIET = "Voorlezen lukt niet in deze browser.";
+  const GEENSTEM = "Er staat geen Nederlandse stem op dit apparaat. Je kunt die toevoegen bij de instellingen voor spraak.";
+  const stukken = [zoek("#blad h1"), ...document.querySelectorAll(`#blad ${waar} :is(h2,p,li)`)].map((blok) => ({ blok, zinnen: zinnenVan(blok.textContent) }));
+  // alvast uitrekenen: op een iPhone mag geluid alleen beginnen in de klik zelf
+  for (const s of GELUID.size ? stukken : []) geluidsnaam(s.blok.textContent).then((naam) => { if (GELUID.has(naam)) s.mp3 = `geluid/${naam}.mp3`; }, () => {});
+  const speler = new Audio(); // steeds dezelfde, want alleen die mag op een iPhone doorspelen
   let nu = 0;
-  let beurt = 0; // telt op bij elke start en stop, zodat een oude zin niets meer in gang zet
+  let zinNu = 0; // alleen voor de stem van het apparaat
+  let beurt = 0; // telt op bij elke start en stop, zodat een oud stuk niets meer in gang zet
   let bezig = false;
   let begonnen = false;
   let licht;
@@ -564,43 +578,55 @@ function voorlezen(waar) {
   const houOp = (tekst) => {
     beurt++;
     bezig = false;
-    spreker.cancel();
+    speler.pause();
+    spreker?.cancel();
     licht?.then((l) => l?.release());
     licht = undefined;
     toonStand(tekst);
   };
-  const klaar = (tekst) => { nu = 0; begonnen = false; markeer(null); houOp(tekst); };
+  const klaar = (tekst) => { nu = zinNu = 0; begonnen = false; speler.removeAttribute("src"); markeer(null); houOp(tekst); };
+  const volgend = () => { nu++; zinNu = 0; lees(); };
 
-  const zeg = (stem) => {
-    if (nu >= zinnen.length) return klaar();
-    const mijn = beurt;
-    const { zin, blok } = zinnen[nu];
-    const uiting = new SpeechSynthesisUtterance(zin);
+  const speel = ({ mp3 }, mijn) => {
+    if (speler.getAttribute("src") !== mp3) speler.src = mp3; // na een pauze gaat hij verder waar hij was
+    speler.onended = () => { if (mijn === beurt) { speler.removeAttribute("src"); volgend(); } };
+    const mislukt = () => { if (mijn === beurt && stukken[nu].mp3) { delete stukken[nu].mp3; lees(); } }; // dan de stem van het apparaat
+    speler.onerror = mislukt;
+    speler.play().catch(mislukt);
+    const straks = stukken[nu + 1]?.mp3;
+    if (straks) fetch(straks).catch(() => {}); // alvast ophalen, zodat er geen gat valt
+  };
+  const zeg = ({ zinnen }, mijn) => {
+    if (zinNu >= zinnen.length) return volgend();
+    const stemmen = spreker?.getVoices() ?? [];
+    const stem = stemkeuze(stemmen);
+    if (!spreker || (stemmen.length && !stem)) return klaar(spreker ? GEENSTEM : LUKTNIET);
+    const uiting = new SpeechSynthesisUtterance(zinnen[zinNu]);
     uiting.lang = stem?.lang.replace("_", "-") ?? "nl-NL";
     if (stem) uiting.voice = stem;
     uiting.rate = 0.95;
-    const geenGeluid = "Voorlezen lukt niet in deze browser.";
-    const wacht = setTimeout(() => mijn === beurt && klaar(geenGeluid), 8000);
+    const wacht = setTimeout(() => mijn === beurt && klaar(LUKTNIET), 8000);
     uiting.onstart = () => clearTimeout(wacht);
-    uiting.onend = () => { clearTimeout(wacht); if (mijn === beurt) { nu++; zeg(stem); } };
-    uiting.onerror = () => { clearTimeout(wacht); if (mijn === beurt) klaar(geenGeluid); };
+    uiting.onend = () => { clearTimeout(wacht); if (mijn === beurt) { zinNu++; zeg({ zinnen }, mijn); } };
+    uiting.onerror = () => { clearTimeout(wacht); if (mijn === beurt) klaar(LUKTNIET); };
     voorlezen.uiting = uiting; // bewaren, anders ruimt Chrome hem soms op voor het einde
-    markeer(blok);
     spreker.speak(uiting);
   };
+  const lees = () => {
+    if (nu >= stukken.length) return klaar();
+    markeer(stukken[nu].blok);
+    (stukken[nu].mp3 ? speel : zeg)(stukken[nu], beurt);
+  };
 
-  // Pauze stopt de stem en onthoudt de zin: echt pauzeren werkt niet op Android.
+  // De stem van het apparaat begint na een pauze opnieuw met de zin: echt pauzeren werkt niet op Android.
   knop.addEventListener("click", () => {
     if (bezig) return houOp();
-    const stemmen = spreker.getVoices();
-    const stem = stemkeuze(stemmen);
-    if (stemmen.length && !stem) return toonStand("Er staat geen Nederlandse stem op dit apparaat. Je kunt die toevoegen bij de instellingen voor spraak.");
     beurt++;
     bezig = begonnen = true;
-    spreker.cancel();
+    spreker?.cancel();
     licht = navigator.wakeLock?.request("screen").catch(() => null); // anders gaat het scherm uit en stopt de stem
     toonStand();
-    zeg(stem);
+    lees();
   });
   stop.addEventListener("click", () => { klaar(); knop.focus(); });
   addEventListener("hashchange", () => klaar(), { once: true });
@@ -1102,7 +1128,7 @@ function teken() {
 
 history.scrollRestoration = "manual";
 new MutationObserver(levendenZonderLink).observe(zoek("#blad"), { childList: true, subtree: true });
-zoek("#voet").innerHTML = `<p>${"Kerkboekscans uit Diestedde en Sünninghausen: Matricula, Bistum Münster, licentie CC BY-NC-ND 2.0, niet-commercieel. "}Akten uit Nederlandse archieven met bronvermelding en link naar het archief. Mensen die leven staan er alleen met hun naam.</p><p>Fout gezien of een aanvulling? <a class="lnk" href="mailto:${MAIL}">${MAIL}</a></p>`;
+zoek("#voet").innerHTML = `<p>${"Kerkboekscans uit Diestedde en Sünninghausen: Matricula, Bistum Münster, licentie CC BY-NC-ND 2.0, niet-commercieel. "}Akten uit Nederlandse archieven met bronvermelding en link naar het archief. Mensen die leven staan er alleen met hun naam. Voorlezen gaat met computerstemmen.</p><p>Fout gezien of een aanvulling? <a class="lnk" href="mailto:${MAIL}">${MAIL}</a></p>`;
 letters();
 addEventListener("hashchange", teken);
 teken();
