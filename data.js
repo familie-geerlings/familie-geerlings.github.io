@@ -251,7 +251,7 @@ null,
 "f": "G12",
 "m": "G13",
 "c": "z",
-"t": "Stierf op 84-jarige leeftijd als weduwnaar. Zijn zoon Petrus, bloembollenkweker, deed aangifte. Volgens de Historische Kring Voorhout was hij ook petroleumventer, woonde hij aan de Zandslootweg en had hij de bijnaam 'de Mof'. Dat is waarschijnlijk, maar nog niet in een akte gelezen.",
+"t": "Stierf op 84-jarige leeftijd als weduwnaar. Zijn zoon Petrus, bloembollenkweker, deed aangifte. Volgens de Historische Kring Voorhout was hij ook petroleumventer, woonde hij aan de Zandslootweg. Dat is waarschijnlijk, maar nog niet in een akte gelezen.",
 "src": [
 [
 "Geboorteakte Noordwijkerhout 1859 nr 31",
