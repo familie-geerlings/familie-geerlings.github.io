@@ -23,7 +23,7 @@ const PERSONS=[
 "f": "G2",
 "m": "G3",
 "c": "z",
-"t": "Laatst gewoond in Oost-Souburg (gemeente Vlissingen). Drie broertjes en zusjes stierven jong (1932, 1936, 1937).",
+"t": "Laatst gewoond in Oost-Souburg (gemeente Vlissingen). Een broertje (1932) en twee zusjes (1936, 1937) stierven jong.",
 "src": [
 [
 "Geboorteadvertentie, Leidsche Courant 9-4-1937",
