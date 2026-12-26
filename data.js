@@ -347,7 +347,7 @@ null,
 "f": "G16",
 "m": "G17",
 "c": "z",
-"t": "De stamvader in Nederland. Gedoopt in Diestedde als Johann Hermann, zoon van Herman Eustergerling en Elisabeth Feldhaus. Zijn vader Herman was in 1806 'Einwohner, freien Standes': een inwoner van het dorp, zonder eigen boerderij (aanname: zo werd 'Einwohner' daar gebruikt), maar wel een vrij man. Veel buren in Diestedde waren dat niet; zij waren eigenhörig, lijfeigen aan een heer. Zijn moeder stierf toen hij twee was. In het voorjaar van 1828 was hij al weg. Op 21 mei 1828 riep het Oberlandesgericht in Münster 'Johann Hermann Eustergerling aus Diestedde im Kreise Beckum' op in de krant: hij had zich door vertrek aan de militaire dienstplicht onttrokken. Hij moest op 3 september 1828 komen verantwoorden waarom hij het land had verlaten, anders verloor hij zijn hele vermogen en alle toekomstige erfenissen aan de staat. Dat dit onze Hermanus is, is waarschijnlijk: naam, dorp en leeftijd (22) kloppen, en een andere jonge Johann Hermann kennen we in Diestedde niet. Zijn oudere broer Everhardus kreeg eind 1826 dezelfde oproep. Waar hij eerst heen ging, staat er niet in. Vóór 1847 kwam hij in Holland; in Heemstede trouwde hij in 1847 als 'Enstergerling' met Maria Weijers. Vanaf het eerste kind (1848) heet het gezin Geerlings. Voor de trouw liet hij een doopbewijs uit Diestedde komen (1847). De afkondiging in Noordwijkerhout spelt hem 'Eunste Gerling'.",
+"t": "De stamvader in Nederland. Gedoopt in Diestedde als Johann Hermann, zoon van Herman Eustergerling en Elisabeth Feldhaus. Zijn vader Herman was in 1806 'Einwohner, freien Standes': een inwoner van het dorp, zonder eigen boerderij (aanname: zo werd 'Einwohner' daar gebruikt), maar wel een vrij man. Veel buren in Diestedde waren dat niet; zij waren eigenhörig, lijfeigen aan een heer. Zijn moeder stierf toen hij twee was. In het voorjaar van 1828 was hij al weg. Op 21 mei 1828 riep het Oberlandesgericht in Münster 'Johann Hermann Eustergerling aus Diestedde im Kreise Beckum' op in de krant: hij had zich door vertrek aan de militaire dienstplicht onttrokken. Hij moest op 3 september 1828 komen verantwoorden waarom hij het land had verlaten, anders verloor hij zijn hele vermogen en alle toekomstige erfenissen aan de staat. Dat dit onze Hermanus is, is waarschijnlijk: naam, dorp en leeftijd (22) kloppen, en een andere jonge Johann Hermann kennen we in Diestedde niet. Zijn oudere broer Everhardus kreeg eind 1826 dezelfde oproep. Everhardus was al in 1821 heimelijk vertrokken, volgens de overheid 'angeblich Holland'. Of Hermanus zijn broer achterna ging, staat nergens; dat is een aanname. Waar hij eerst heen ging, staat er niet in. Vóór 1847 kwam hij in Holland; in Heemstede trouwde hij in 1847 als 'Enstergerling' met Maria Weijers. Vanaf het eerste kind (1848) heet het gezin Geerlings. Voor de trouw liet hij een doopbewijs uit Diestedde komen (1847). De afkondiging in Noordwijkerhout spelt hem 'Eunste Gerling'.",
 "src": [
 [
 "Doopboek Diestedde 1806 nr 6",
@@ -420,6 +420,12 @@ null
 "ELO",
 "img/geboorte-noordwijkerhout-1853-nr-46-gerardus-geerlings.jpg",
 "https://www.openarchieven.nl/elo:8ba76b2a-0949-2838-9f5b-bdea88340e5c"
+],
+[
+"Heimelijk vertrek van broer Everhardus (geb. 2 nov 1800) in 1821, 'angeblich Holland': F. Müller, Westfälische Auswanderer im 19. Jahrhundert (1964-1966), nr. 5216, naar Regierung Münster nr. 3033",
+"LIT",
+null,
+"https://vereine.genealogy.net/wggf/downloads/BZWF22_24_Auswanderer_RBZ_Muenster.pdf#page=294"
 ]
 ],
 "zk": {
@@ -784,7 +790,7 @@ null,
 "f": "G32",
 "m": "G33",
 "c": "w",
-"t": "Drie keer getrouwd: Elisabeth Feldhaus (1798), Elisabeth Hagenreick (1809) en Gertrud Voss (1815). Wie zijn ouders waren, staat nog niet vast. Er zijn twee kandidaten, allebei mogelijk. De eerste is Joan Hermen Tigges, gedoopt op 29 maart 1766 in Diestedde, zoon van Joseph Tigges en Anna Maria Tührling. Voor: hij komt uit hetzelfde dorp en zijn ouders heten in de doopboeken ook Gerling (1762 en 1771). Tegen: geen akte noemt hem Eustergerling. De tweede is Johan Herman Euster Gerling, gedoopt op 18 maart 1764 in St. Vit bij Wiedenbrück, zoon van Herman Euster Gerling en Anna Maria Distelkemper, die in 1759 in Herzebrock trouwden. Voor: voornaam en achternaam kloppen precies. Tegen: we vonden nog geen spoor van St. Vit naar Diestedde. De leeftijden in de kerkboeken helpen niet: 50 in 1809, 41 in 1815 en 70 in 1830. De boom op deze pagina volgt de eerste kandidaat. 'Euster' betekent vermoedelijk oost. In de akten heet hij inwoner (Einwohner) of dagloner: een eigen boerderij had hij vermoedelijk niet. Bij zijn dood in 1830 liet hij een vrouw en drie minderjarige kinderen achter, uit zijn derde huwelijk. Het doopbewijs van zijn zoon (1847) bevestigt zijn sterfjaar 1830.",
+"t": "Drie keer getrouwd: Elisabeth Feldhaus (1798), Elisabeth Hagenreick (1809) en Gertrud Voss (1815). Wie zijn ouders waren, staat nog niet vast. Er zijn twee kandidaten, allebei mogelijk. De eerste is Joan Hermen Tigges, gedoopt op 29 maart 1766 in Diestedde, zoon van Joseph Tigges en Anna Maria Tührling. Voor: hij komt uit hetzelfde dorp en zijn ouders heten in de doopboeken ook Gerling (1762 en 1771). Tegen: geen akte noemt hem Eustergerling. De tweede is Johan Herman Euster Gerling, gedoopt op 18 maart 1764 in St. Vit bij Wiedenbrück, zoon van Herman Euster Gerling en Anna Maria Distelkemper, die in 1759 in Herzebrock trouwden. Voor: voornaam en achternaam kloppen precies. Tegen: we vonden nog geen spoor van St. Vit naar Diestedde. De leeftijden in de kerkboeken helpen niet: 50 in 1809, 41 in 1815 en 70 in 1830. De boom op deze pagina volgt de eerste kandidaat. 'Euster' betekent vermoedelijk oost. In de akten heet hij inwoner (Einwohner) of dagloner: een eigen boerderij had hij vermoedelijk niet. Bij zijn dood in 1830 liet hij een vrouw en drie minderjarige kinderen achter, uit zijn derde huwelijk. Het doopbewijs van zijn zoon (1847) bevestigt zijn sterfjaar 1830. Hun zoon Everhardus (geboren 1800) vertrok in 1821 heimelijk, volgens de overheid 'angeblich Holland'.",
 "src": [
 [
 "Trouwboek Diestedde 1798",
@@ -881,6 +887,12 @@ null,
 "MAT",
 "img/sterfboek-diestedde-1795-1797-eustergerling-en-borgkoetter-overzicht.jpg",
 "https://data.matricula-online.eu/de/deutschland/muenster/diestedde-st-nikolaus/KB002_2/?pg=38"
+],
+[
+"Heimelijk vertrek van zoon Everhardus (geb. 2 nov 1800) in 1821, 'angeblich Holland': F. Müller, Westfälische Auswanderer im 19. Jahrhundert (1964-1966), nr. 5216, naar Regierung Münster nr. 3033",
+"LIT",
+null,
+"https://vereine.genealogy.net/wggf/downloads/BZWF22_24_Auswanderer_RBZ_Muenster.pdf#page=294"
 ]
 ],
 "zk": {
@@ -901,7 +913,7 @@ null,
 "f": "G34",
 "m": "G35",
 "c": "w",
-"t": "Stierf in het kraambed, een week na de geboorte van dochter Anna Margaretha, die ook stierf. Ze liet haar man en vijf minderjarige kinderen achter. Het overlijden is zeker, haar doop niet. Mogelijk is zij de Elisabeth die op 28 januari 1766 in Diestedde werd gedoopt, dochter van Hermann Feldhus. Een Anna Elisabeth, gedoopt in Wadersloh op 27 augustus 1775, komt even goed in aanmerking, en haar leeftijd bij overlijden (35) past daar beter bij. Het doopbewijs van haar zoon (1847) noemt als sterfdatum 11 maart 1832. Dat is een verwarring met de derde vrouw van haar man: volgens het sterfboek van 1832 stierf Gertrud Eustergerling, weduwe, 50 jaar, op 11 maart 1832.",
+"t": "Stierf in het kraambed, een week na de geboorte van dochter Anna Margaretha, die ook stierf. Ze liet haar man en vijf minderjarige kinderen achter. Het overlijden is zeker, haar doop niet. Mogelijk is zij de Elisabeth die op 28 januari 1766 in Diestedde werd gedoopt, dochter van Hermann Feldhus. Een Anna Elisabeth, gedoopt in Wadersloh op 27 augustus 1775, komt even goed in aanmerking, en haar leeftijd bij overlijden (35) past daar beter bij. Het doopbewijs van haar zoon (1847) noemt als sterfdatum 11 maart 1832. Dat is een verwarring met de derde vrouw van haar man: volgens het sterfboek van 1832 stierf Gertrud Eustergerling, weduwe, 50 jaar, op 11 maart 1832. Hun zoon Everhardus (geboren 1800) vertrok in 1821 heimelijk, volgens de overheid 'angeblich Holland'.",
 "src": [
 [
 "Sterfboek Diestedde 1808 nr 23",
@@ -920,6 +932,12 @@ null,
 "MAT",
 "img/doopboek-diestedde-1766-joan-hermen-29-maart-en-elisabeth-feldhus-28-jan.jpg",
 "https://data.matricula-online.eu/de/deutschland/muenster/diestedde-st-nikolaus/KB003/?pg=61"
+],
+[
+"Heimelijk vertrek van zoon Everhardus (geb. 2 nov 1800) in 1821, 'angeblich Holland': F. Müller, Westfälische Auswanderer im 19. Jahrhundert (1964-1966), nr. 5216, naar Regierung Münster nr. 3033",
+"LIT",
+null,
+"https://vereine.genealogy.net/wggf/downloads/BZWF22_24_Auswanderer_RBZ_Muenster.pdf#page=294"
 ]
 ],
 "zk": {
