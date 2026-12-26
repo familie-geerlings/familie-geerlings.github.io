@@ -940,7 +940,7 @@ null,
 "f": "G36",
 "m": "G37",
 "c": "z",
-"t": "In 1796, na de dood van zijn moeder, kreeg 'Piet' met zijn broers en zussen voogden. In die akte is hij negentien. Stierf op 83-jarige leeftijd aan de Leidsche Vaart. In zijn overlijdensakte staat als beroep, moeilijk leesbaar, 'jager'. Dat past bij een testament van 16 oktober 1838. Daarin laat de rijke weduwe Valckenaer van het Huis te Bijweg in Bennebroek 400 gulden na aan 'Pieter Weijers, bekend onder de naam van Piet de Jager op Schapenbosch'. Dat is waarschijnlijk deze Pieter: naam, dorp en beroep kloppen, maar geen akte zegt het met zoveel woorden. Schapenbosch, ook Croesbeek genoemd, was een oude hofstede in de Vogelenzang, op de grens van Bennebroek, Heemstede en Bloemendaal. Het was van de weduwe Valckenaer. In de boedelbeschrijving na haar dood (1845) is het huis al verdwenen: de 'voormalige hofstede genaamd Schapenbosch' heeft dan twee koepels, twee woningen en stallingen, met zanderij, bos, hakhout, bouwland en tuin, samen bijna 57 hectare. Aanname: Pieter was daar haar jager of jachtopziener. Aanname: hij woonde in een van de twee woningen.",
+"t": "In 1796, na de dood van zijn moeder, kreeg 'Piet' met zijn broers en zussen voogden. In die akte is hij negentien. Stierf op 83-jarige leeftijd aan de Leidsche Vaart. In zijn overlijdensakte staat als beroep, moeilijk leesbaar, 'jager'. Dat past bij een testament van 16 oktober 1838. Daarin laat de rijke weduwe Valckenaer van het Huis te Bijweg in Bennebroek 400 gulden na aan 'Pieter Weijers, bekend onder de naam van Piet de Jager op Schapenbosch'. Dat is waarschijnlijk deze Pieter: naam, dorp en beroep kloppen, maar geen akte zegt het met zoveel woorden. Schapenbosch, ook Croesbeek genoemd, was een oude hofstede in de Vogelenzang, op de grens van Bennebroek, Heemstede en Bloemendaal. Het was van de weduwe Valckenaer. In de boedelbeschrijving na haar dood (1845) is het huis al verdwenen: de 'voormalige hofstede genaamd Schapenbosch' heeft dan twee koepels, twee woningen en stallingen, met zanderij, bos, hakhout, bouwland en tuin, samen bijna 57 hectare. Aanname: Pieter was daar haar jager of jachtopziener. Aanname: hij woonde in een van de twee woningen. Pieter en Geertruij kregen twee keer een tweeling en één keer een drieling: Marcellus en Gerardus, gedoopt in Hillegom op 1 april 1807, Cornelis en Petrus, gedoopt op 19 augustus 1809, en Clasina, Gijsbertus en Jacobus, gedoopt op 23 december 1811 in de Vogelenzang. Zeven kinderen in drie bevallingen, in minder dan vijf jaar. De drieling staat alleen in een gedrukte klapper (Ons Voorgeslacht); twee van de drie werden volwassen. Gijsbertus trouwde in 1835 in Woubrugge en stierf in 1870 in Sassenheim; Clasina trouwde in 1837 in Alkemade en stierf daar in 1896. Van Jacobus is niets gevonden.",
 "src": [
 [
 "Overlijdensakte Bennebroek 1861",
@@ -965,6 +965,36 @@ null
 "FS",
 "img/rechterlijk-lisse-1796-03-17-voogdij-kinderen-maarten-weijers-en-antje-van-roon-.jpg",
 "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSYB-19V2-7"
+],
+[
+"Doop tweeling Marcellus en Gerardus, Hillegom RK 1 apr 1807",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:14f2dc8b-040d-2a17-6685-e168fcc4f77a"
+],
+[
+"Doop tweeling Cornelis en Petrus, Hillegom RK 19 aug 1809",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:e6804132-8b95-f7ab-4b37-1b16ed659e91"
+],
+[
+"Doop drieling 23 dec 1811, Vogelenzang (klapper Ons Voorgeslacht, BRN480)",
+"LIT",
+null,
+null
+],
+[
+"Zoon Gijsbertus: huwelijk Woubrugge 1835 nr 5",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:756ff47b-c419-2fd9-ab4b-f0cfef863b0c"
+],
+[
+"Dochter Clasina: huwelijk Alkemade 1837 nr 13",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:7606b1cd-f981-f9c3-8286-f068094020db"
 ]
 ],
 "zk": {
@@ -1792,7 +1822,7 @@ null,
 "f": "G56",
 "m": "G57",
 "c": "z",
-"t": "Woonde in Noordwijk aan Zee. Zijn zoon Floris, tapper, deed aangifte van zijn overlijden.",
+"t": "Woonde in Noordwijk aan Zee. Zijn zoon Floris, tapper, deed aangifte van zijn overlijden. In 1784 stond hij als 'in zee' op de lijst van weerbare mannen. In 1813 staat hij als zeeman op de lijst van de Garde Nationale, met als geboortedatum 21 december 1762; volgens het doopboek is hij van 1761.",
 "src": [
 [
 "Doopboek Noordwijk RK 1761",
@@ -1805,6 +1835,18 @@ null,
 "ELO",
 "img/overlijden-noordwijk-1833-nr-10-thomas-vink-detail.jpg",
 "https://www.openarchieven.nl/elo:841f1a93-bea4-7fca-db82-61128ba6417a"
+],
+[
+"Lijst weerbare mannen Noordwijk 1784 (klapper Ons Voorgeslacht, BRN4269)",
+"LIT",
+null,
+null
+],
+[
+"Garde Nationale Noordwijk 1813 (klapper Ons Voorgeslacht, BRN4271)",
+"LIT",
+null,
+null
 ]
 ],
 "zk": {
@@ -2208,7 +2250,7 @@ null,
 "s": "v",
 "k": "G",
 "c": "z",
-"t": "Uit Zegwaard. Overleden in Stompwijk vóór 1821.",
+"t": "Uit Zegwaard. Overleden in Stompwijk vóór 1821. Haar ouders Pieter Baars en Catharina Visser stierven allebei in 1803 in Zoetermeer of Zegwaart (klapper op de begraafaangiften).",
 "src": [
 [
 "Ondertrouw Zoeterwoude 1792",
@@ -2229,7 +2271,12 @@ null,
 "https://www.openarchieven.nl/elo:d3fb53ae-ace7-e814-da0e-2d658341a730"
 ]
 ],
-"zk": {}
+"f": "G131",
+"m": "G132",
+"zk": {
+"f": "w",
+"m": "w"
+}
 },
 {
 "id": "G54",
@@ -2241,13 +2288,19 @@ null,
 "f": "G67",
 "m": "G68",
 "c": "z",
-"t": "Stierf op 83-jarige leeftijd als weduwnaar van Pieternelletje van der Hans. Zijn zoon Gerrit deed aangifte. Aanname: hij is de Frans van den Berg uit de huwelijksakte van zijn zoon Cornelis (1811); die akte zegt dat de ouders toen in Noordwijkerhout woonden.",
+"t": "Stierf op 83-jarige leeftijd als weduwnaar van Pieternelletje van der Hans. Zijn zoon Gerrit deed aangifte. Aanname: hij is de Frans van den Berg uit de huwelijksakte van zijn zoon Cornelis (1811); die akte zegt dat de ouders toen in Noordwijkerhout woonden. Volgens het artikel van J.J. Duivenvoorden gedoopt in Noordwijk op 10 augustus 1732.",
 "src": [
 [
 "Overlijdensakte Noordwijk 9 nov 1813",
 "ELO",
 "img/overlijden-noordwijk-1813-11-09-frans-van-den-berg.jpg",
 "https://www.openarchieven.nl/elo:5e1177fb-fcda-f963-50c6-49317137a176"
+],
+[
+"J.J. Duivenvoorden, artikel over de familie Van der Hans (Ons Voorgeslacht, GEN455)",
+"LIT",
+null,
+null
 ]
 ],
 "zk": {
@@ -2266,7 +2319,7 @@ null,
 "d": "16 dec 1812, Noordwijk",
 "f": "G69",
 "m": "G70",
-"t": "Stierf op 78-jarige leeftijd. Aanname: zij is de moeder uit de huwelijksakte van haar zoon Cornelis (1811); de namen kloppen.",
+"t": "Stierf op 78-jarige leeftijd. Aanname: zij is de moeder uit de huwelijksakte van haar zoon Cornelis (1811); de namen kloppen. Volgens een gepubliceerd artikel over de familie Van der Hans werd zij op 13 april 1736 in Noordwijkerhout gedoopt. Haar overlijdensakte noemt 78 jaar, wat eerder op ca. 1734 wijst. Op 4 mei 1766 trouwde zij met Frans van den Berg (artikel).",
 "c": "z",
 "src": [
 [
@@ -2274,6 +2327,12 @@ null,
 "ELO",
 "img/overlijden-noordwijk-1812-12-16-pieternelletje-van-der-hans.jpg",
 "https://www.openarchieven.nl/elo:2849c543-afdf-6e01-095e-cd18a2b7b1d3"
+],
+[
+"J.J. Duivenvoorden, artikel over de familie Van der Hans (Ons Voorgeslacht, GEN455)",
+"LIT",
+null,
+null
 ]
 ],
 "zk": {
@@ -2289,13 +2348,19 @@ null,
 "s": "m",
 "k": "G",
 "c": "z",
-"t": "Genoemd in de doop (1761) en de overlijdensakte (1833) van zijn zoon Thomas. Trouwde op 5 mei 1754 in Noordwijk met Lijsje Koeman.",
+"t": "Genoemd in de doop (1761) en de overlijdensakte (1833) van zijn zoon Thomas. Trouwde op 5 mei 1754 in Noordwijk met Lijsje Koeman. Op de lijst van weerbare mannen van 1784 staat hij als 'in zee'.",
 "src": [
 [
 "Huwelijk RK Noordwijk 5 mei 1754",
 "ELO",
 "img/huwelijk-rk-noordwijk-1754-05-05-floris-jansz-vink-x-lijsje-jans-koeman.jpg",
 "https://www.openarchieven.nl/elo:50e9f91e-f347-11d0-4d25-406758dfea54"
+],
+[
+"Lijst weerbare mannen Noordwijk 1784 (klapper Ons Voorgeslacht, BRN4269)",
+"LIT",
+null,
+null
 ]
 ],
 "zk": {}
@@ -2418,7 +2483,7 @@ null,
 "f": "G102",
 "m": "G103",
 "c": "z",
-"t": "Zoon van Claas Mooijekind en Maartje Vink, uit Noordwijk aan Zee. In 1781 nam hij van zijn vader het huis aan de Buurt over. Op 19 januari 1786 maakte hij met zijn vrouw Jannetje Eering een testament. Ze erfden alles van elkaar. Hij schreef zelf zijn naam, als 'moyen kint'. In september 1812 was hij overleden. Jannetje verkocht toen het huis als zijn weduwe en enige erfgename.",
+"t": "Zoon van Claas Mooijekind en Maartje Vink, uit Noordwijk aan Zee. In 1781 nam hij van zijn vader het huis aan de Buurt over. Op 19 januari 1786 maakte hij met zijn vrouw Jannetje Eering een testament. Ze erfden alles van elkaar. Hij schreef zelf zijn naam, als 'moyen kint'. In september 1812 was hij overleden. Jannetje verkocht toen het huis als zijn weduwe en enige erfgename. Op de lijst van weerbare mannen van 1784 staat hij als 'in zee': hij was visser of zeeman.",
 "src": [
 [
 "Testament Noordwijk 19 jan 1786 nr 1128, notaris Hoogop",
@@ -2455,6 +2520,12 @@ null,
 "ELO",
 "img/overlijden-noordwijk-1838-nr-39-jannetje-eering.jpg",
 "https://www.openarchieven.nl/elo:6c1e5c2c-b5b9-b639-36df-c0a69d056b9b"
+],
+[
+"Lijst weerbare mannen Noordwijk 1784 (klapper Ons Voorgeslacht, BRN4269)",
+"LIT",
+null,
+null
 ]
 ],
 "zk": {
@@ -2560,13 +2631,19 @@ null,
 "s": "m",
 "k": "G",
 "c": "z",
-"t": "Genoemd in de overlijdensakte van zijn dochter Adriana (1877). Trouwde in april 1792 in Noordwijk met Jannetje Rietmeijer.",
+"t": "Genoemd in de overlijdensakte van zijn dochter Adriana (1877). Trouwde in april 1792 in Noordwijk met Jannetje Rietmeijer. Waarschijnlijk is hij de Jan van der Linden, zeeman, geboren 23 september 1760, op de lijst van de Garde Nationale in Noordwijk (1813).",
 "src": [
 [
 "Huwelijk Noordwijk 14 apr 1792",
 "ELO",
 "img/huwelijk-noordwijk-1792-04-14-jan-tijsen-van-der-linden-x-jannetje-rietmeijer.jpg",
 "https://www.openarchieven.nl/elo:46255a4c-746f-464f-6e84-eec49adc366d"
+],
+[
+"Garde Nationale Noordwijk 1813 (klapper Ons Voorgeslacht, BRN4271)",
+"LIT",
+null,
+null
 ]
 ],
 "zk": {}
@@ -2615,50 +2692,94 @@ null,
 "s": "m",
 "k": "G",
 "c": "w",
-"t": "Genoemd in de overlijdensakte van zijn zoon Frans (1813). Dat die Frans onze voorouder is, is een aanname.",
+"t": "Genoemd in de overlijdensakte van zijn zoon Frans (1813). Dat die Frans onze voorouder is, is een aanname. Trouwde op 8 februari 1728 voor het gerecht van Noordwijk met Neeltje Frans Steenvoorden, beiden uit Noordwijk. Volgens het artikel van J.J. Duivenvoorden werd hun zoon Frans op 10 augustus 1732 in Noordwijk gedoopt.",
 "src": [
 [
 "Zoon Frans: overlijdensakte Noordwijk 1813",
 "ELO",
 "img/overlijden-noordwijk-1813-11-09-frans-van-den-berg.jpg",
 "https://www.openarchieven.nl/elo:5e1177fb-fcda-f963-50c6-49317137a176"
+],
+[
+"Huwelijk Noordwijk 8 feb 1728 (gerecht, fol. 46)",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:dfcf6687-60ba-d8ce-ba72-7304d3e9356b"
+],
+[
+"J.J. Duivenvoorden, artikel over de familie Van der Hans (Ons Voorgeslacht, GEN455)",
+"LIT",
+null,
+null
 ]
 ],
+"alt": "Gerrit Pietersz van den Bergh",
 "zk": {}
 },
 {
 "id": "G68",
-"n": "Neeltje Frans",
+"n": "Neeltje Frans Steenvoorden",
 "s": "v",
 "k": "G",
 "c": "w",
-"t": "Genoemd in de overlijdensakte van haar zoon Frans (1813).",
+"t": "Genoemd in de overlijdensakte van haar zoon Frans (1813). Trouwde op 8 februari 1728 in Noordwijk met Gerrit Pietersz van den Bergh.",
 "src": [
 [
 "Zoon Frans: overlijdensakte Noordwijk 1813",
 "ELO",
 "img/overlijden-noordwijk-1813-11-09-frans-van-den-berg.jpg",
 "https://www.openarchieven.nl/elo:5e1177fb-fcda-f963-50c6-49317137a176"
+],
+[
+"Huwelijk Noordwijk 8 feb 1728 (gerecht, fol. 46)",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:dfcf6687-60ba-d8ce-ba72-7304d3e9356b"
 ]
 ],
 "zk": {}
 },
 {
 "id": "G69",
-"n": "Pieter van der Hans",
+"n": "Pieter (Claasz) van der Hans",
 "s": "m",
 "k": "G",
 "c": "w",
-"t": "Genoemd in de overlijdensakte van zijn dochter Pieternelletje (1812). Dat zij onze voorouder is, is een aanname.",
+"t": "Genoemd in de overlijdensakte van zijn dochter Pieternelletje (1812). Dat zij onze voorouder is, is een aanname. Hij trouwde op 1 mei 1725 voor het gerecht van Sassenheim als Pieter Claasz Hans, geboren aldaar, met Neeltje Huijberts van Swil, geboren en wonend in Noordwijkerhout. Volgens het artikel van J.J. Duivenvoorden stierf hij op 30 november 1757 in Noordwijkerhout.",
 "src": [
 [
 "Dochter Pieternelletje: overlijdensakte Noordwijk 1812",
 "ELO",
 "img/overlijden-noordwijk-1812-12-16-pieternelletje-van-der-hans.jpg",
 "https://www.openarchieven.nl/elo:2849c543-afdf-6e01-095e-cd18a2b7b1d3"
+],
+[
+"Huwelijk Sassenheim 1 mei 1725 (gerecht)",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:be1997f0-0145-c980-f73d-588462bc6bc9"
+],
+[
+"Huwelijk 1725, index Erfgoed Leiden",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:3cd6731f-9ac9-641b-64a9-397e2bd4a296"
+],
+[
+"J.J. Duivenvoorden, artikel over de familie Van der Hans (Ons Voorgeslacht, GEN455)",
+"LIT",
+null,
+null
 ]
 ],
-"zk": {}
+"d": "30 nov 1757, Noordwijkerhout (artikel)",
+"f": "G107",
+"m": "G108",
+"zk": {
+"d": "w",
+"f": "w",
+"m": "w"
+}
 },
 {
 "id": "G71",
@@ -2743,20 +2864,38 @@ null,
 },
 {
 "id": "G70",
-"n": "Neeltje",
+"n": "Neeltje Huijberts van der Zwil",
 "s": "v",
 "k": "G",
 "c": "w",
-"t": "Genoemd in de overlijdensakte van haar dochter Pieternelletje (1812); de achternaam is niet ingevuld.",
+"t": "Genoemd in de overlijdensakte van haar dochter Pieternelletje (1812); de achternaam is niet ingevuld. Trouwde op 1 mei 1725 in Sassenheim met Pieter Claasz Hans; zij was geboren en woonde in Noordwijkerhout. Volgens het artikel van J.J. Duivenvoorden was zij een dochter van Huijbert Willemsz en Jannetje Jansdr van der Spek.",
 "src": [
 [
 "Dochter Pieternelletje: overlijdensakte Noordwijk 1812",
 "ELO",
 "img/overlijden-noordwijk-1812-12-16-pieternelletje-van-der-hans.jpg",
 "https://www.openarchieven.nl/elo:2849c543-afdf-6e01-095e-cd18a2b7b1d3"
+],
+[
+"Huwelijk Sassenheim 1 mei 1725 (gerecht)",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:be1997f0-0145-c980-f73d-588462bc6bc9"
+],
+[
+"J.J. Duivenvoorden, artikel over de familie Van der Hans (Ons Voorgeslacht, GEN455)",
+"LIT",
+null,
+null
 ]
 ],
-"zk": {}
+"alt": "van Swil",
+"b": "gedoopt 5 jun 1701 (artikel)",
+"d": "18 jan 1785 (artikel)",
+"zk": {
+"b": "w",
+"d": "w"
+}
 },
 {
 "id": "G75",
@@ -3345,12 +3484,12 @@ null,
 },
 {
 "id": "G92",
-"n": "Klaas van der Jagt",
+"n": "Klaas (Jansz) van der Jagt",
 "s": "m",
 "k": "G",
 "d": "waarschijnlijk sep 1757, Ter Aar (aangifte 6 sep)",
 "c": "z",
-"t": "Man van Raampje Vertas en vader van Marijtje. Dat staat in de akte waarmee Marijtje in 1787 land verkocht. In september 1757 werd in Ter Aar een Klaas van der Jagt begraven. Dat past: Raampje was in juli 1758 weduwe. Zijn broer heette Cornelis.",
+"t": "Man van Raampje Vertas en vader van Marijtje. Dat staat in de akte waarmee Marijtje in 1787 land verkocht. In september 1757 werd in Ter Aar een Klaas van der Jagt begraven. Dat past: Raampje was in juli 1758 weduwe. Zijn broer heette Cornelis. Voluit heette hij Klaas Jansz; zijn vader heette dus Jan (klapper op voogdij- en testamentakten 1746 en 1754, Ons Voorgeslacht). In 1734 kreeg hij bij de boedelscheiding van zijn schoonmoeder een oud huis en erf in Korteraar.",
 "src": [
 [
 "Dochter Marijtje: verkoop land, Ter Aar 17 mrt 1787 nr 346 (beeld op FamilySearch)",
@@ -3369,10 +3508,24 @@ null,
 "FS",
 null,
 "https://www.familysearch.org/ark:/61903/3:1:3QS7-8995-7G3N"
+],
+[
+"Voogdij 28 mrt 1746 en testament 31 jan 1754 (klapper Ons Voorgeslacht, BRN5720, BRN5719, BRN4395)",
+"LIT",
+null,
+null
+],
+[
+"Boedelscheiding Ter Aar 8 apr 1734, transportregister fol. 298 (beeld op FamilySearch)",
+"FS",
+null,
+"https://www.familysearch.org/ark:/61903/3:1:3QHK-93RN-Q9KW"
 ]
 ],
+"f": "G119",
 "zk": {
-"d": "w"
+"d": "w",
+"f": "w"
 }
 },
 {
@@ -3382,7 +3535,7 @@ null,
 "k": "G",
 "d": "31 dec 1782, Korteraar (Ter Aar)",
 "c": "z",
-"t": "Weduwe van Klaas van der Jagt, met een huis en land in Korteraar. In 1758 en 1759 maakte ze bij notarissen in Leiden haar testament. Haar enige dochter Marijtje was toen getrouwd met Aart van Zanten. Ze stierf op oudejaarsdag 1782. Schoonzoon Otto Dijkman gaf haar dood aan als die van 'zijn vrouws moeder'. Dat haar vader Dirk heette, volgt uit haar vadersnaam.",
+"t": "Weduwe van Klaas van der Jagt, met een huis en land in Korteraar. In 1758 en 1759 maakte ze bij notarissen in Leiden haar testament. Haar enige dochter Marijtje was toen getrouwd met Aart van Zanten. Ze stierf op oudejaarsdag 1782. Schoonzoon Otto Dijkman gaf haar dood aan als die van 'zijn vrouws moeder'. Haar ouders zijn bewezen met de boedelscheiding van 8 april 1734 in Ter Aar: zij en haar zus Kornelia Dirks Vertas waren kinderen van Kornelia van der Bijl bij wijlen Dirk Aartsz Vertas. Haar man Klaas kreeg toen een oud huis en erf in Korteraar. Een doop van Raampje is niet gevonden.",
 "src": [
 [
 "Begraven Ter Aar, aangifte 3 jan 1783",
@@ -3407,10 +3560,20 @@ null,
 "FS",
 null,
 "https://www.familysearch.org/ark:/61903/3:1:3QHK-Q3RN-SNPJ"
+],
+[
+"Boedelscheiding Ter Aar 8 apr 1734, transportregister fol. 298 (beeld op FamilySearch)",
+"FS",
+null,
+"https://www.familysearch.org/ark:/61903/3:1:3QHK-93RN-Q9KW"
 ]
 ],
+"f": "G120",
+"m": "G121",
 "zk": {
-"d": "z"
+"d": "z",
+"f": "z",
+"m": "z"
 }
 },
 {
@@ -3477,10 +3640,10 @@ null,
 "n": "Pieter (Jansz) Noordermeer",
 "s": "m",
 "k": "G",
-"b": "Valkenburg (bij Leiden)",
+"b": "waarschijnlijk gedoopt 17 okt 1755, Valkenburg (bij Leiden)",
 "o": "daggelder",
 "c": "o",
-"t": "Trouwde in 1778 met Crijntje van der Lubbe. Ze waren zo arm dat ze geen trouwbelasting hoefden te betalen. In 1791 woonde hij in de Bakkersteeg in Leiden. Hij was weduwnaar, met twee zoons: Cornelis van twaalf en Jan van tien. Voor hij in oktober 1791 met Helena Hendriks kon trouwen, moesten er voogden voor de jongens komen. Dat werden hun oom Govert Verbeek en neef Jeroen van Zijp. Onzeker, omdat nog niet bewezen is dat onze Lijsje van zijn zoon Jan afstamt.",
+"t": "Trouwde in 1778 met Crijntje van der Lubbe. Ze waren zo arm dat ze geen trouwbelasting hoefden te betalen. In 1791 woonde hij in de Bakkersteeg in Leiden. Hij was weduwnaar, met twee zoons: Cornelis van twaalf en Jan van tien. Voor hij in oktober 1791 met Helena Hendriks kon trouwen, moesten er voogden voor de jongens komen. Dat werden hun oom Govert Verbeek en neef Jeroen van Zijp. Onzeker, omdat nog niet bewezen is dat onze Lijsje van zijn zoon Jan afstamt. Vrijwel zeker was hij een zoon van Jan Noordermeer en Immetje van Nierop uit Valkenburg. Zijn getuige Govert Verbeek heette in 1791 'zijn swager', en die was getrouwd met Marijtje Noordermeer, een dochter van Jan. Jeroen van Zijp was een zoon van Trijntje Noordermeer. Een doop van 17 oktober 1755 met die ouders staat in een klapper (Ons Voorgeslacht).",
 "src": [
 [
 "Trouwbelasting Oegstgeest 31 okt 1778 (beeld op FamilySearch)",
@@ -3499,10 +3662,32 @@ null,
 "FS",
 null,
 "https://www.familysearch.org/ark:/61903/3:1:3QHV-13GY-X7G7"
+],
+[
+"Huwelijk Leiden 22 okt 1791, getuige 'zijn swager' Govert Verbeek",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:898ca294-9b9d-737d-2f4f-b411bc609e66"
+],
+[
+"Ondertrouw Leiden 16 apr 1773: Jeroen van Zijp met zijn moeder Trijntje Noordermeer",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:c3e51065-bd70-4fa4-ee8d-678746e6bc09"
+],
+[
+"Doop Valkenburg 17 okt 1755 (klapper Ons Voorgeslacht, BRN4727-4733)",
+"LIT",
+null,
+null
 ]
 ],
+"f": "G125",
+"m": "G126",
 "zk": {
-"b": "w"
+"b": "w",
+"f": "o",
+"m": "o"
 }
 },
 {
@@ -3510,10 +3695,10 @@ null,
 "n": "Crijntje (Cornelisdr) van der Lubbe",
 "s": "v",
 "k": "G",
-"b": "Wassenaar",
+"b": "waarschijnlijk gedoopt 18 jul 1747, Wassenaar (RK)",
 "d": "vóór 30 sep 1791",
 "c": "o",
-"t": "Trouwde in 1778 met Pieter Noordermeer. Ze ondertekende de verklaring dat ze de trouwbelasting niet kon betalen met een kruisje. Bij haar dood liet ze twee zoons na, Cornelis en Jan. Dat haar vader Cornelis heette, volgt uit haar vadersnaam. Onzeker, omdat nog niet bewezen is dat onze Lijsje van haar zoon Jan afstamt.",
+"t": "Trouwde in 1778 met Pieter Noordermeer. Ze ondertekende de verklaring dat ze de trouwbelasting niet kon betalen met een kruisje. Bij haar dood liet ze twee zoons na, Cornelis en Jan. Dat haar vader Cornelis heette, volgt uit haar vadersnaam. Onzeker, omdat nog niet bewezen is dat onze Lijsje van haar zoon Jan afstamt. Waarschijnlijk is zij de Crijntje die op 18 juli 1747 in de RK-kerk van Wassenaar werd gedoopt, dochter van Cornelis Lubben en Trijntje Langevelt; getuigen waren Cornelis en Hillegont Langevelt. Dag en maand zijn slordig geschreven.",
 "src": [
 [
 "Trouwbelasting Oegstgeest 31 okt 1778 (beeld op FamilySearch)",
@@ -3532,11 +3717,21 @@ null,
 "FS",
 null,
 "https://www.familysearch.org/ark:/61903/3:1:3QHV-13GY-X7G7"
+],
+[
+"Doop RK Wassenaar 18 jul 1747, beeld 280 (FamilySearch)",
+"FS",
+null,
+"https://www.familysearch.org/ark:/61903/3:1:3QS7-89QV-W1YR"
 ]
 ],
+"f": "G129",
+"m": "G130",
 "zk": {
 "b": "w",
-"d": "w"
+"d": "w",
+"f": "o",
+"m": "o"
 }
 },
 {
@@ -3866,6 +4061,574 @@ null,
 ]
 ],
 "zk": {}
+},
+{
+"id": "G107",
+"n": "Claas Pietersz (van der) Hans",
+"s": "m",
+"k": "G",
+"d": "vóór 27 mei 1708 (artikel)",
+"f": "G109",
+"m": "G110",
+"c": "w",
+"t": "Trouwde op 4 januari 1699 voor het gerecht van Sassenheim als jongman met Machtelt Jelles. Dat hij de vader is van Pieter Claasz (1725), komt uit het artikel van J.J. Duivenvoorden; zijn vadersnaam past.",
+"src": [
+[
+"Huwelijk Sassenheim 4 jan 1699 (gerecht)",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:48f5a3e5-73f8-7c94-5ada-fc6617fa4d4e"
+],
+[
+"J.J. Duivenvoorden, artikel over de familie Van der Hans (Ons Voorgeslacht, GEN455)",
+"LIT",
+null,
+null
+]
+],
+"zk": {
+"d": "w",
+"f": "w",
+"m": "w"
+}
+},
+{
+"id": "G108",
+"n": "Machtelt Jelles",
+"s": "v",
+"k": "G",
+"b": "Friesland",
+"c": "w",
+"t": "Volgens haar huwelijksakte van 1699 'geboortigh van Heere(n) in Vrieslandt'. Het artikel van J.J. Duivenvoorden leest Heerenveen; dat is een aanname die past bij een akte uit 1708. Volgens het artikel was zij waarschijnlijk een dochter van Jelle Sintjes en Aaltje Hepkes.",
+"src": [
+[
+"Huwelijk Sassenheim 4 jan 1699 (gerecht)",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:48f5a3e5-73f8-7c94-5ada-fc6617fa4d4e"
+],
+[
+"J.J. Duivenvoorden, artikel over de familie Van der Hans (Ons Voorgeslacht, GEN455)",
+"LIT",
+null,
+null
+]
+],
+"zk": {
+"b": "w"
+}
+},
+{
+"id": "G109",
+"n": "Pieter Cornelisz van der Hans",
+"s": "m",
+"k": "G",
+"d": "vóór 20 nov 1684 (artikel)",
+"o": "schepen (1670)",
+"f": "G111",
+"m": "G112",
+"c": "w",
+"t": "Schepen in 1670. Alles over hem komt uit het gepubliceerde artikel van J.J. Duivenvoorden, met bronnen uit leenregisters en rechterlijk archief; zelf niet op akte gelezen.",
+"src": [
+[
+"J.J. Duivenvoorden, artikel over de familie Van der Hans (Ons Voorgeslacht, GEN455)",
+"LIT",
+null,
+null
+]
+],
+"zk": {
+"d": "w",
+"f": "w",
+"m": "w"
+}
+},
+{
+"id": "G110",
+"n": "Maartje Claasdr Swaanenburg",
+"s": "v",
+"k": "G",
+"c": "w",
+"t": "Dochter van Claas Florisz (artikel J.J. Duivenvoorden; niet zelf op akte gelezen).",
+"src": [
+[
+"J.J. Duivenvoorden, artikel over de familie Van der Hans (Ons Voorgeslacht, GEN455)",
+"LIT",
+null,
+null
+]
+],
+"zk": {}
+},
+{
+"id": "G111",
+"n": "Cornelis Pietersz Hans",
+"s": "m",
+"k": "G",
+"b": "ca. 1584 (artikel)",
+"d": "vóór 28 mei 1643 (artikel)",
+"f": "G113",
+"m": "G114",
+"c": "w",
+"t": "Uit het artikel van J.J. Duivenvoorden; niet zelf op akte gelezen.",
+"src": [
+[
+"J.J. Duivenvoorden, artikel over de familie Van der Hans (Ons Voorgeslacht, GEN455)",
+"LIT",
+null,
+null
+]
+],
+"zk": {
+"b": "w",
+"d": "w",
+"f": "w",
+"m": "w"
+}
+},
+{
+"id": "G112",
+"n": "Machtelt Jansdr",
+"s": "v",
+"k": "G",
+"c": "w",
+"t": "Dochter van Baertgen Jacobsdr (artikel J.J. Duivenvoorden; niet zelf op akte gelezen).",
+"src": [
+[
+"J.J. Duivenvoorden, artikel over de familie Van der Hans (Ons Voorgeslacht, GEN455)",
+"LIT",
+null,
+null
+]
+],
+"zk": {}
+},
+{
+"id": "G113",
+"n": "Jonge Pieter Pietersz Hans",
+"s": "m",
+"k": "G",
+"d": "vóór 1 dec 1604 (artikel)",
+"o": "bouwman, schepen van Sassenheim",
+"f": "G115",
+"c": "w",
+"t": "Bouwman en schepen van Sassenheim. Hij woonde in het huis 'De Wildeman' aan de Heerweg. Uit het artikel van J.J. Duivenvoorden; niet zelf op akte gelezen.",
+"src": [
+[
+"J.J. Duivenvoorden, artikel over de familie Van der Hans (Ons Voorgeslacht, GEN455)",
+"LIT",
+null,
+null
+]
+],
+"zk": {
+"d": "w",
+"f": "w"
+}
+},
+{
+"id": "G114",
+"n": "Annetgen Cornelisdr Hoochteijlinge",
+"s": "v",
+"k": "G",
+"c": "w",
+"t": "Dochter van Cornelis Jansz (artikel J.J. Duivenvoorden; niet zelf op akte gelezen).",
+"src": [
+[
+"J.J. Duivenvoorden, artikel over de familie Van der Hans (Ons Voorgeslacht, GEN455)",
+"LIT",
+null,
+null
+]
+],
+"zk": {}
+},
+{
+"id": "G115",
+"n": "Oude Pieter Pietersz Hans",
+"alt": "Schout Hans",
+"s": "m",
+"k": "G",
+"b": "ca. 1525 (artikel)",
+"d": "na 8 apr 1610 (artikel)",
+"o": "schout van Warmond (1561)",
+"f": "G116",
+"m": "G117",
+"c": "w",
+"t": "Schout van Warmond in 1561; leefde nog in 1610. In 1574 stond Pieter Pietersz Hans uit Warmond samen met Willem Pietersz borg voor 300 Karolusgulden bij de Admiraliteit; het artikel noemt hen broers, de akte zegt dat niet. In 1591 trad hij op als man en voogd van zijn tweede vrouw Jutgen Henrixdr. Wie de moeder van zijn kinderen was, is niet bekend. Dat dit de vader is van de jonge Pieter Pietersz, komt uit het artikel van J.J. Duivenvoorden.",
+"src": [
+[
+"Borgstelling Leiden 12 nov 1574, notaris Van der Wuert, fol. 509",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:ff11c828-243c-4c7f-bee5-ee13e2ed53e9"
+],
+[
+"Akte Leiden 9 mrt 1591, notaris Van der Wuert, fol. 53 (als man van Jutgen Henrixdr)",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:8766bc30-d7bf-0017-8173-60a0eb3e4f13"
+],
+[
+"Testament met Jutgen Henricx, 19 jun 1601 (index)",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:b8088070-daef-874b-6988-207f1b498336"
+],
+[
+"Testament met Jutgen Henricx, 18 mei 1606 (index)",
+"ELO",
+null,
+"https://www.openarchieven.nl/elo:c83bb4c7-3a4b-2da5-5ef3-bd5136b2c40b"
+],
+[
+"J.J. Duivenvoorden, artikel over de familie Van der Hans (Ons Voorgeslacht, GEN455)",
+"LIT",
+null,
+null
+]
+],
+"zk": {
+"b": "w",
+"d": "w",
+"f": "w",
+"m": "w"
+}
+},
+{
+"id": "G116",
+"n": "Pieter Jacobsz",
+"s": "m",
+"k": "G",
+"d": "vóór 11 jan 1541 (artikel)",
+"f": "G118",
+"c": "w",
+"t": "Uit het artikel van J.J. Duivenvoorden; niet zelf op akte gelezen.",
+"src": [
+[
+"J.J. Duivenvoorden, artikel over de familie Van der Hans (Ons Voorgeslacht, GEN455)",
+"LIT",
+null,
+null
+]
+],
+"zk": {
+"d": "w",
+"f": "w"
+}
+},
+{
+"id": "G117",
+"n": "Maritgen",
+"s": "v",
+"k": "G",
+"c": "w",
+"t": "In 1544 weduwe (artikel J.J. Duivenvoorden; niet zelf op akte gelezen).",
+"src": [
+[
+"J.J. Duivenvoorden, artikel over de familie Van der Hans (Ons Voorgeslacht, GEN455)",
+"LIT",
+null,
+null
+]
+],
+"zk": {}
+},
+{
+"id": "G118",
+"n": "Jacob Claesz",
+"s": "m",
+"k": "G",
+"o": "leenman (1516)",
+"c": "w",
+"t": "Leenman in Warmond op 20 oktober 1516. De oudste voorouder van deze lijn. Uit het artikel van J.J. Duivenvoorden; niet zelf op akte gelezen.",
+"src": [
+[
+"J.J. Duivenvoorden, artikel over de familie Van der Hans (Ons Voorgeslacht, GEN455)",
+"LIT",
+null,
+null
+]
+],
+"zk": {}
+},
+{
+"id": "G119",
+"n": "Jan van der Jagt",
+"s": "m",
+"k": "G",
+"c": "w",
+"t": "Vader van Klaas Jansz van der Jagt. Alleen bekend uit een gedrukte klapper op akten uit 1746 en 1754 (Ons Voorgeslacht).",
+"src": [
+[
+"Klapper Ons Voorgeslacht (BRN5720, BRN5719, BRN4395)",
+"LIT",
+null,
+null
+]
+],
+"zk": {}
+},
+{
+"id": "G120",
+"n": "Dirk Aartsz Vertas",
+"s": "m",
+"k": "G",
+"d": "vóór 27 jan 1722",
+"f": "G122",
+"c": "z",
+"t": "Trouwde met Cornelia Cornelisdr van der Bijl; trouwinschrijving Ter Aar 14 januari 1707 (klapper). In 1722 kregen zijn kinderen voogden. De boedelscheiding van 1734 noemt hem 'wijlen Dirk Aartsz Vertas', vader van Rembregje (Raampje) en Kornelia.",
+"src": [
+[
+"Boedelscheiding Ter Aar 8 apr 1734, transportregister fol. 298 (beeld op FamilySearch)",
+"FS",
+null,
+"https://www.familysearch.org/ark:/61903/3:1:3QHK-93RN-Q9KW"
+],
+[
+"Trouwinschrijving Ter Aar 14 jan 1707 en voogdij 27 jan 1722 (klapper Ons Voorgeslacht, BRN122)",
+"LIT",
+null,
+null
+]
+],
+"zk": {
+"d": "w",
+"f": "w"
+}
+},
+{
+"id": "G121",
+"n": "Cornelia Cornelisdr van der Bijl",
+"alt": "Kornelia",
+"s": "v",
+"k": "G",
+"c": "z",
+"t": "Weduwe van Dirk Aartsz Vertas; hertrouwde met Klaas van Buuren. In 1734 verdeelde zij de boedel met haar dochters Raampje en Kornelia.",
+"src": [
+[
+"Boedelscheiding Ter Aar 8 apr 1734, transportregister fol. 298 (beeld op FamilySearch)",
+"FS",
+null,
+"https://www.familysearch.org/ark:/61903/3:1:3QHK-93RN-Q9KW"
+]
+],
+"zk": {}
+},
+{
+"id": "G122",
+"n": "Aart Gerritsz Vertas",
+"s": "m",
+"k": "G",
+"f": "G123",
+"m": "G124",
+"c": "w",
+"t": "Trouwde twee keer: ondertrouw 23 oktober 1662 met Neeltje Henricx Cris, en 10 februari 1671 met Aeltjen Maertensdr Verlaen. Welke van de twee de moeder van Dirk is, is niet bekend. Alleen uit een gedrukte klapper (Ons Voorgeslacht).",
+"src": [
+[
+"Klapper Ter Aar (Ons Voorgeslacht, BRN122 p. 13 en 21)",
+"LIT",
+null,
+null
+]
+],
+"zk": {
+"f": "w",
+"m": "w"
+}
+},
+{
+"id": "G123",
+"n": "Gerrit Gerritsz Vertas",
+"s": "m",
+"k": "G",
+"o": "kramer",
+"c": "w",
+"t": "Kramer. Hertrouwde op 28 februari 1655 met Annetgen Cornelis. Alleen uit een gedrukte klapper (Ons Voorgeslacht).",
+"src": [
+[
+"Klapper Ter Aar (Ons Voorgeslacht, BRN122 p. 5)",
+"LIT",
+null,
+null
+]
+],
+"zk": {}
+},
+{
+"id": "G124",
+"n": "Maritgen Jans",
+"s": "v",
+"k": "G",
+"d": "vóór 28 feb 1655",
+"c": "w",
+"t": "Alleen uit een gedrukte klapper (Ons Voorgeslacht).",
+"src": [
+[
+"Klapper Ter Aar (Ons Voorgeslacht, BRN122 p. 5)",
+"LIT",
+null,
+null
+]
+],
+"zk": {
+"d": "w"
+}
+},
+{
+"id": "G125",
+"n": "Jan Noordermeer",
+"s": "m",
+"k": "G",
+"d": "1763, Valkenburg (bij Leiden)",
+"f": "G127",
+"m": "G128",
+"c": "o",
+"t": "Stierf in 1763 zonder testament. In maart 1767 gaven zijn meerderjarige kinderen Cornelis, Marijtje (vrouw van Govert Verbeek) en Ariaantje volmacht; de nalatenschap was 'gering' en op het huis rustte een schuld van 150 gulden. Weduwe Immetje van Nierop verkocht toen huis, erf en tuintje aan de Hoge Rijndijk. Onzeker, omdat nog niet bewezen is dat onze Lijsje van deze lijn afstamt.",
+"src": [
+[
+"Volmacht erfgenamen, Valkenburg 1 mrt 1767, gerechtsregister fol. 91 (beeld op FamilySearch)",
+"FS",
+null,
+"https://www.familysearch.org/ark:/61903/3:1:3QHV-F389-Y9VT-N"
+],
+[
+"Verkoop huis door de weduwe, Valkenburg mrt 1767, fol. 88 (beeld op FamilySearch)",
+"FS",
+null,
+"https://www.familysearch.org/ark:/61903/3:1:3QHV-F389-Y9KR-W"
+]
+],
+"zk": {
+"d": "w",
+"f": "o",
+"m": "o"
+}
+},
+{
+"id": "G126",
+"n": "Immetje van Nierop",
+"s": "v",
+"k": "G",
+"c": "o",
+"t": "Weduwe van Jan Noordermeer. In maart 1767 verkocht zij huis, erf en tuintje aan de Hoge Rijndijk in Valkenburg aan Cornelis van der Nagel. Onzeker, omdat nog niet bewezen is dat onze Lijsje van deze lijn afstamt.",
+"src": [
+[
+"Verkoop huis, Valkenburg mrt 1767, fol. 88 (beeld op FamilySearch)",
+"FS",
+null,
+"https://www.familysearch.org/ark:/61903/3:1:3QHV-F389-Y9KR-W"
+]
+],
+"zk": {}
+},
+{
+"id": "G127",
+"n": "Cornelis Janse Noordermeer",
+"s": "m",
+"k": "G",
+"c": "o",
+"t": "Waarschijnlijk de vader van Jan Noordermeer, Valkenburg (klapper Ons Voorgeslacht). Onzeker.",
+"src": [
+[
+"Klapper Valkenburg (Ons Voorgeslacht, BRN4727-4733)",
+"LIT",
+null,
+null
+]
+],
+"zk": {}
+},
+{
+"id": "G128",
+"n": "Maritie Jans Hooghkamer",
+"s": "v",
+"k": "G",
+"c": "o",
+"t": "Vrouw van Cornelis Janse Noordermeer (klapper Ons Voorgeslacht). Onzeker.",
+"src": [
+[
+"Klapper Valkenburg (Ons Voorgeslacht, BRN4727-4733)",
+"LIT",
+null,
+null
+]
+],
+"zk": {}
+},
+{
+"id": "G129",
+"n": "Cornelis Lubben",
+"s": "m",
+"k": "G",
+"c": "o",
+"t": "Vader bij de doop van Crijntje, Wassenaar 1747. Onzeker, omdat nog niet bewezen is dat onze Lijsje van deze lijn afstamt.",
+"src": [
+[
+"Doop RK Wassenaar 18 jul 1747 (FamilySearch)",
+"FS",
+null,
+"https://www.familysearch.org/ark:/61903/3:1:3QS7-89QV-W1YR"
+]
+],
+"zk": {}
+},
+{
+"id": "G130",
+"n": "Trijntje (Willems) Langevelt",
+"s": "v",
+"k": "G",
+"c": "o",
+"t": "Moeder bij de doop van Crijntje, Wassenaar 1747. Onzeker, omdat nog niet bewezen is dat onze Lijsje van deze lijn afstamt.",
+"src": [
+[
+"Doop RK Wassenaar 18 jul 1747 (FamilySearch)",
+"FS",
+null,
+"https://www.familysearch.org/ark:/61903/3:1:3QS7-89QV-W1YR"
+]
+],
+"zk": {}
+},
+{
+"id": "G131",
+"n": "Pieter Baars",
+"s": "m",
+"k": "G",
+"d": "mei 1803, Zoetermeer/Zegwaart (aangifte 27 mei)",
+"c": "w",
+"t": "Aangifte van zijn begrafenis op 27 mei 1803, pro deo: hij was arm. Alleen uit een gedrukte klapper (Ons Voorgeslacht).",
+"src": [
+[
+"Begraafaangifte Zoetermeer/Zegwaart 27 mei 1803 (klapper Ons Voorgeslacht, BRN5814)",
+"LIT",
+null,
+null
+]
+],
+"zk": {
+"d": "w"
+}
+},
+{
+"id": "G132",
+"n": "Catharina Visser",
+"s": "v",
+"k": "G",
+"d": "jun 1803, Zoetermeer/Zegwaart (aangifte 29 jun)",
+"c": "w",
+"t": "Weduwe van Pieter Baars; aangifte van haar begrafenis op 29 juni 1803, een maand na hem. Alleen uit een gedrukte klapper (Ons Voorgeslacht).",
+"src": [
+[
+"Begraafaangifte Zoetermeer/Zegwaart 29 jun 1803 (klapper Ons Voorgeslacht, BRN5814)",
+"LIT",
+null,
+null
+]
+],
+"zk": {
+"d": "w"
+}
 }
 ];
 const STORIES={

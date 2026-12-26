@@ -367,7 +367,7 @@ const ARCHIEF = {
   HKV: "Historische Kring Voorhout", SRT: "Stadsarchief Rotterdam",
   SOZ: "Stichting Oud Zoeterwoude", RHL: "RHC Rijnstreek en Lopikerwaard", MAT: "Matricula, Bistum Münster (licentie CC BY-NC-ND 2.0)", PAD: "Matricula, Erzbistum Paderborn",
   ELO: "Erfgoed Leiden en Omstreken", NHA: "Noord-Hollands Archief",
-  NA: "Nationaal Archief", FS: "FamilySearch", NOV: "NoVaTo", ULB: "zeitpunkt.nrw, ULB Münster (krant)", "": "Krant",
+  NA: "Nationaal Archief", FS: "FamilySearch", NOV: "NoVaTo", LIT: "Uitgave", ULB: "zeitpunkt.nrw, ULB Münster (krant)", "": "Krant",
 };
 
 // ---- gegevens: van data.js naar de vorm die de app gebruikt
