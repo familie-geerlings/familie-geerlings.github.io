@@ -355,7 +355,7 @@ function terugknop(kant, scherm) {
 /** De beveiliging staat geen stijl in html toe, dus zetten we die hier. */
 function stijlen(vak) { for (const el of vak.querySelectorAll("[data-stijl]")) el.style.cssText = el.dataset.stijl; }
 
-const MAIL = "stamboomonderzoeken@icloud.com";
+const MAIL = "foto@onzestambomen.nl"; // zelfde adres als in de app, die de mail zelf uitleest
 const MISSCHIEN = { w: "waarschijnlijk ", o: "mogelijk " };
 const ZEKERHEID = { z: "zeker", w: "waarschijnlijk", o: "onzeker" };
 const UITLEG = {
@@ -438,7 +438,8 @@ const zekerVan = (p, kinderen) => kinderen.map((k) => k.zk[k.va === p ? "f" : "m
 
 const label = (c) => (c ? `<span class="lbl ${c}" title="${esc(UITLEG[c])}">${ZEKERHEID[c]}</span>` : "");
 const mens = (p, tekst = esc(p.naam)) => link(kant, `kaart/${esc(p.id)}`, tekst);
-const mailto = (onderwerp) => `mailto:${MAIL}?subject=${encodeURIComponent(onderwerp)}`;
+/** De app zoekt de kaart op met het nummer tussen haakjes achteraan, en neemt titel en bron van een foto over uit de drie regels onderaan. */
+const mailto = (naam, nummer) => `mailto:${MAIL}?subject=${encodeURIComponent(`Reactie op ${naam}${nummer ? ` (${nummer})` : ""}`)}&body=${encodeURIComponent("\r\n\r\nStuur je een foto mee? Vul dit dan in.\r\nWie of wat staat erop:\r\nWanneer:\r\nVan wie is de foto:\r\n")}`;
 const schilderij = () => ({ src: HERO.img, alt: HERO.cap, onderschrift: esc(HERO.cap), midden: 62 });
 const held = (titel) => { const b = schilderij(); return `<div class="held"><img class="foto-boven" src="${b.src}" alt="${esc(b.alt)}" data-stijl="object-position:50% ${b.midden}%"><div class="kolom titel">${titel}</div><p class="herkomst">${b.onderschrift}</p></div>`; };
 const jaarVan = (t) => Number(/(1[5-9]\d\d|20\d\d)/.exec(t ?? "")?.[1]) || null;
@@ -461,7 +462,7 @@ function beeldenband(p) {
   const mooi = (b) => (/bidprent|bruiloft|krant|courant|foto|portret/i.test(b.tekst + b.archief) ? 0 : /huwelijk|trouw/i.test(b.tekst) ? 1 : 2);
   const scans = [...new Map(p.bronnen.filter((b) => b.scan).map((b) => [b.scan, b])).values()].sort((a, b) => mooi(a) - mooi(b)).slice(0, 2);
   return `<section class="band"><div class="kolom"><h2>Uit het leven van ${naam1(p)}</h2><div class="beelden${scans.length ? "" : " zonder"}">${scans.map((b) => `<a href="#/${kant.id}/akte/${esc(b.scan)}"><img src="${beeld(kant, b.scan, "groot")}" alt="" loading="lazy"><b>${esc(b.tekst)}</b><small>Tik om de akte mee te lezen</small></a>`).join("")}
-<div class="oproep"><h3>Weet jij meer over ${naam1(p)}?</h3><p>Zie je een fout, of heb je een aanvulling? Mail het naar de samensteller.</p><a class="btn" href="${esc(mailto(`Stamboom: ${p.naam} (${p.id})`))}">Mail de samensteller</a><p class="klein">${MAIL}</p></div></div></div></section>`;
+<div class="oproep"><h3>Weet jij meer over ${naam1(p)}?</h3><p>Zie je een fout, of heb je een aanvulling of een foto? Mail het naar de samensteller.</p><a class="btn" href="${esc(mailto(p.naam, p.id))}">Mail de samensteller</a><p class="klein">${MAIL}</p></div></div></div></section>`;
 }
 
 function gegevens(p) {
