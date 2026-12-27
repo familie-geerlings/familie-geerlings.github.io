@@ -249,7 +249,7 @@ null,
 "b": "z",
 "d": "z",
 "f": "z",
-"m": "z"
+"m": "w"
 }
 },
 {
@@ -545,7 +545,7 @@ null
 "d": "27 feb 1904, Zoeterwoude",
 "f": "G22",
 "m": "G23",
-"c": "z",
+"c": "w",
 "t": "Was van 1856 tot haar dood in 1904 getrouwd met Petrus Berkhout. De geboorteakte van Elisabetha (1860) noemt als moeder een 'Elisabeth van Haasteren'. Dat is vrijwel zeker een schrijffout: het bevolkingsregister zet Elisabetha als dochter in het gezin van Petrus en Cornelia. Op haar bidprentje heet ze Cornelia van Haastrecht, 'bijna 70 jaren'. De geboortedatum komt uit de stamboom van Oud Zoeterwoude, die de geboorteakte noemt; het bevolkingsregister schrijft 14 maart. Van de acht kinderen stierven er vijf als baby.",
 "src": [
 [
@@ -576,8 +576,8 @@ null,
 "zk": {
 "b": "w",
 "d": "z",
-"f": "w",
-"m": "w"
+"f": "z",
+"m": "z"
 }
 },
 {
@@ -789,7 +789,7 @@ null,
 "o": "inwoner (Einwohner), dagloner",
 "f": "G32",
 "m": "G33",
-"c": "w",
+"c": "z",
 "t": "Drie keer getrouwd: Elisabeth Feldhaus (1798), Elisabeth Hagenreick (1809) en Gertrud Voss (1815). Wie zijn ouders waren, staat nog niet vast. Er zijn twee kandidaten, allebei mogelijk. De eerste is Joan Hermen Tigges, gedoopt op 29 maart 1766 in Diestedde, zoon van Joseph Tigges en Anna Maria Tührling. Voor: hij komt uit hetzelfde dorp en zijn ouders heten in de doopboeken ook Gerling (1762 en 1771). Tegen: geen akte noemt hem Eustergerling. De tweede is Johan Herman Euster Gerling, gedoopt op 18 maart 1764 in St. Vit bij Wiedenbrück, zoon van Herman Euster Gerling en Anna Maria Distelkemper, die in 1759 in Herzebrock trouwden. Voor: voornaam en achternaam kloppen precies. Tegen: we vonden nog geen spoor van St. Vit naar Diestedde. De leeftijden in de kerkboeken helpen niet: 50 in 1809, 41 in 1815 en 70 in 1830. De boom op deze pagina volgt de eerste kandidaat. 'Euster' betekent vermoedelijk oost. In de akten heet hij inwoner (Einwohner) of dagloner: een eigen boerderij had hij vermoedelijk niet. Bij zijn dood in 1830 liet hij een vrouw en drie minderjarige kinderen achter, uit zijn derde huwelijk. Het doopbewijs van zijn zoon (1847) bevestigt zijn sterfjaar 1830. Hun zoon Everhardus (geboren 1800) vertrok in 1821 heimelijk, volgens de overheid 'angeblich Holland'.",
 "src": [
 [
@@ -912,7 +912,7 @@ null,
 "d": "19 dec 1808, Diestedde",
 "f": "G34",
 "m": "G35",
-"c": "w",
+"c": "z",
 "t": "Stierf in het kraambed, een week na de geboorte van dochter Anna Margaretha, die ook stierf. Ze liet haar man en vijf minderjarige kinderen achter. Het overlijden is zeker, haar doop niet. Mogelijk is zij de Elisabeth die op 28 januari 1766 in Diestedde werd gedoopt, dochter van Hermann Feldhus. Een Anna Elisabeth, gedoopt in Wadersloh op 27 augustus 1775, komt even goed in aanmerking, en haar leeftijd bij overlijden (35) past daar beter bij. Het doopbewijs van haar zoon (1847) noemt als sterfdatum 11 maart 1832. Dat is een verwarring met de derde vrouw van haar man: volgens het sterfboek van 1832 stierf Gertrud Eustergerling, weduwe, 50 jaar, op 11 maart 1832. Hun zoon Everhardus (geboren 1800) vertrok in 1821 heimelijk, volgens de overheid 'angeblich Holland'.",
 "src": [
 [
@@ -1189,7 +1189,7 @@ null
 "n": "Klaas van Haastert",
 "s": "m",
 "k": "G",
-"c": "w",
+"c": "z",
 "t": "Op 7 mei 1802 werd in de katholieke kerk van Ter Aar Nicolaus gedoopt, zoon van Jasper van Haaster en Cornelia Dijkman, uit Korteraar. Dat is onze Klaas. Zijn opa Otto Dijkman liet de helft van zijn bezit na aan 'Jan en Klaas Jaspersz van Haaster'. In 1822, toen hij twintig was, leende hij met zijn vader en zijn broer Johannes 3000 gulden. In 1840 woonde hij in Hazerswoude. Zijn overlijdensakte (Zoeterwoude 1870, als Nicolaas van Haasteren) zegt geboren op 6 mei 1801, maar dat kan niet: zijn ouders lieten in december 1800 al een dochter Maria dopen.",
 "b": "ca. 6 mei 1802, Korteraar (Ter Aar); gedoopt 7 mei 1802",
 "d": "13 mei 1870, Zoeterwoude",
@@ -1249,7 +1249,7 @@ null,
 "d": "25 jul 1883, Zoeterwoude",
 "f": "G86",
 "m": "G87",
-"c": "w",
+"c": "z",
 "t": "Stierf op 72-jarige leeftijd als weduwe van Klaas van Haastert. Haar schoonzoon Petrus Berkhout deed aangifte. In 1880 woonde ze alleen in de Dorpsstraat in Zoeterwoude. Het bevolkingsregister zegt geboren op 2 juni 1811, de stamboom van Oud Zoeterwoude 3 juni 1813. Dat laatste past beter: haar vermoedelijke zus Joanna werd op 11 juli 1811 geboren. Haar geboorteakte hebben we nog niet gezien.",
 "src": [
 [
@@ -2748,8 +2748,8 @@ null
 "zk": {
 "b": "z",
 "d": "z",
-"f": "w",
-"m": "w"
+"f": "z",
+"m": "z"
 }
 },
 {
@@ -3135,8 +3135,8 @@ null,
 "n": "Hendrik Rietmeijer",
 "s": "m",
 "k": "G",
-"c": "w",
-"t": "Jannetje heet Hendriksdochter, dus haar vader heette Hendrik. De index op haar doop (Noordwijk 1769) noemt hem met zijn vrouw Arijaantje van Beelen. Aanname: hij is ook de vader van Elsje Rietmeijer.",
+"c": "z",
+"t": "Jannetje heet Hendriksdochter, dus haar vader heette Hendrik. Haar doop (Noordwijk 1769) noemt hem met zijn vrouw Ariaantje van Beelen, en haar overlijdensakte (1848) noemt hem als haar vader. Aanname: hij is ook de vader van Elsje Rietmeijer.",
 "src": [
 [
 "Dochter Jannetje: doop Noordwijk 1769",
@@ -3255,7 +3255,7 @@ null,
 "n": "Arijaantje (Jaantje) van Beelen",
 "s": "v",
 "k": "G",
-"c": "w",
+"c": "z",
 "f": "G84",
 "t": "Moeder bij de doop van Jannetje Rietmeijer (Noordwijk 1769). Achter haar naam schreef de pastoor 'acathol': niet-katholiek. Aanname: dat slaat op haar. In de overlijdensakte van haar dochter (1848) heet ze Jaantje van Beelen. Haar vadersnaam Arisze zegt dat haar vader Arie heette.",
 "src": [
