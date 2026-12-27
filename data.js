@@ -249,7 +249,7 @@ null,
 "b": "z",
 "d": "z",
 "f": "z",
-"m": "w"
+"m": "z"
 }
 },
 {
@@ -545,7 +545,7 @@ null
 "d": "27 feb 1904, Zoeterwoude",
 "f": "G22",
 "m": "G23",
-"c": "w",
+"c": "z",
 "t": "Was van 1856 tot haar dood in 1904 getrouwd met Petrus Berkhout. De geboorteakte van Elisabetha (1860) noemt als moeder een 'Elisabeth van Haasteren'. Dat is vrijwel zeker een schrijffout: het bevolkingsregister zet Elisabetha als dochter in het gezin van Petrus en Cornelia. Op haar bidprentje heet ze Cornelia van Haastrecht, 'bijna 70 jaren'. De geboortedatum komt uit de stamboom van Oud Zoeterwoude, die de geboorteakte noemt; het bevolkingsregister schrijft 14 maart. Van de acht kinderen stierven er vijf als baby.",
 "src": [
 [
@@ -1651,8 +1651,8 @@ null,
 "zk": {
 "b": "z",
 "d": "z",
-"f": "o",
-"m": "o"
+"f": "z",
+"m": "z"
 }
 },
 {
@@ -1983,7 +1983,7 @@ null
 "o": "timmerman",
 "f": "G46",
 "m": "G47",
-"c": "o",
+"c": "z",
 "t": "Trouwde in 1740 in Diestedde. In de zielenlijst van januari 1750 staat hij onder de kop 'Gerlings Hauß', in het dorp: 'Gerlach Tührlig ein Zimmerman', 30 jaar, met zijn vrouw en drie kinderen. In het huis woonden ook inwoners (huurders): metselaar Adam Scherer en twee vrouwen. Een eerdere uitgave van de lijst zette het gezin ten onrechte in het 'Leinewebers Hauß', het huis erboven. Aanname: de huisnaam Gerling komt van zijn voornaam Gerlach; in dezelfde lijst heten meer huizen naar de voornaam van de bewoner. De akten zelf zijn zeker gelezen. Of deze voorouders bij onze lijn horen, is niet zeker. Dat klopt alleen als Johann Hermann Eustergerling de Joan Hermen Tigges is die in 1766 werd gedoopt. Er is nog een andere kandidaat.",
 "src": [
 [
@@ -2007,8 +2007,8 @@ null
 ],
 "zk": {
 "b": "z",
-"f": "o",
-"m": "o"
+"f": "z",
+"m": "z"
 }
 },
 {
@@ -2019,7 +2019,7 @@ null
 "b": "gedoopt 23 mrt 1713, Diestedde",
 "f": "G48",
 "m": "G49",
-"c": "o",
+"c": "z",
 "t": "Haar doopmeter was Agatha Catharina de Wendt, vrouwe van Crassenstein. De akten zelf zijn zeker gelezen. Of deze voorouders bij onze lijn horen, is niet zeker. Dat klopt alleen als Johann Hermann Eustergerling de Joan Hermen Tigges is die in 1766 werd gedoopt. Er is nog een andere kandidaat.",
 "src": [
 [
@@ -2031,8 +2031,8 @@ null
 ],
 "zk": {
 "b": "z",
-"f": "o",
-"m": "o"
+"f": "z",
+"m": "z"
 }
 },
 {
@@ -2041,7 +2041,7 @@ null
 "alt": "ook Sebastian Frerich alias Tüleken",
 "s": "m",
 "k": "G",
-"c": "o",
+"c": "z",
 "t": "Genoemd in de doop van zijn zoon (1715). Trouwde in 1705 in Diestedde (scan gelezen). De akten zelf zijn zeker gelezen. Of deze voorouders bij onze lijn horen, is niet zeker. Dat klopt alleen als Johann Hermann Eustergerling de Joan Hermen Tigges is die in 1766 werd gedoopt. Er is nog een andere kandidaat.",
 "src": [
 [
@@ -2067,7 +2067,7 @@ null
 "b": "waarschijnlijk gedoopt 1 okt 1673, Diestedde",
 "f": "G73",
 "m": "G74",
-"c": "o",
+"c": "z",
 "t": "De akten zelf zijn zeker gelezen. Of deze voorouders bij onze lijn horen, is niet zeker. Dat klopt alleen als Johann Hermann Eustergerling de Joan Hermen Tigges is die in 1766 werd gedoopt. Er is nog een andere kandidaat.",
 "src": [
 [
@@ -2091,8 +2091,8 @@ null
 ],
 "zk": {
 "b": "w",
-"f": "o",
-"m": "o"
+"f": "z",
+"m": "z"
 }
 },
 {
@@ -2100,7 +2100,7 @@ null
 "n": "Christophorus Baumhöver",
 "s": "m",
 "k": "G",
-"c": "o",
+"c": "z",
 "t": "Genoemd in de doop van zijn dochter (1713). Trouwde in 1709 (scan gelezen). De akten zelf zijn zeker gelezen. Of deze voorouders bij onze lijn horen, is niet zeker. Dat klopt alleen als Johann Hermann Eustergerling de Joan Hermen Tigges is die in 1766 werd gedoopt. Er is nog een andere kandidaat.",
 "src": [
 [
@@ -2123,7 +2123,7 @@ null
 "n": "Gertrudis Storck",
 "s": "v",
 "k": "G",
-"c": "o",
+"c": "z",
 "t": "De akten zelf zijn zeker gelezen. Of deze voorouders bij onze lijn horen, is niet zeker. Dat klopt alleen als Johann Hermann Eustergerling de Joan Hermen Tigges is die in 1766 werd gedoopt. Er is nog een andere kandidaat.",
 "src": [
 [
@@ -2911,7 +2911,7 @@ null,
 "n": "Frantz Bonse",
 "s": "m",
 "k": "G",
-"c": "o",
+"c": "z",
 "t": "Vader bij de doop van Maria Christina op 1 oktober 1673 in Diestedde (scan gelezen). In 1669 doopte hetzelfde paar ook al een Maria Christina; aanname: dat kind stierf jong.",
 "src": [
 [
@@ -2928,7 +2928,7 @@ null,
 "n": "Jodoca",
 "s": "v",
 "k": "G",
-"c": "o",
+"c": "z",
 "t": "Moeder bij de doop van Maria Christina in 1673; haar achternaam staat er niet bij.",
 "src": [
 [
