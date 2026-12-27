@@ -364,7 +364,7 @@ const UITLEG = {
   o: "Alleen uit een online stamboom of een onzekere lezing. Nog controleren.",
 };
 const ARCHIEF = {
-  HKV: "Historische Kring Voorhout", SRT: "Stadsarchief Rotterdam",
+  HIS: "HisGIS (kadaster 1832)", HKV: "Historische Kring Voorhout", SRT: "Stadsarchief Rotterdam",
   SOZ: "Stichting Oud Zoeterwoude", RHL: "RHC Rijnstreek en Lopikerwaard", MAT: "Matricula, Bistum Münster (licentie CC BY-NC-ND 2.0)", PAD: "Matricula, Erzbistum Paderborn",
   ELO: "Erfgoed Leiden en Omstreken", NHA: "Noord-Hollands Archief",
   NA: "Nationaal Archief", FS: "FamilySearch", NOV: "NoVaTo", LIT: "Uitgave", ULB: "zeitpunkt.nrw, ULB Münster (krant)", "": "Krant",
