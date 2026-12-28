@@ -281,3 +281,6 @@ input[type=range]{width:calc(100% + 40px);margin-inline:-20px}.vak,.as{overflow-
 }
 @media (prefers-reduced-motion:reduce){.tl-rij,.tl-kaart,.tl-erbij{transition:none;animation:none}}
 @media print{.tlijn{display:none}.vertel.metlijn{display:block}}
+
+.aanmelden{display:none}.aanmelden:target{display:block}.aanmelden:target~.verhaal{display:none}
+.verhaal>p,.aanmelden>p{max-width:62ch;margin-bottom:.9em}
