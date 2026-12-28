@@ -743,7 +743,10 @@ function tijdlijn(lees, paneel, data) {
   let spreekt = false;
   const bijScroll = () => {
     if (spreekt) return;
-    const lijn = innerHeight * (matchMedia("(max-width:860px)").matches ? 0.75 : 0.65);
+    // nog niet gescrold: nog geen namen. Daarna zakt de leeslijn mee vanaf het begin van de tekst.
+    if (scrollY <= 0) return toon(0);
+    const begin = lees.getBoundingClientRect().top + scrollY;
+    const lijn = Math.min(begin + scrollY, innerHeight * (matchMedia("(max-width:860px)").matches ? 0.75 : 0.65));
     const onderaan = scrollY + innerHeight >= document.documentElement.scrollHeight - 4;
     let n = 0;
     momenten.forEach((m, i) => { if (m.el.getBoundingClientRect().top < lijn || (onderaan && m.doel !== "einde")) n = i + 1; });
