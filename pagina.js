@@ -517,7 +517,7 @@ const GELUIDV = "d2983129"; // verandert bij een nieuwe opname, zodat de browser
 
 const spreker = globalThis.speechSynthesis;
 spreker?.getVoices(); // sommige browsers halen de stemmen pas op als je ernaar vraagt
-const voorleesknop = () => (spreker || GELUID.size ? '<div class="row voorlees"><button type="button" class="btn o" data-lees>Lees voor</button><button type="button" class="btn o" data-stop hidden>Stop</button><p role="status"></p></div>' : "");
+const voorleesknop = () => (spreker || GELUID.size ? '<div class="row voorlees"><button type="button" class="btn o" data-lees>Lees voor</button><button type="button" class="btn o" data-stop hidden>Stop</button><p role="status"></p></div><p class="s tikuitleg">Tik op een alinea om vanaf daar te luisteren.</p>' : "");
 
 /** De beste Nederlandse stem op het apparaat zelf. Andere stemmen sturen de tekst naar bijvoorbeeld Google. */
 function stemkeuze(stemmen) {
@@ -633,6 +633,23 @@ function voorlezen(waar) {
     lees();
   });
   stop.addEventListener("click", () => { klaar(); knop.focus(); });
+  // tikken op een alinea: daar begint of gaat het voorlezen verder
+  const vanaf = (i) => {
+    if (begonnen && i === nu) { if (!bezig) knop.click(); return; }
+    beurt++;
+    spreker?.cancel();
+    speler.pause();
+    speler.removeAttribute("src");
+    nu = i;
+    zinNu = 0;
+    if (bezig) lees();
+    else knop.click(); // meteen, want op een iPhone mag geluid alleen in de tik zelf beginnen
+  };
+  stukken.forEach(({ blok }, i) => {
+    if (!i) return; // de titel niet: daarvoor is de knop
+    blok.classList.add("tikbaar");
+    blok.addEventListener("click", (e) => { if (!e.target.closest("a, button") && !String(getSelection())) vanaf(i); });
+  });
   addEventListener("hashchange", () => klaar(), { once: true });
   addEventListener("pagehide", () => klaar(), { once: true });
 }

@@ -218,7 +218,8 @@ a,.lnk,.gezin a span,a.li b,.mens .n,.stuk :is(h2,h3),.r u{color:inherit;text-de
 .cijfers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 32px;margin-top:26px;padding:28px;background:var(--mist);border-radius:16px}.cijfers b{display:block;font:400 clamp(26px,3.2vw,44px)/1.1 var(--serif);font-variant-numeric:lining-nums}.tweeluik{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
 @media(max-width:1000px){.vertel{grid-template-columns:minmax(0,1fr)}.erbij{position:static;grid-template-columns:1fr 1fr;margin-top:0}.balken{--nm:200px}}
 @media(max-width:700px){.erbij,.tweeluik,.begin{grid-template-columns:minmax(0,1fr)}.cijfers{grid-template-columns:1fr 1fr;padding:22px}.balken{--nm:140px}.nummers li{grid-template-columns:44px minmax(0,1fr)}}
-@media print{#voet,.voorlees,.balken+.sleutel{display:none}.vertel{display:block}.erbij{position:static}}
+.tikuitleg{margin:6px 0 0;font-size:15px}.tikbaar{cursor:pointer}@media(hover:hover){.tikbaar:hover:not(.leest){box-shadow:-14px 0 0 -10px var(--oker)}}
+@media print{#voet,.voorlees,.tikuitleg,.balken+.sleutel{display:none}.vertel{display:block}.erbij{position:static}}
 /* telefoon: de app is gemaakt voor tablet en computer, deze pagina wordt ook veel op een telefoon bekeken */
 @media(max-width:700px){
 input[type=range]{width:calc(100% + 40px);margin-inline:-20px}.vak,.as{overflow-x:clip}
