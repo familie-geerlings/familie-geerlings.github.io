@@ -284,3 +284,9 @@ input[type=range]{width:calc(100% + 40px);margin-inline:-20px}.vak,.as{overflow-
 
 .aanmelden{display:none}.aanmelden:target{display:block}.aanmelden:target~.verhaal{display:none}
 .verhaal>p,.aanmelden>p{max-width:62ch;margin-bottom:.9em}
+.aanvraag{max-width:520px;margin-bottom:24px}.aanvraag [hidden],.dank[hidden]{display:none}
+.aanvraag label{display:block;margin:0 0 14px}.aanvraag label span{display:block;margin-bottom:4px}
+.aanvraag input:not([type=radio]),.aanvraag textarea{box-sizing:border-box;width:100%;min-height:48px;padding:10px 14px;border:1px solid var(--rand);border-radius:12px;background:var(--papier);color:var(--ink);font:inherit}
+.aanvraag .keuze{border:0;padding:0;margin:0 0 18px}.aanvraag .keuze label{display:flex;align-items:center;gap:10px;margin:0 0 6px}.aanvraag .keuze input{width:20px;height:20px;accent-color:var(--accent)}
+.aanvraag .fout:empty{display:none}.aanvraag .fout{margin-top:12px;font-weight:600}
+.lok,.weg{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
