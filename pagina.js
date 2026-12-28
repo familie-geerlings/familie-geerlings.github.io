@@ -512,8 +512,8 @@ function ondergrond(z, w, n, o, W) {
 
 // ---- voorlezen: ingesproken stukken uit geluid/, en anders de stem van de telefoon of computer zelf
 
-const GELUID = new Set(["04bc87ed41f0ebdb", "06b3ea6e283e9a1e", "19ccfaa4568c6eb7", "1a539e7fc8f43990", "1f53e24cd588a27e", "1f877da31260d9d5", "24dc7d30af3ea5d1", "2ce744e90aa1043a", "2d38ea1c220afb4f", "2dc8e935a9a91ce2", "34a6272253b2246e", "3577e777b292ded6", "392d40929ebacbd7", "39abdcbc361f1178", "3cf3fca3a5431804", "40bd9c5e7d4957fa", "41b53e9ddc18466f", "41d2fdb02c149ac1", "45247ca69f97edb7", "4780f4f5105e75ce", "4a59c7786c755aee", "4d56b275201f89e5", "516c8ac51d955cd0", "562ce934ff766ec1", "574046fc3f1bfe7f", "5b0a0338c9703179", "5fd06ea58e2b92eb", "62822b946407732f", "651dc137f5e945bc", "69b121e1dad9cb58", "6a676084f420d5ea", "6a7441f757290bf2", "6ebba1169c59afff", "788f0128ed6c88c3", "7d80cbc7a57d1368", "7e3c5f1420546c54", "7e41bb9fd90b4e3c", "81512997c88cd7a1", "843506bcdd9037da", "85ee29e0e645ce3e", "8ad7799f166f8826", "8f72934242abc38e", "907b881ebf26ddd0", "92a764e015c76b92", "93232b66dee1f397", "9833462915cab36c", "9b0ebba08af11d93", "a11e68e6a19d16c5", "a25941cc9150ed8c", "ac48785b073e8904", "ad19af880b3a3381", "b101601230501ef7", "b26403ef48451415", "bc3b350d26af9855", "c05b5df926809268", "c44f9ac37559af5d", "c4fb455c74a6d3f6", "cbeb3fdf4a000054", "cc09d5868fcddb3c", "d15052ccae2344b4", "d7c47c55c87522de", "d809fb7602ee9a8c", "d99c9c47c66309ae", "dc223269c3b135f0", "de55985cc3d14649", "e08797677c645b57", "e2d72107af6441e6", "e8d7c47191a91ff7", "ec04f92183d8307e", "edb2aad486ff4b42", "f078f4ce044cae45", "f0b461b72095a6e0"]); // app-vorm.py vult hier de namen van de mp3's in
-const GELUIDV = "4fb01fbb"; // verandert bij een nieuwe opname, zodat de browser niet de oude bewaart
+const GELUID = new Set(["04bc87ed41f0ebdb", "06b3ea6e283e9a1e", "096d82eb0f8f4fc3", "19ccfaa4568c6eb7", "1a539e7fc8f43990", "1f53e24cd588a27e", "1f877da31260d9d5", "24dc7d30af3ea5d1", "2ce744e90aa1043a", "2d38ea1c220afb4f", "2dc8e935a9a91ce2", "34a6272253b2246e", "3577e777b292ded6", "392d40929ebacbd7", "39abdcbc361f1178", "3cf3fca3a5431804", "40b2eb8211f3320f", "40bd9c5e7d4957fa", "41b53e9ddc18466f", "41d2fdb02c149ac1", "45247ca69f97edb7", "4780f4f5105e75ce", "4a59c7786c755aee", "4d56b275201f89e5", "516c8ac51d955cd0", "562ce934ff766ec1", "574046fc3f1bfe7f", "5b0a0338c9703179", "5fd06ea58e2b92eb", "62822b946407732f", "651dc137f5e945bc", "69b121e1dad9cb58", "6a676084f420d5ea", "6a7441f757290bf2", "6ebba1169c59afff", "6fa64738ce04857f", "788f0128ed6c88c3", "7d80cbc7a57d1368", "7e3c5f1420546c54", "7e41bb9fd90b4e3c", "81512997c88cd7a1", "843506bcdd9037da", "85ee29e0e645ce3e", "8ad7799f166f8826", "8f72934242abc38e", "907b881ebf26ddd0", "91c84a86baa4ec27", "92a764e015c76b92", "93232b66dee1f397", "9833462915cab36c", "9b0ebba08af11d93", "a11e68e6a19d16c5", "a25941cc9150ed8c", "ac48785b073e8904", "ad19af880b3a3381", "b101601230501ef7", "b26403ef48451415", "bc3b350d26af9855", "c05b5df926809268", "c44f9ac37559af5d", "c4fb455c74a6d3f6", "cbeb3fdf4a000054", "cc09d5868fcddb3c", "cc10aba22db62628", "d15052ccae2344b4", "d7c47c55c87522de", "d809fb7602ee9a8c", "d99c9c47c66309ae", "db91d39784850e52", "dc223269c3b135f0", "de55985cc3d14649", "e08797677c645b57", "e2d72107af6441e6", "e8d7c47191a91ff7", "ead2d3c1f83cea5f", "ec04f92183d8307e", "edb2aad486ff4b42", "f078f4ce044cae45", "f0b461b72095a6e0", "f811a1027110e248"]); // app-vorm.py vult hier de namen van de mp3's in
+const GELUIDV = "327ed37d"; // verandert bij een nieuwe opname, zodat de browser niet de oude bewaart
 
 const spreker = globalThis.speechSynthesis;
 spreker?.getVoices(); // sommige browsers halen de stemmen pas op als je ernaar vraagt
@@ -581,18 +581,21 @@ function voorlezen(waar) {
     bezig = false;
     speler.pause();
     spreker?.cancel();
+    meld({ stop: true });
     licht?.then((l) => l?.release());
     licht = undefined;
     toonStand(tekst);
   };
   const klaar = (tekst) => { nu = zinNu = 0; begonnen = false; speler.removeAttribute("src"); markeer(null); houOp(tekst); };
   const volgend = () => { nu++; zinNu = 0; lees(); };
+  const meld = (detail) => document.dispatchEvent(new CustomEvent("voorlees", { detail })); // voor de tijdlijn
 
   const speel = ({ mp3 }, mijn) => {
     if (speler.getAttribute("src") !== mp3) speler.src = mp3; // na een pauze gaat hij verder waar hij was
     speler.onended = () => { if (mijn === beurt) { speler.removeAttribute("src"); volgend(); } };
     const mislukt = () => { if (mijn === beurt && stukken[nu].mp3) { delete stukken[nu].mp3; lees(); } }; // dan de stem van het apparaat
     speler.onerror = mislukt;
+    speler.ontimeupdate = () => { if (mijn === beurt && speler.duration) meld({ blok: stukken[nu]?.blok, naam: mp3.slice(7, 23), tijd: speler.currentTime, duur: speler.duration }); };
     speler.play().catch(mislukt);
     const straks = stukken[nu + 1]?.mp3;
     if (straks) fetch(straks).catch(() => {}); // alvast ophalen, zodat er geen gat valt
@@ -607,14 +610,14 @@ function voorlezen(waar) {
     if (stem) uiting.voice = stem;
     uiting.rate = 0.95;
     const wacht = setTimeout(() => mijn === beurt && klaar(LUKTNIET), 8000);
-    uiting.onstart = () => clearTimeout(wacht);
+    uiting.onstart = () => { clearTimeout(wacht); meld({ blok: stukken[nu].blok, deel: (zinNu + 1) / zinnen.length }); };
     uiting.onend = () => { clearTimeout(wacht); if (mijn === beurt) { zinNu++; zeg({ zinnen }, mijn); } };
     uiting.onerror = () => { clearTimeout(wacht); if (mijn === beurt) klaar(LUKTNIET); };
     voorlezen.uiting = uiting; // bewaren, anders ruimt Chrome hem soms op voor het einde
     spreker.speak(uiting);
   };
   const lees = () => {
-    if (nu >= stukken.length) return klaar();
+    if (nu >= stukken.length) { meld({ einde: true }); return klaar(); }
     markeer(stukken[nu].blok);
     (stukken[nu].mp3 ? speel : zeg)(stukken[nu], beurt);
   };
@@ -633,6 +636,157 @@ function voorlezen(waar) {
   addEventListener("hashchange", () => klaar(), { once: true });
   addEventListener("pagehide", () => klaar(), { once: true });
 }
+// ---- de meelopende tijdlijn naast een verhaal (gegevens: tijdlijn-maak.cjs)
+
+/** Zet de tijdlijn in "paneel" en laat hem meelopen met het scrollen en met het voorlezen van de tekst in "lees". */
+function tijdlijn(lees, paneel, data) {
+  const maak = (soort, klas, tekst) => { const e = document.createElement(soort); if (klas) e.className = klas; if (tekst) e.textContent = tekst; return e; };
+  const rustig = () => matchMedia("(prefers-reduced-motion:reduce)").matches;
+  const baan = maak("div", "tl-baan");
+  const onzeker = data.rijen.some((r) => r.lijn === "w" || r.lijn === "o");
+  const kop = maak("div", "tl-kop");
+  kop.append(maak("strong", "", "Wie is wie"));
+  const uitleg = maak("span");
+  const teken = (klas, tekst) => uitleg.append(maak("i", klas), ` ${tekst} `);
+  if (onzeker) { teken("tl-streep", "zeker"); teken("tl-streep tl-sw", "waarschijnlijk"); if (data.rijen.some((r) => r.lijn === "o")) teken("tl-streep tl-so", "mogelijk"); }
+  if (data.rijen.some((r) => r.zij)) teken("tl-kader", "geen voorouder");
+  kop.append(uitleg);
+  paneel.append(kop, baan);
+
+  const rijen = data.rijen.map((r) => {
+    const el = maak("div", `tl-rij${r.g ? " tl-g" : r.k ? " tl-k" : ""}${r.zij ? " tl-zij" : ""}${r.lijn ? ` tl-${r.lijn}` : ""}`);
+    const vak = maak("div"), ins = maak("div", "tl-in");
+    const erbij = [];
+    if (r.k) ins.append(maak("div", "tl-tekst", r.naam));
+    else {
+      const as = maak("div", "tl-as");
+      ins.append(maak("div", "tl-jaar", r.jaar), as);
+      if (r.g) ins.append(maak("div", "tl-tekst", r.naam));
+      else {
+        as.append(maak("i"));
+        const kaart = maak("div", "tl-kaart");
+        if (r.gen) kaart.append(maak("span", "tl-gen", `generatie ${r.gen}`));
+        kaart.append(maak("div", "tl-naam", r.naam), maak("div", "tl-rol", r.rol));
+        if (r.leven) kaart.append(maak("div", "tl-rol", r.leven));
+        for (const [id, tekst] of r.erbij) { const x = maak("div", "tl-erbij", tekst); erbij.push([`${r.id}.${id}`, x]); kaart.append(x); }
+        ins.append(kaart);
+      }
+    }
+    vak.append(ins); el.append(vak); baan.append(el);
+    return { ...r, el, erbij };
+  });
+
+  // de woorden in de tekst markeren waarbij iets verschijnt
+  const alineas = [...lees.querySelectorAll(":scope > :is(p,h2), :scope > ul > li")];
+  const momenten = [];
+  alineas.forEach((blok, i) => {
+    const tekst = blok.textContent;
+    const hier = data.momenten.filter((m) => m[0] === i).map(([, woorden, doel]) => ({ woorden, doel, plek: tekst.indexOf(woorden) })).filter((m) => m.plek >= 0).sort((a, b) => a.plek - b.plek);
+    const delen = [];
+    let vanaf = 0;
+    for (const m of hier) {
+      const overlapt = m.plek < vanaf;
+      let el = momenten.at(-1)?.el;
+      if (!overlapt) { delen.push(tekst.slice(vanaf, m.plek)); el = maak("span", "tl-woord", m.woorden); delen.push(el); vanaf = m.plek + m.woorden.length; }
+      momenten.push({ el, doel: m.doel, blok, i, plek: m.plek });
+    }
+    if (hier.length) blok.replaceChildren(...delen, tekst.slice(vanaf));
+  });
+  const slot = maak("div", "tl-slot");
+  lees.after(slot);
+  momenten.push({ el: slot, doel: "einde", i: alineas.length, plek: 0 });
+
+  let stand = -1, wacht = [];
+  function toon(n) {
+    if (n === stand) return;
+    stand = n;
+    const aan = new Set(momenten.slice(0, n).map((m) => m.doel));
+    const alles = aan.has("einde");
+    for (const d of [...aan]) aan.add(d.split(".")[0]);
+    const genoemd = new Set(momenten.map((m) => m.doel.split(".")[0]));
+    // wat niet bij een woord hoort, verschijnt samen met wat erna komt
+    let erna = false;
+    for (let i = rijen.length - 1; i >= 0; i--) {
+      const r = rijen[i];
+      r.zichtbaar = alles || aan.has(r.id) || ((r.stil || r.k || !genoemd.has(r.id)) && erna);
+      if (!r.g && !r.k) erna ||= r.zichtbaar;
+      r.el.classList.toggle("tl-aan", r.zichtbaar);
+      for (const [id, x] of r.erbij) x.classList.toggle("tl-aan", alles || aan.has(id) || (r.zichtbaar && !momenten.some((m) => m.doel === id)));
+    }
+    momenten.forEach((m, i) => { m.el.classList.toggle("tl-aan", i < n); m.el.classList.toggle("tl-nu", i === n - 1 && m.doel !== "einde"); });
+    const doel = n ? momenten[n - 1].doel.split(".")[0] : "";
+    const rij = doel === "einde" ? rijen.filter((r) => r.zichtbaar).at(-1) : rijen.find((r) => r.id === doel);
+    for (const r of rijen) r.el.classList.toggle("tl-nu", r === rij && doel !== "einde");
+    wacht.forEach(clearTimeout);
+    const schuif = () => baan.scrollTo({ top: rij ? Math.max(0, rij.el.offsetTop + rij.el.offsetHeight - baan.clientHeight + 16) : 0, behavior: rustig() ? "auto" : "smooth" });
+    wacht = [setTimeout(schuif, 120), setTimeout(schuif, 780)]; // nog eens na het uitklappen
+  }
+
+  // meebewegen met scrollen: alles boven de leeslijn is verschenen
+  let spreekt = false;
+  const bijScroll = () => {
+    if (spreekt) return;
+    const lijn = innerHeight * (matchMedia("(max-width:860px)").matches ? 0.75 : 0.65);
+    const onderaan = scrollY + innerHeight >= document.documentElement.scrollHeight - 4;
+    let n = 0;
+    momenten.forEach((m, i) => { if (m.el.getBoundingClientRect().top < lijn || (onderaan && m.doel !== "einde")) n = i + 1; });
+    if (onderaan || slot.getBoundingClientRect().top < lijn) n = momenten.length;
+    toon(n);
+  };
+
+  // meebewegen met de stem: pauzes in de opname leggen de zinseinden vast
+  const gewicht = (t) => t.length + (t.match(/\d{4}/g)?.length ?? 0) * 18;
+  function tijdVan(tekst, duur, stiltes) {
+    const totaal = gewicht(tekst), ankers = [[0, 0]];
+    let vrij = stiltes;
+    for (const m of tekst.matchAll(/[.!?]["”]?\s+/g)) {
+      const t = m.index + m[0].length, gok = (duur * gewicht(tekst.slice(0, t))) / totaal;
+      const maat = ([a, e]) => Math.abs(e - gok) - (e - a) * 2;
+      const stil = vrij.filter(([, e]) => Math.abs(e - gok) < 3).sort((a, b) => maat(a) - maat(b))[0];
+      if (stil) { ankers.push([t, stil[1]]); vrij = vrij.filter(([a]) => a > stil[1]); }
+    }
+    ankers.push([tekst.length, duur]);
+    return (plek) => {
+      let i = 1;
+      while (i < ankers.length - 1 && ankers[i][0] <= plek) i++;
+      const [a, ta] = ankers[i - 1], [b, tb] = ankers[i];
+      return ta + ((tb - ta) * gewicht(tekst.slice(a, plek))) / Math.max(1, gewicht(tekst.slice(a, b)));
+    };
+  }
+  const bijStem = ({ detail }) => {
+    if (detail.stop) { spreekt = false; return; }
+    spreekt = true;
+    if (detail.einde) { toon(momenten.length); spreekt = false; return; }
+    const i = alineas.indexOf(detail.blok);
+    if (i < 0) return;
+    const tekst = alineas[i].textContent;
+    let voorbij;
+    if (detail.duur) {
+      const opname = data.klok[detail.naam];
+      const klopt = opname && Math.abs(opname[0] - detail.duur) < 0.4;
+      const tijd = tijdVan(tekst, detail.duur, klopt ? opname[1] : []);
+      voorbij = (m) => tijd(m.plek) <= detail.tijd + 0.25;
+    } else voorbij = (m) => m.plek <= tekst.length * detail.deel;
+    let n = momenten.findIndex((m) => m.i > i || (m.i === i && !voorbij(m)));
+    if (n < 0) n = momenten.length;
+    if (n === stand) return;
+    toon(n);
+    const woord = momenten[n - 1]?.el.getBoundingClientRect();
+    if (woord && momenten[n - 1].i === i && woord.bottom > innerHeight * 0.85) scrollBy({ top: woord.top - innerHeight * 0.55, behavior: rustig() ? "auto" : "smooth" });
+  };
+
+  const bij = () => requestAnimationFrame(bijScroll);
+  addEventListener("scroll", bij, { passive: true });
+  addEventListener("resize", bij);
+  document.addEventListener("voorlees", bijStem);
+  addEventListener("hashchange", () => {
+    removeEventListener("scroll", bij);
+    removeEventListener("resize", bij);
+    document.removeEventListener("voorlees", bijStem);
+  }, { once: true });
+  bijScroll();
+}
+const TIJDLIJN = {"De schout van Warmond":{"rijen":[{"id":"G118","jaar":"1516","naam":"Jacob Claesz","rol":"leenman in Warmond, ‘veel kindere’","leven":"","zij":0,"gen":1,"erbij":[]},{"id":"G116","jaar":"1537","naam":"Pieter Jacopsz","rol":"waarschijnlijk zoon van Jacob","leven":"† waarschijnlijk vóór 1541","zij":0,"gen":2,"erbij":[],"lijn":"w"},{"id":"G115","jaar":"1541","naam":"Schout Hans","rol":"waarschijnlijk zoon van Pieter Jacopsz","leven":"Pieter Pietersz · geboren ca. 1525 · † na 1610","zij":0,"gen":3,"erbij":[["voogd","voogd: Claes Jacobsz"],["schout","1561: schout van Warmond"],["jutgen","getrouwd (2) met Jutgen"]],"lijn":"w"},{"id":"beeld","jaar":"1566","naam":"Beeldenstorm","g":1,"stil":0,"lijn":"z"},{"id":"opstand","jaar":"1568","naam":"Begin van de Opstand tegen Spanje","g":1,"stil":0,"lijn":"z"},{"id":"leiden","jaar":"1574","naam":"Beleg en ontzet van Leiden","g":1,"stil":0,"lijn":"z"},{"id":"G113","jaar":"1602","naam":"Jonge Pieter","rol":"zoon van Schout Hans","leven":"bouwman in Sassenheim · † vóór dec. 1604","zij":0,"gen":4,"erbij":[],"lijn":"z"},{"id":"G111","jaar":"1604","naam":"Cornelis","rol":"zoon van Jonge Pieter","leven":"geboren ca. 1584 · † waarschijnlijk vóór 1643","zij":0,"gen":5,"erbij":[],"lijn":"z"},{"id":"g16098","jaar":"1609","naam":"Twaalfjarig Bestand","g":1,"stil":1,"lijn":"z"},{"id":"G109","jaar":"1643","naam":"Pieter Cornelisz","rol":"zoon van Cornelis","leven":"† waarschijnlijk vóór 1684","zij":0,"gen":6,"erbij":[],"lijn":"z"},{"id":"g164810","jaar":"1648","naam":"Vrede van Münster","g":1,"stil":1,"lijn":"z"},{"id":"g167211","jaar":"1672","naam":"Rampjaar","g":1,"stil":1,"lijn":"z"},{"id":"G107","jaar":"1684","naam":"Claes Pietersz","rol":"zoon van Pieter Cornelisz","leven":"† waarschijnlijk vóór 1708","zij":0,"gen":7,"erbij":[["machtelt","1699: trouwt Machtelt Jelles"]],"lijn":"z"},{"id":"G69","jaar":"1717","naam":"Pieter van der Hans","rol":"zoon van Claes en Machtelt","leven":"† waarschijnlijk 1757","zij":0,"gen":8,"erbij":[],"lijn":"z"},{"id":"G55","jaar":"1736","naam":"Pieternelletje","rol":"dochter van Pieter","leven":"gedoopt 1736 · † 1812","zij":0,"gen":9,"erbij":[],"lijn":"z"},{"id":"tk","k":1,"naam":"De lijn naar nu","lijn":"z"},{"id":"G24","jaar":"1775","naam":"Cornelis van den Berg","rol":"zoon van Pieternelletje van der Hans","leven":"gedoopt 1775","gen":10,"erbij":[],"lijn":"z"},{"id":"G12","jaar":"1815","naam":"Pieter van den Berg","rol":"zoon van Cornelis van den Berg","leven":"geboren 1815 · † 1880","gen":11,"erbij":[],"lijn":"z"},{"id":"G6","jaar":"1859","naam":"Petrus van den Berg","rol":"zoon van Pieter van den Berg","leven":"geboren 1859 · † 1944","gen":12,"erbij":[],"lijn":"z"},{"id":"G3","jaar":"1904","naam":"Anna van den Berg","rol":"dochter van Petrus van den Berg","leven":"geboren 1904 · † 1960","gen":13,"erbij":[],"lijn":"z"}],"momenten":[[0,"20 oktober 1516","G118"],[1,"Pieter Jacopsz","G116"],[1,"Pieter Pietersz","G115"],[1,"Claes Jacobsz","G115.voogd"],[1,"Schout Hans","G115"],[1,"In 1561","G115.schout"],[1,"de beeldenstorm","beeld"],[1,"de opstand tegen Spanje","opstand"],[1,"het beleg van Leiden","leiden"],[2,"In 1602","G113"],[2,"Schout Hans","G115"],[2,"Jutgen","G115.jutgen"],[3,"Cornelis in 1604","G111"],[3,"Pieter Cornelisz in 1643","G109"],[3,"Claes Pietersz in 1684","G107"],[3,"Machtelt Jelles","G107.machtelt"],[3,"Hun zoon Pieter","G69"],[3,"Pieternelletje","G55"],[4,"wie de moeder van Schout Hans was","G115"],[4,"Jacob Claesz","G118"],[6,"Cornelis van den Berg","G24"],[6,"Pieter volgt","G12"],[6,"Petrus in 1859","G6"],[6,"Anna van den Berg","G3"]],"klok":{"93232b66dee1f397":[32.29,[[7.03,7.52],[13.34,13.99],[17.5,17.98],[20.29,20.57],[21.69,22.7],[24.76,25.25],[28.97,29.26]]],"85ee29e0e645ce3e":[53.24,[[1.91,2.51],[5.6,6.16],[8.25,8.7],[9.73,10.37],[11.88,12.27],[14.09,14.45],[15.17,15.47],[16.48,16.96],[18.7,19.29],[22.41,22.86],[25.92,26.44],[29.51,29.94],[33.98,34.43],[37.61,38.02],[38.94,39.25],[40.58,40.91],[42,42.51],[45.2,45.47]]],"2d38ea1c220afb4f":[37.15,[[0.87,1.38],[5.6,6.08],[8.93,9.31],[11.95,12.62],[17.57,18.15],[21.64,22.32],[25.71,26.04],[29.76,30.3],[32.38,32.77]]],"a25941cc9150ed8c":[41.4,[[1.54,1.9],[2.53,2.91],[4.66,5.18],[7.05,7.61],[10.41,10.89],[13.78,14.48],[18.77,19.3],[20.11,20.44],[21.21,22.07],[26.59,27.13],[32.47,32.84],[34.56,35.26]]],"6a7441f757290bf2":[17.71,[[1.05,1.67],[7.57,8.21],[9.91,10.4],[10.93,11.38],[13.55,13.88]]]}},"Timmerman in Gerlings Hauß":{"rijen":[{"id":"G47","jaar":"1673","naam":"Maria Christina Bonse","rol":"bruid van Sebastian, moeder van Gerlach","leven":"waarschijnlijk gedoopt 1673","zij":0,"gen":0,"erbij":[["meter","peetmoeder: een jonkvrouw Anna Maria Dro…"]]},{"id":"g16831","jaar":"1683","naam":"Gertrudis Storck waarschijnlijk gedoopt","g":1,"stil":1},{"id":"G46","jaar":"1705","naam":"Sebastian Tülken","rol":"vader van Gerlach","leven":"","zij":0,"gen":0,"erbij":[["naam","in de trouwakte: Frerichs (lezing niet zeker)"]]},{"id":"G48","jaar":"1709","naam":"Christophorus Baumhöver","rol":"vader van Agathe","leven":"","zij":0,"gen":0,"erbij":[["storck","trouwt met Gertrudis Storck"]]},{"id":"G45","jaar":"1713","naam":"Agathe Baumhöver","rol":"dochter van Christophorus en Gertrudis","leven":"gedoopt 1713","zij":0,"gen":0,"erbij":[["meter","peetmoeder: de vrouwe van Crassenstein"]],"lijn":"z"},{"id":"G44","jaar":"1715","naam":"Gerlach Tührling","rol":"zoon van Sebastian en Maria; timmerman","leven":"gedoopt 1715","zij":0,"gen":0,"erbij":[["trouw","1740: trouwt Agathe"]]},{"id":"G33","jaar":"1741","naam":"Anna Maria","rol":"oudste kind van Gerlach en Agathe","leven":"gedoopt 1741 · † 1794","zij":0,"gen":0,"erbij":[],"lijn":"z"},{"id":"lijst","jaar":"1750","naam":"De pastoor schrijft ‘Gerlings Hauß’ op","g":1,"stil":0,"lijn":"o"},{"id":"tk","k":1,"naam":"De lijn naar nu","lijn":"o"},{"id":"G16","jaar":"1766","naam":"Johann Hermann Eustergerling","rol":"mogelijk zoon van Anna Maria Thürling","leven":"mogelijk gedoopt 1766 · † 1830","gen":0,"erbij":[],"lijn":"o"},{"id":"G8","jaar":"1806","naam":"Hermanus Geerlings","rol":"zoon van Johann Hermann Eustergerling","leven":"geboren 1806 · † 1864","gen":0,"erbij":[],"lijn":"z"},{"id":"G4","jaar":"1860","naam":"Adrianus Geerlings","rol":"zoon van Hermanus Geerlings","leven":"geboren 1860 · † 1948","gen":0,"erbij":[],"lijn":"z"},{"id":"G2","jaar":"1901","naam":"Petrus Josephus Geerlings","rol":"zoon van Adrianus Geerlings","leven":"geboren 1901 · † 1976","gen":0,"erbij":[],"lijn":"z"}],"momenten":[[0,"januari 1750","lijst"],[0,"Gerlach Tührling","G44"],[0,"zijn vrouw Agathe","G45"],[0,"Anna Maria","G33"],[1,"Gerlach is in 1715","G44"],[1,"Agathe in 1713","G45"],[1,"Agatha Catharina de Wendt","G45.meter"],[1,"april 1740","G44.trouw"],[2,"februari 1705","G46"],[2,"Sebastian Frerichs","G46.naam"],[2,"Maria Christina Bonse","G47"],[2,"Anna Maria Dro","G47.meter"],[2,"Christophorus Baumhöwer","G48"],[2,"Gertrudis Storck","G48.storck"]],"klok":{"562ce934ff766ec1":[35.34,[]],"2ce744e90aa1043a":[42.03,[]],"e8d7c47191a91ff7":[61.75,[]]}},"Een naam uit Westfalen":{"rijen":[{"id":"G71","jaar":"1677","naam":"Steffen Tijes","rol":"gerechtsbode; trouwt in 1677 met Margaretha Greßhoff","leven":"","zij":0,"gen":0,"erbij":[]},{"id":"G42","jaar":"1694","naam":"Antonius Tyes","rol":"waarschijnlijk zoon van Steffen","leven":"","zij":0,"gen":0,"erbij":[["bergman","1721: trouwt Anna Barbara Bergman"]],"lijn":"o"},{"id":"G43","jaar":"1701","naam":"Anna Barbara Bergman","rol":"waarschijnlijk de dopeling van 1701","leven":"","zij":0,"gen":0,"erbij":[]},{"id":"G32","jaar":"1732","naam":"Joseph Tigges","rol":"zoon van Antonius en Anna Barbara","leven":"gedoopt 1732 · † waarschijnlijk 1771","zij":0,"gen":0,"erbij":[],"lijn":"o"},{"id":"G33","jaar":"1741","naam":"Anna Maria","rol":"dochter van Gerlach en Agathe","leven":"gedoopt 1741 · † 1794","zij":0,"gen":0,"erbij":[["trouw","1761: trouwt Joseph"],["naam","ook geschreven als Anna Maria Gerling"]]},{"id":"oom","jaar":"1744","naam":"Hermannus","rol":"broer van Anna Maria; misschien de oudere Johann Hermann","leven":"","zij":1,"gen":0,"erbij":[["oud","† 1796 onderweg naar Holland (als het dezelfde man is)"]],"lijn":"o"},{"id":"vit","jaar":"1764","naam":"Johan Herman Henerich","rol":"de andere kandidaat, gedoopt in St. Vit","leven":"zoon van Joan Herm Eustergerling en Anna Maria Disselkamp","zij":1,"gen":0,"erbij":[],"lijn":"o"},{"id":"G16","jaar":"1766","naam":"Joan Hermen","rol":"zoon van Joseph en Anna Maria; mogelijk onze voorvader","leven":"later Johann Hermann Eustergerling? · mogelijk gedoopt 1766 · † 1830","zij":0,"gen":0,"erbij":[],"lijn":"o"},{"id":"tk","k":1,"naam":"De lijn naar nu","lijn":"z"},{"id":"G8","jaar":"1806","naam":"Hermanus Geerlings","rol":"zoon van Johann Hermann Eustergerling","leven":"geboren 1806 · † 1864","gen":0,"erbij":[],"lijn":"z"},{"id":"G4","jaar":"1860","naam":"Adrianus Geerlings","rol":"zoon van Hermanus Geerlings","leven":"geboren 1860 · † 1948","gen":0,"erbij":[],"lijn":"z"},{"id":"G2","jaar":"1901","naam":"Petrus Josephus Geerlings","rol":"zoon van Adrianus Geerlings","leven":"geboren 1901 · † 1976","gen":0,"erbij":[],"lijn":"z"}],"momenten":[[0,"In 1761","G33"],[0,"Anna Maria","G33.trouw"],[0,"Joseph Tigges","G32"],[0,"Joan Hermen","G16"],[1,"Antonius Tyes (of Thies)","G42"],[1,"Anna Barbara Bergman","G43"],[1,"juli 1721","G42.bergman"],[1,"Steffen Tijes","G71"],[2,"Anna Maria Gerling","G33.naam"],[2,"Joan Hermen later","G16"],[3,"Joan Herm Eustergerling","vit"],[4,"een oudere Johann Hermann Eustergerling","oom"],[4,"mortuus in via Hollandiae","oom.oud"],[4,"Joan Hermen Tigges","G16"]],"klok":{"e2d72107af6441e6":[33.75,[]],"cbeb3fdf4a000054":[78.58,[[78.23,78.53]]],"8f72934242abc38e":[60.13,[]],"ad19af880b3a3381":[44.2,[]],"843506bcdd9037da":[57.52,[]]}},"Drie huwelijken in Diestedde":{"rijen":[{"id":"G17","jaar":"1766","naam":"Elisabeth Feldhaus","rol":"eerste vrouw","leven":"mogelijk gedoopt 1766 · † 1808","zij":0,"gen":0,"erbij":[["dood","† 19 december 1808 in het kraambed"]]},{"id":"G16","jaar":"1798","naam":"Johann Hermann Eustergerling","rol":"trouwt drie keer; vader van Hermanus","leven":"mogelijk gedoopt 1766 · † 1830","zij":0,"gen":0,"erbij":[["dag","dagloner in Entrup"]]},{"id":"pr","jaar":"1803","naam":"Het prinsbisdom komt aan Pruisen","g":1,"stil":0,"lijn":"z"},{"id":"G8","jaar":"1806","naam":"Hermanus","rol":"zoon van Johann Hermann en Elisabeth","leven":"gedoopt 1806 · † 1864","zij":0,"gen":0,"erbij":[],"lijn":"z"},{"id":"berg","jaar":"1808","naam":"Groothertogdom Berg, onder Franse invloed","g":1,"stil":0,"lijn":"z"},{"id":"hag","jaar":"1809","naam":"Elisabeth Hagenreick","rol":"tweede vrouw","leven":"† april 1815","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"terug","jaar":"1813","naam":"De Pruisen komen terug","g":1,"stil":0,"lijn":"z"},{"id":"voss","jaar":"1815","naam":"Gertrud Voss","rol":"derde vrouw","leven":"† 11 maart 1832","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"meisjes","jaar":"1821","naam":"Gertrud en haar halfzusje","rol":"zus en halfzusje van Hermanus","leven":"sterven binnen negen dagen","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"tk","k":1,"naam":"De lijn naar nu","lijn":"z"},{"id":"G4","jaar":"1860","naam":"Adrianus Geerlings","rol":"zoon van Hermanus Geerlings","leven":"geboren 1860 · † 1948","gen":0,"erbij":[],"lijn":"z"},{"id":"G2","jaar":"1901","naam":"Petrus Josephus Geerlings","rol":"zoon van Adrianus Geerlings","leven":"geboren 1901 · † 1976","gen":0,"erbij":[],"lijn":"z"}],"momenten":[[0,"6 februari 1798","G16"],[0,"Elisabeth Feldhaus","G17"],[0,"Gertrud","G8"],[0,"In 1803","pr"],[0,"In 1808","berg"],[0,"1813","terug"],[1,"19 december 1808","G17.dood"],[1,"Hermanus","G8"],[1,"Elisabeth Hagenreick","hag"],[1,"Gertrud Voss","voss"],[1,"Tagelöhner","G16.dag"],[2,"In mei 1821","meisjes"],[2,"Hermanus, vijftien jaar","G8"],[2,"26 maart 1830","G16"],[2,"11 maart 1832","voss"]],"klok":{"62822b946407732f":[85.86,[[35.48,35.75],[39.87,40.31],[48.62,48.89],[59.39,59.65]]],"9833462915cab36c":[41.22,[[2.78,3.04],[18.16,18.43],[21.09,21.38],[33.16,33.65],[34.35,34.73],[36.04,36.4]]],"3cf3fca3a5431804":[92.81,[[18.69,19.04]]]}},"Twee grootmoeders in het gasthuis":{"rijen":[{"id":"G82","jaar":"1741","naam":"Jan Eering","rol":"waarschijnlijk de broodbakker in Wassenaar","leven":"† vóór maart 1772","zij":0,"gen":0,"erbij":[]},{"id":"G104","jaar":"1741","naam":"Claasje Bouwman","rol":"vrouw van Jan, moeder van Jannetje","leven":"haar verklaring: 1767","zij":0,"gen":0,"erbij":[]},{"id":"G63","jaar":"1751","naam":"Jannetje Eering","rol":"dochter van Jan en Claasje","leven":"waarschijnlijk gedoopt 1751 · † 1838","zij":0,"gen":0,"erbij":[["kees","getrouwd met Cornelis Mooijekind"],["gast","† 23 april 1838 in het gasthuis"]],"lijn":"z"},{"id":"G76","jaar":"1764","naam":"Huibertje van Stijn","rol":"dochter van Evert van Stijn","leven":"geboren ca. 1764 · † 1838","zij":0,"gen":0,"erbij":[["gast","† 20 februari 1838 in het gasthuis"]]},{"id":"g17954","jaar":"1795","naam":"De Franse tijd begint","g":1,"stil":1},{"id":"G14","jaar":"1827","naam":"Pieter van Duin","rol":"kleinzoon van Huibertje","leven":"geboren ca. 1827 · † 1884","zij":0,"gen":0,"erbij":[]},{"id":"G15","jaar":"1828","naam":"Willemina Mooijekind","rol":"kleindochter van Jannetje","leven":"geboren 1828 · † 1879","zij":0,"gen":0,"erbij":[["trouw","1854: trouwt Pieter van Duin"]]},{"id":"tk","k":1,"naam":"De lijn naar nu","lijn":"z"},{"id":"G7","jaar":"1862","naam":"Wilhelmina van Duin","rol":"dochter van Willemina Johanna Mooijekind","leven":"geboren 1862 · † 1940","gen":0,"erbij":[],"lijn":"z"},{"id":"G3","jaar":"1904","naam":"Anna van den Berg","rol":"dochter van Wilhelmina van Duin","leven":"geboren 1904 · † 1960","gen":0,"erbij":[],"lijn":"z"}],"momenten":[[0,"Huibertje van Stijn","G76"],[0,"20 februari","G76.gast"],[0,"Jannetje Eering","G63"],[0,"23 april","G63.gast"],[0,"Cornelis Mooijekind","G63.kees"],[0,"Pieter van Duin","G14"],[0,"Willemina Mooijekind","G15"],[0,"In 1854","G15.trouw"],[1,"Jan Eering","G82"],[1,"Claasje Bouwman","G104"],[1,"In 1786","G63"],[2,"Huibertje en Jannetje","G63"]],"klok":{"d809fb7602ee9a8c":[45.69,[[8.72,8.98]]],"5b0a0338c9703179":[70.82,[[45.43,45.73],[50.22,50.5]]],"1f53e24cd588a27e":[34.77,[]]}},"Een jongman uit Kleefsland":{"rijen":[{"id":"G98","jaar":"1743","naam":"Celis Weijers","rol":"‘jongman van Emmerik’","leven":"† waarschijnlijk vóór 1780","zij":0,"gen":0,"erbij":[["naam","ook Wesselius of Seles"]]},{"id":"G99","jaar":"1743","naam":"Maartje van de Velde","rol":"bruid van Celis, uit Noordwijkerhout","leven":"","zij":0,"gen":0,"erbij":[]},{"id":"marijtje","jaar":"1744","naam":"Marijtje","rol":"oudste dochter van Celis en Maartje","leven":"","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"G36","jaar":"1745","naam":"Maarten Weijers","rol":"zoon van Celis en Maartje","leven":"geboren 1745 · † 1821","zij":0,"gen":0,"erbij":[["kind","elf kinderen"]],"lijn":"z"},{"id":"G37","jaar":"1796","naam":"Antje van Roon","rol":"eerste vrouw van Maarten","leven":"† vóór maart 1796","zij":0,"gen":0,"erbij":[]},{"id":"G18","jaar":"1778","naam":"Piet Weijers","rol":"zoon van Maarten en Antje","leven":"geboren ca. 1778 · † 1861","zij":0,"gen":0,"erbij":[["pekel","trouwt Geertruy Pekel"],["jager","waarschijnlijk ‘Piet de Jager’"]],"lijn":"z"},{"id":"bs","jaar":"1811","naam":"Begin van de burgerlijke stand","g":1,"stil":0,"lijn":"z"},{"id":"tk","k":1,"naam":"De lijn naar nu","lijn":"z"},{"id":"G9","jaar":"1818","naam":"Maria Weijers","rol":"dochter van Pieter Weijers","leven":"geboren 1818 · † 1884","gen":0,"erbij":[],"lijn":"z"},{"id":"G4","jaar":"1860","naam":"Adrianus Geerlings","rol":"zoon van Maria Weijers","leven":"geboren 1860 · † 1948","gen":0,"erbij":[],"lijn":"z"},{"id":"G2","jaar":"1901","naam":"Petrus Josephus Geerlings","rol":"zoon van Adrianus Geerlings","leven":"geboren 1901 · † 1976","gen":0,"erbij":[],"lijn":"z"}],"momenten":[[0,"27 mei 1743","G98"],[0,"Celis of Seles","G98.naam"],[0,"Maartje van de Velde","G99"],[1,"Marijtje","marijtje"],[1,"Seles Weijers","G98"],[2,"Zijn zoon Maarten","G36"],[2,"er elf","G36.kind"],[2,"Antje van Roon","G37"],[2,"Piet is 19","G18"],[3,"Geertruy Pekel","G18.pekel"],[3,"burgerlijke stand","bs"],[3,"Piet de Jager","G18.jager"]],"klok":{"19ccfaa4568c6eb7":[25.91,[[14.98,15.26]]],"bc3b350d26af9855":[31.16,[[29.46,29.72]]],"4a59c7786c755aee":[29.49,[[17.96,18.24]]],"f0b461b72095a6e0":[43.96,[]],"b26403ef48451415":[13.56,[]]}},"Hermanus trekt naar Holland":{"rijen":[{"id":"G16","jaar":"1798","naam":"Herman Eustergerling","rol":"vader van Hermanus","leven":"mogelijk gedoopt 1766 · † 1830","zij":0,"gen":0,"erbij":[]},{"id":"G8","jaar":"1806","naam":"Hermanus","rol":"geboren in Düllo als Johann Hermann","leven":"later Geerlings · geboren 1806 · † 1864","zij":0,"gen":0,"erbij":[["stief","moeder † 1808, vader † 1830"],["werk","1847: landbouwer in Noordwijkerhout"],["dood","† 20 januari 1864"]],"lijn":"z"},{"id":"horig","jaar":"1808","naam":"Horigheid afgeschaft in Berg","g":1,"stil":0},{"id":"telling","jaar":"1829","naam":"Volkstelling: Hermanus staat er nog niet in","g":1,"stil":0},{"id":"aard","jaar":"1845","naam":"Aardappelziekte","g":1,"stil":0},{"id":"G9","jaar":"1847","naam":"Maria Weijers","rol":"trouwt in 1847 met Hermanus","leven":"geboren 1818 · † 1884","zij":0,"gen":0,"erbij":[["vader","dochter van Piet Weijers"]]},{"id":"eliz","jaar":"1848","naam":"Elizabeth Maria","rol":"eerste dochter","leven":"1848–1873","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"zes","jaar":"1860","naam":"Nog zes kinderen","rol":"onder wie Adrianus (1860), onze voorvader","leven":"","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"tk","k":1,"naam":"De lijn naar nu","lijn":"z"},{"id":"G4","jaar":"1860","naam":"Adrianus Geerlings","rol":"zoon van Hermanus Geerlings","leven":"geboren 1860 · † 1948","gen":0,"erbij":[],"lijn":"z"},{"id":"G2","jaar":"1901","naam":"Petrus Josephus Geerlings","rol":"zoon van Adrianus Geerlings","leven":"geboren 1901 · † 1976","gen":0,"erbij":[],"lijn":"z"}],"momenten":[[0,"8 maart 1806","G8"],[0,"december 1808","horig"],[0,"Herman Eustergerling","G16"],[0,"zijn moeder sterft","G8.stief"],[1,"van 1829","telling"],[2,"Sinds 1845","aard"],[2,"landbouwer","G8.werk"],[3,"Maria Weijers","G9"],[3,"Piet Weijers","G9.vader"],[4,"Latijns doopattest","G8"],[5,"Elizabeth Maria","eliz"],[5,"nog zes kinderen","zes"],[7,"20 januari 1864","G8.dood"],[7,"juli 1873","eliz"]],"klok":{"e08797677c645b57":[60.79,[[31.99,32.29],[50.75,51.07]]],"81512997c88cd7a1":[31.11,[[2.42,2.82]]],"7e3c5f1420546c54":[27.77,[]],"516c8ac51d955cd0":[27.01,[]],"a11e68e6a19d16c5":[45.37,[]],"392d40929ebacbd7":[23.17,[]],"41b53e9ddc18466f":[25.26,[]],"edb2aad486ff4b42":[37.28,[]],"39abdcbc361f1178":[16.95,[]]}},"Drie keer Jasper":{"rijen":[{"id":"G21","jaar":"1793","naam":"Elisabeth Windmeijer","rol":"moeder van Petrus","leven":"gedoopt 1793 · † 1862","zij":0,"gen":0,"erbij":[]},{"id":"tante","jaar":"1800","naam":"Adriana Windmeijer","rol":"tante van Petrus","leven":"† 1881","zij":1,"gen":0,"erbij":[]},{"id":"djk","jaar":"1807","naam":"Cornelia Dijkman","rol":"grootmoeder van moeder Cornelia","leven":"† 1807, 33 jaar","zij":1,"gen":0,"erbij":[]},{"id":"G20","jaar":"1780","naam":"Theodorus Berkhout","rol":"vader van Petrus; arbeider uit Leiden","leven":"gedoopt 1780 · † 1864","zij":0,"gen":0,"erbij":[]},{"id":"G10","jaar":"1831","naam":"Petrus Berkhout","rol":"zoon van Theodorus en Elisabeth; metselaar","leven":"geboren 1831 · † 1914","zij":0,"gen":0,"erbij":[],"lijn":"z"},{"id":"G11","jaar":"1834","naam":"Cornelia van Haastert","rol":"vrouw van Petrus","leven":"geboren waarschijnlijk 1834 · † 1904","zij":0,"gen":0,"erbij":[]},{"id":"j1","jaar":"1865","naam":"Jaspert","rol":"zoon van Petrus en Cornelia","leven":"leeft zeven weken","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"j2","jaar":"1866","naam":"Jasper","rol":"de tweede","leven":"† mei 1866","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"j3","jaar":"1867","naam":"Jasper","rol":"de derde","leven":"† juli 1867","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"meisjes","jaar":"1869","naam":"Theodora en Elizabeth","rol":"twee dochtertjes","leven":"† 1869 en 1870","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"tk","k":1,"naam":"De lijn naar nu","lijn":"z"},{"id":"G5","jaar":"1860","naam":"Elisabetha Berkhout","rol":"dochter van Petrus Berkhout","leven":"geboren 1860 · † 1933","gen":0,"erbij":[],"lijn":"z"},{"id":"G2","jaar":"1901","naam":"Petrus Josephus Geerlings","rol":"zoon van Elisabetha Berkhout","leven":"geboren 1901 · † 1976","gen":0,"erbij":[],"lijn":"z"}],"momenten":[[0,"2 februari 1865","j1"],[0,"18 januari 1866","j2"],[0,"14 mei 1867","j3"],[0,"Petrus Berkhout","G10"],[1,"Cornelia van Haastert","G11"],[1,"Cornelia Dijkman","djk"],[2,"Theodora","meisjes"],[3,"Petrus is in 1831","G10"],[3,"Zijn vader Theodorus","G20"],[3,"Elisabeth Windmeijer","G21"],[3,"Adriana Windmeijer","tante"]],"klok":{"7d80cbc7a57d1368":[30.54,[[7.66,7.92]]],"8ad7799f166f8826":[23.9,[]],"b101601230501ef7":[30.93,[]],"c44f9ac37559af5d":[47.65,[]],"4d56b275201f89e5":[4.78,[]]}},"Tuinders in de Bollenstreek":{"rijen":[{"id":"G8","jaar":"1806","naam":"Hermanus Geerlings","rol":"vader van Adrianus","leven":"geboren 1806 · † 1864","zij":0,"gen":0,"erbij":[]},{"id":"G4","jaar":"1860","naam":"Adrianus Geerlings","rol":"zoon van Hermanus; tuinder","leven":"geboren 1860 · † 1948","zij":0,"gen":0,"erbij":[["anna","1884: trouwt Anna van Moorsel († 1885)"],["maria","dochter Maria (1885), wordt 24"],["kind","veertien kinderen met Elisabetha"],["fail","1903: failliet, hetzelfde jaar geschikt"]],"lijn":"z"},{"id":"crisis","jaar":"1878","naam":"Landbouwcrisis (tot 1895)","g":1,"stil":0},{"id":"G5","jaar":"1885","naam":"Elisabetha Berkhout","rol":"trouwt in 1885 met Adrianus","leven":"geboren 1860 · † 1933","zij":0,"gen":0,"erbij":[]},{"id":"bol","jaar":"1890","naam":"Eerste grond voor bollen","g":1,"stil":0,"lijn":"z"},{"id":"G2","jaar":"1901","naam":"Petrus Josephus","rol":"jongste zoon van Adrianus en Elisabetha","leven":"geboren 1901 · † 1976","zij":0,"gen":0,"erbij":[],"lijn":"z"}],"momenten":[[0,"31 juli 1903","G4.fail"],[0,"Adrianus Geerlings","G4"],[1,"8 maart 1860","G4"],[1,"Hermanus","G8"],[2,"landbouwcrisis","crisis"],[3,"Anna van Moorsel","G4.anna"],[3,"dochter Maria","G4.maria"],[3,"Elisabetha Berkhout","G5"],[4,"Rond 1890","bol"],[5,"veertien kinderen","G4.kind"],[5,"Petrus Josephus","G2"],[6,"Elisabetha sterft in 1933","G5"],[6,"27 februari 1948","G4"]],"klok":{"c05b5df926809268":[27.66,[[1.51,1.78],[25.54,25.8]]],"34a6272253b2246e":[16.54,[]],"04bc87ed41f0ebdb":[30.09,[[15.86,16.14]]],"3577e777b292ded6":[54.15,[[21.34,21.62]]],"06b3ea6e283e9a1e":[33.75,[]],"69b121e1dad9cb58":[51.54,[]],"2dc8e935a9a91ce2":[28.24,[[19.52,19.85]]]}},"Het café aan de Ruigenhoek":{"rijen":[{"id":"G8","jaar":"1806","naam":"Hermanus Geerlings","rol":"vader van Gijs en Arie","leven":"geboren 1806 · † 1864","zij":0,"gen":0,"erbij":[]},{"id":"gijs","jaar":"1857","naam":"Gijs Geerlings","rol":"zoon van Hermanus; begon het café","leven":"1857–1947","zij":1,"gen":0,"erbij":[["neel","vrouw: Neeltje Koster, veertien kinderen"]],"lijn":"z"},{"id":"G4","jaar":"1860","naam":"Adrianus (Arie)","rol":"jongere broer van Gijs; onze voorvader","leven":"geboren 1860 · † 1948","zij":0,"gen":0,"erbij":[],"lijn":"z"},{"id":"jaap","jaar":"1912","naam":"Jaap","rol":"zoon van Gijs","leven":"„J. Geerlings”: vrijwel zeker Jaap","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"gerrit","jaar":"1919","naam":"Gerrit","rol":"broer van Jaap, achter de tap (aanname)","leven":"","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"bus","jaar":"1934","naam":"Busongeluk voor de deur","g":1,"stil":0,"lijn":"z"},{"id":"oorlog","jaar":"1940","naam":"Tweede Wereldoorlog","g":1,"stil":0,"lijn":"z"},{"id":"jan","jaar":"1948","naam":"Jan en Bets","rol":"Jan is een zoon van Jaap; Café De Ruigenhoek","leven":"Jan 1923–1997 · Bets 1926–2009","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"tk","k":1,"naam":"De lijn naar nu","lijn":"z"},{"id":"G2","jaar":"1901","naam":"Petrus Josephus Geerlings","rol":"zoon van Adrianus Geerlings","leven":"geboren 1901 · † 1976","gen":0,"erbij":[],"lijn":"z"}],"momenten":[[0,"Gijs Geerlings","gijs"],[0,"Arie Geerlings","G4"],[1,"Neeltje Koster","gijs.neel"],[2,"zoon Jaap","jaap"],[3,"broer Gerrit","gerrit"],[4,"17 september 1934","bus"],[5,"In de oorlog","oorlog"],[5,"5 april 1947","gijs"],[6,"Jan Geerlings","jan"]],"klok":{"788f0128ed6c88c3":[21.16,[]],"41d2fdb02c149ac1":[29.02,[]],"7e41bb9fd90b4e3c":[30.46,[]],"de55985cc3d14649":[29.62,[]],"d99c9c47c66309ae":[35.42,[[27.34,27.59]]],"907b881ebf26ddd0":[29.86,[[16.57,16.93]]],"5fd06ea58e2b92eb":[34.59,[]],"cc09d5868fcddb3c":[34.46,[]]}},"Een groot gezin, op het land en op het water":{"rijen":[{"id":"G6","jaar":"1859","naam":"Petrus van den Berg","rol":"vader van Anna; bloemistknecht","leven":"geboren 1859 · † 1944","zij":0,"gen":0,"erbij":[]},{"id":"G2","jaar":"1901","naam":"Petrus Josephus Geerlings","rol":"landarbeider, schipper, marktkoopman","leven":"geboren 1901 · † 1976","zij":0,"gen":0,"erbij":[]},{"id":"G3","jaar":"1904","naam":"Anna van den Berg","rol":"dochter van Petrus van den Berg","leven":"geboren 1904 · † 1960","zij":0,"gen":0,"erbij":[["trouw","10 juni 1925: trouwt Petrus Josephus"],["kind","minstens dertien kinderen"]]},{"id":"krach","jaar":"1929","naam":"Beurskrach, crisisjaren","g":1,"stil":0,"lijn":"z"},{"id":"jong","jaar":"1932","naam":"Drie jonge kinderen","rol":"† 1932, 1936 en 1937","leven":"","zij":1,"gen":0,"erbij":[],"lijn":"z"},{"id":"G1","jaar":"1937","naam":"Wilhelmus","rol":"zoon van Petrus Josephus en Anna","leven":"geboren 1937 · † 2022","zij":0,"gen":0,"erbij":[],"lijn":"z"},{"id":"uit","jaar":"1939","naam":"De oorlog breekt uit","g":1,"stil":0},{"id":"honger","jaar":"1944","naam":"Hongerwinter","g":1,"stil":0}],"momenten":[[0,"P.J. Geerlings","G2"],[1,"winter van 1944","honger"],[1,"Petrus Josephus en Anna","G2"],[2,"Anna van den Berg","G3"],[2,"10 juni 1925","G3.trouw"],[2,"Petrus van den Berg","G6"],[3,"dertien kinderen","G3.kind"],[3,"beurskrach","krach"],[3,"oorlog uitbreekt","uit"],[4,"Drie kinderen","jong"],[4,"Wilhelmus.","G1"],[5,"Anna sterft in 1960","G3"],[5,"Petrus Josephus overleeft","G2"]],"klok":{"1a539e7fc8f43990":[19.04,[]],"dc223269c3b135f0":[41.46,[]],"4780f4f5105e75ce":[16.74,[]],"45247ca69f97edb7":[50.47,[]],"f078f4ce044cae45":[31.53,[[30.09,30.36]]],"ec04f92183d8307e":[50.34,[]]}},"Naar Zeeland":{"rijen":[{"id":"G8","jaar":"1806","naam":"Hermanus","rol":"de man die naar Holland trok","leven":"overgrootvader van Wilhelmus · geboren 1806 · † 1864","zij":0,"gen":0,"erbij":[]},{"id":"G2","jaar":"1901","naam":"Petrus Josephus","rol":"vader van Wilhelmus","leven":"geboren 1901 · † 1976","zij":0,"gen":0,"erbij":[]},{"id":"G1","jaar":"1937","naam":"Wilhelmus Geerlings","rol":"zoon van Petrus Josephus","leven":"geboren 1937 · † 2022","zij":0,"gen":0,"erbij":[["hoorn","trouwde in Hoorn"],["souburg","woonde in Oost-Souburg"],["goes","† 2022 in Goes"]],"lijn":"z"}],"momenten":[[0,"9 april 1937","G1"],[0,"In dat gezin","G2"],[0,"in Hoorn","G1.hoorn"],[0,"Oost-Souburg","G1.souburg"],[0,"in 2022","G1.goes"],[0,"Hermanus","G8"]],"klok":{"92a764e015c76b92":[41.69,[[17.09,17.36]]]}}}; // app-vorm.py vult dit met tijdlijn-<kant>.json
 
 /** Het kaartje bij een verhaal. */
 function kaartje(namen) {
@@ -904,9 +1058,9 @@ ${lijn ? `<section class="deel"><h2>Levenslijnen</h2><a class="proef" href="#/${
     const volgend = kant.verhalen[i + 1];
     const scan = v.media?.scan && scanNaam(v.media.scan);
     const erbij = v.media ? `<aside class="erbij">${kaartje(v.media.places)}${scan ? `<a href="#/${kant.id}/akte/${esc(scan)}"><img src="${beeld(kant, scan, "groot")}" alt="" loading="lazy"><b>${esc(v.media.cap)}</b><small>Tik om de akte mee te lezen</small></a>` : ""}</aside>` : "";
-    return { ...gewoon(`<h1 tabindex="-1">${esc(v.titel)}</h1>${v.tijd ? `<p class="s">${esc(hoofd(v.tijd))}</p>` : ""}${voorleesknop()}<div class="vertel"><div class="lees">${lang(v.tekst)}</div>${erbij}</div>
+    return { ...gewoon(`<h1 tabindex="-1">${esc(v.titel)}</h1>${v.tijd ? `<p class="s">${esc(hoofd(v.tijd))}</p>` : ""}${voorleesknop()}${TIJDLIJN[v.titel] ? `<div class="vertel metlijn"><div><div class="lees">${lang(v.tekst)}</div>${erbij}</div><aside class="tlijn" aria-label="Meelopende tijdlijn"></aside></div>` : `<div class="vertel"><div class="lees">${lang(v.tekst)}</div>${erbij}</div>`}
 ${v.mensen.length ? `<h2>Gaat over</h2><div class="lijst">${v.mensen.map((p) => regel(kant, p)).join("")}</div>` : ""}
-<div class="row">${volgend ? link(kant, `verhaal/${esc(volgend.id)}`, `Verder: ${esc(volgend.titel)}`, "btn o") : ""}${link(kant, "verhalen", "Alle verhalen", "btn o")}</div>`), na: () => voorlezen(".lees") };
+<div class="row">${volgend ? link(kant, `verhaal/${esc(volgend.id)}`, `Verder: ${esc(volgend.titel)}`, "btn o") : ""}${link(kant, "verhalen", "Alle verhalen", "btn o")}</div>`), na: () => { voorlezen(".lees"); if (TIJDLIJN[v.titel]) tijdlijn(zoek("#blad .lees"), zoek("#blad .tlijn"), TIJDLIJN[v.titel]); } };
   },
 
   meer: () => gewoon(`<h1 tabindex="-1">Meer</h1><div class="keus">${[
